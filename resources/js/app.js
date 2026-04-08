@@ -1,11 +1,43 @@
-﻿import "swiper/css";
-import "swiper/css/navigation";
-import "swiper/css/effect-fade";
-import "./home/sliders";
-import "./order-review.js";
-import "./inline-auth.js";
-import "./ticket-selection.js";
-import "./bootstrap";
+﻿import "./bootstrap";
+
+const loadHomeEnhancements = async () => {
+    const hasHomeSliders = document.querySelector(
+        "[data-hero-card], .home-featured-swiper, .home-trending-swiper, .home-news-swiper, .home-leagues-swiper, .home-teams-swiper"
+    );
+
+    if (!hasHomeSliders) {
+        return;
+    }
+
+    await Promise.all([
+        import("swiper/css"),
+        import("swiper/css/navigation"),
+        import("./home/sliders"),
+    ]);
+};
+
+const loadCheckoutEnhancements = async () => {
+    const imports = [];
+
+    if (document.getElementById("checkout-form")) {
+        imports.push(import("./ticket-selection.js"));
+    }
+
+    if (
+        document.getElementById("checkoutDetailsForm") ||
+        document.getElementById("inlineCheckoutAuth")
+    ) {
+        imports.push(import("./inline-auth.js"));
+    }
+
+    if (document.getElementById("order-review-modal")) {
+        imports.push(import("./order-review.js"));
+    }
+
+    if (imports.length > 0) {
+        await Promise.all(imports);
+    }
+};
 
 const syncSiteNavOffset = () => {
     const header = document.querySelector(".site-header, .navbar");
@@ -100,7 +132,67 @@ const observeDropdownMutations = () => {
     dropdownObserverStarted = true;
 };
 
+const injectGlobalRevealItems = () => {
+    const pageMain = document.querySelector("main.flex-grow");
+    if (!pageMain) {
+        return;
+    }
+
+    const wrappers = Array.from(pageMain.children).filter(
+        (node) => node instanceof HTMLElement
+    );
+
+    const semanticTargets = [];
+
+    wrappers.forEach((wrapper) => {
+        if (wrapper.matches("section, article, aside, form")) {
+            semanticTargets.push(wrapper);
+            return;
+        }
+
+        const nestedTargets = wrapper.querySelectorAll(
+            ":scope > section, :scope > article, :scope > aside, :scope > form"
+        );
+
+        nestedTargets.forEach((node) => {
+            if (node instanceof HTMLElement) {
+                semanticTargets.push(node);
+            }
+        });
+    });
+
+    const fallbackTarget = wrappers.find(
+        (node) => !node.matches("script, style")
+    );
+
+    const candidates =
+        semanticTargets.length > 0
+            ? semanticTargets
+            : fallbackTarget
+            ? [fallbackTarget]
+            : [];
+
+    const uniqueTargets = [...new Set(candidates)].filter((node) => {
+        if (node.classList.contains("reveal-item")) {
+            return false;
+        }
+
+        return !node.closest(".reveal-item");
+    });
+
+    uniqueTargets.forEach((node, index) => {
+        node.classList.add("reveal-item", "reveal-item--auto");
+        node.style.setProperty(
+            "--reveal-delay",
+            `${Math.min(index, 6) * 60}ms`
+        );
+    });
+};
+
 document.addEventListener("DOMContentLoaded", () => {
+    void loadHomeEnhancements();
+    void loadCheckoutEnhancements();
+
     syncSiteNavOffset();
     decorateDropdownFields();
     observeDropdownMutations();
@@ -109,6 +201,8 @@ document.addEventListener("DOMContentLoaded", () => {
 
 // 1.2 Scroll-Linked Behaviors (Navbar)
 document.addEventListener("DOMContentLoaded", () => {
+    injectGlobalRevealItems();
+
     const navbar = document.querySelector(".navbar");
     // We expect a .hero-sentinel element at the top of the page. If not present, we can append it.
     let sentinel = document.querySelector(".hero-sentinel");
@@ -143,9 +237,9 @@ document.addEventListener("DOMContentLoaded", () => {
         { threshold: 0.15 }
     );
 
-    document
-        .querySelectorAll(".reveal-item")
-        .forEach((el) => revealObserver.observe(el));
+    document.querySelectorAll(".reveal-item").forEach((el) => {
+        revealObserver.observe(el);
+    });
 });
 
 // Toast System (S3-06)

@@ -12,6 +12,9 @@
     <div class="relative {{ $featured ? 'w-full md:w-2/5' : 'w-full' }} aspect-[4/3] overflow-hidden border-b border-[#d5d7dd] bg-[#eef1f4] {{ $featured ? 'md:border-r md:border-b-0' : '' }}">
         <img src="{{ $news->image ? url($news->image) : asset('website-assets/assets/images/banner.png') }}" 
              alt="{{ $news->title }}" 
+             loading="{{ $featured ? 'eager' : 'lazy' }}"
+             fetchpriority="{{ $featured ? 'high' : 'auto' }}"
+             decoding="async"
              class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-105">
         <div class="absolute inset-0 bg-gradient-to-t from-black/60 to-transparent opacity-80 md:hidden font-light"></div>
     </div>

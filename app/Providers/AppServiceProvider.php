@@ -8,6 +8,7 @@ use Illuminate\Auth\Notifications\ResetPassword;
 use Illuminate\Pagination\Paginator;
 use Illuminate\Support\Facades\Cache;
 use Illuminate\Support\Facades\Gate;
+use Illuminate\Support\Facades\URL;
 use Illuminate\Support\Facades\View;
 use Illuminate\Support\ServiceProvider;
 use App\Models\GameType;
@@ -28,6 +29,10 @@ class AppServiceProvider extends ServiceProvider
      */
     public function boot(): void
     {
+        if ((bool) config('app.force_https', false)) {
+            URL::forceScheme('https');
+        }
+
         \App\Models\GameType::observe(\App\Observers\GameTypeObserver::class);
         \App\Models\League::observe(\App\Observers\LeagueObserver::class);
         \App\Models\Event::observe(\App\Observers\EventObserver::class);

@@ -41,7 +41,7 @@
                             <div class="flex flex-wrap items-center justify-between gap-4 border-b border-[#eef1f4] bg-[#f8faff] px-6 py-4">
                                 <div class="flex items-center gap-3">
                                     <div class="flex h-10 w-10 shrink-0 items-center justify-center rounded-full bg-white shadow-sm">
-                                        <img class="h-6 w-6 object-contain" src="{{ optional($order->event->league)->image ? url($order->event->league->image) : asset('website-assets/assets/images/ball.png') }}" alt="">
+                                        <img class="h-6 w-6 object-contain" src="{{ optional($order->event->league)->image ? url($order->event->league->image) : asset('website-assets/assets/images/ball.png') }}" alt="{{ $order->event->league?->name ?? __('Event League') }}" loading="lazy" decoding="async">
                                     </div>
                                     <div>
                                         <p class="text-xs font-bold uppercase tracking-wider text-[#6a6f77]">{{ $order->event->league?->name ?? __('Event League') }}</p>

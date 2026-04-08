@@ -181,14 +181,14 @@
                                 <div class="match-list-card__content flex-1">
                                     <h3 class="match-list-card__title flex flex-wrap items-center gap-3 md:gap-4 font-['Plus_Jakarta_Sans'] text-xl font-black text-[#191c1e]">
                                         <span class="match-list-card__team">
-                                            <img src="{{ optional($event->team1)->image ? url(optional($event->team1)->image) : asset('website-assets/assets/images/logo.png') }}" alt="{{ $team1Name }}" class="match-list-card__team-logo h-7 w-7 rounded-full border border-[#d5d7dd] object-cover" />
+                                            <img src="{{ optional($event->team1)->image ? url(optional($event->team1)->image) : asset('website-assets/assets/images/logo.png') }}" alt="{{ $team1Name }}" loading="lazy" decoding="async" class="match-list-card__team-logo h-7 w-7 rounded-full border border-[#d5d7dd] object-cover" />
                                             <span class="match-list-card__team-name">{{ $team1Name }}</span>
                                         </span>
                                         <span class="match-list-card__vs mx-2 inline-flex h-8 w-8 translate-y-[2px] items-center justify-center rounded-full border border-[#93c5fd] bg-gradient-to-br from-[#dbeafe] to-[#ffedd5] text-[#1d4ed8] shadow-[0_6px_14px_rgba(30,58,138,0.16)]" aria-label="versus">
                                             <span class="text-[11px] font-black uppercase leading-none tracking-[0.1em] text-[#f97316]">VS</span>
                                         </span>
                                         <span class="match-list-card__team">
-                                            <img src="{{ optional($event->team2)->image ? url(optional($event->team2)->image) : asset('website-assets/assets/images/logo.png') }}" alt="{{ $team2Name }}" class="match-list-card__team-logo h-7 w-7 rounded-full border border-[#d5d7dd] object-cover" />
+                                            <img src="{{ optional($event->team2)->image ? url(optional($event->team2)->image) : asset('website-assets/assets/images/logo.png') }}" alt="{{ $team2Name }}" loading="lazy" decoding="async" class="match-list-card__team-logo h-7 w-7 rounded-full border border-[#d5d7dd] object-cover" />
                                             <span class="match-list-card__team-name">{{ $team2Name }}</span>
                                         </span>
                                     </h3>

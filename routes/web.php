@@ -16,9 +16,12 @@ use App\Http\Controllers\Website\PageController;
 use App\Http\Controllers\Website\PaymentCallbackController;
 use App\Http\Controllers\Website\ProfileController;
 use App\Http\Controllers\Website\SearchController;
+use App\Http\Controllers\Website\SitemapController;
 use App\Http\Controllers\Website\TeamController;
 use App\Http\Controllers\Website\TicketSelectionController;
 use Illuminate\Support\Facades\Route;
+
+Route::get('/sitemap.xml', [SitemapController::class, 'index'])->name('sitemap');
 
 Route::get('/', [HomeController::class, 'index'])->name('home');
 Route::get('/news', [NewsController::class, 'index'])->name('news.index');

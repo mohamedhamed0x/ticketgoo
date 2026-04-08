@@ -26,7 +26,7 @@
     <section class="bg-[#ffffff] pb-10">
         <div class="container mx-auto px-4 lg:px-6 max-w-6xl">
             <div class="overflow-hidden rounded-3xl border border-[#d5d7dd] bg-white">
-                <img src="{{ $news->image ? url($news->image) : asset('website-assets/assets/images/banner.png') }}" alt="{{ $news->title ?? 'Article Image' }}" class="h-[42vh] w-full object-cover md:h-[54vh]">
+                <img src="{{ $news->image ? url($news->image) : asset('website-assets/assets/images/banner.png') }}" alt="{{ $news->title ?? 'Article Image' }}" loading="eager" fetchpriority="high" decoding="async" class="h-[42vh] w-full object-cover md:h-[54vh]">
             </div>
         </div>
     </section>

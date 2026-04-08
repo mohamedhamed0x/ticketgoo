@@ -40,7 +40,7 @@
                     <div class="flex items-start gap-4 mb-6">
                         @if(isset($order) && $order->event)
                             <div class="w-16 h-16 rounded-xl overflow-hidden flex-shrink-0 border border-[var(--color-glass-border)] bg-[var(--color-bg-surface-3)]">
-                                <img src="{{ $order->event->cover_image ?? asset('website-assets/images/default-stadium.jpg') }}" class="w-full h-full object-cover">
+                                <img src="{{ $order->event->cover_image ?? asset('website-assets/images/default-stadium.jpg') }}" alt="{{ $order->event->name ?? __('Match Event') }}" loading="lazy" decoding="async" class="w-full h-full object-cover">
                             </div>
                             <div>
                                 <h4 class="text-[var(--color-text-primary)] font-bold text-lg leading-tight">{{ $order->event->name ?? 'Match Name' }}</h4>

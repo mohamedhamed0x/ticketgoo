@@ -1,11 +1,40 @@
 <!DOCTYPE html>
 <html lang="{{ str_replace('_', '-', app()->getLocale()) }}" class="scroll-smooth">
 <head>
+    @php
+        $seoSectionOverrides = [
+            'title' => trim($__env->yieldContent('title')) ?: null,
+            'description' => trim($__env->yieldContent('meta_description')) ?: null,
+            'keywords' => trim($__env->yieldContent('meta_keywords')) ?: null,
+            'image' => trim($__env->yieldContent('meta_image')) ?: null,
+            'robots' => trim($__env->yieldContent('meta_robots')) ?: null,
+            'type' => trim($__env->yieldContent('meta_type')) ?: null,
+            'canonical' => trim($__env->yieldContent('meta_canonical')) ?: null,
+        ];
+
+        $seo = app(\App\Services\SeoService::class)->resolve(request(), $seoSectionOverrides);
+    @endphp
+
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="theme-color" content="#f97316">
     <meta name="csrf-token" content="{{ csrf_token() }}">
-    
-    <title>{{ config('app.name', 'TicketGoo') }}</title>
+
+    <x-website.components.seo-meta
+        :title="$seo['title']"
+        :description="$seo['description']"
+        :keywords="$seo['keywords']"
+        :image="$seo['image']"
+        :type="$seo['type']"
+        :canonical="$seo['canonical']"
+        :robots="$seo['robots']"
+        :site-name="$seo['siteName']"
+        :locale="$seo['locale']"
+        :schema="$seo['schema']"
+        :published-time="$seo['publishedTime']"
+        :modified-time="$seo['modifiedTime']"
+    />
+    @stack('seo')
 
     <!-- Fonts -->
     <link rel="preconnect" href="https://fonts.googleapis.com">
