@@ -1,0 +1,660 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="-4.832 40.668 1048.664 881.183"><defs>
+    <pattern xmlns="http://www.w3.org/2000/svg" id="pattern-stripe" width="6" height="6" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><rect width="3.1" height="6" transform="translate(0,0)" fill="white"></rect></pattern><mask xmlns="http://www.w3.org/2000/svg" id="mask-stripe"><rect x="0" y="0" width="3000" height="3000" fill="url(#pattern-stripe)"></rect></mask>
+</defs><g id="viewport-20250902224918166" class="svg-pan-zoom_viewport">
+    <g class="extras">
+        <g class="extra">
+            <path class="extra" d="M751 399H299V698H751V399Z" fill="#999997" stroke="white" stroke-width="1.72727"></path>
+            <path class="extra" d="M742.102 407.423H307.897V689.577H742.102V407.423Z" stroke="white" stroke-width="1.72727"></path>
+            <path class="extra" d="M525 408.265V688.735" stroke="white" stroke-width="1.72727" stroke-linecap="square"></path>
+            <path class="extra" d="M525 585C545.987 585 563 567.987 563 547C563 526.013 545.987 509 525 509C504.013 509 487 526.013 487 547C487 567.987 504.013 585 525 585Z" stroke="white" stroke-width="1.72727"></path>
+            <path class="extra" d="M379.968 467.223H307.897V627.251H379.968V467.223Z" stroke="white" stroke-width="1.72727"></path>
+            <path class="extra" d="M338.149 507.651H307.897V587.665H338.149V507.651Z" stroke="white" stroke-width="1.72727"></path>
+            <path class="extra" d="M742.102 467.223H666.472V627.251H742.102V467.223Z" stroke="white" stroke-width="1.72727"></path>
+            <path class="extra" d="M742.102 507.651H710.96V587.665H742.102V507.651Z" stroke="white" stroke-width="1.72727"></path>
+        </g>
+        <path class="extra" fill-rule="evenodd" clip-rule="evenodd" d="M783 689V537H790V689H783Z" fill="#999997"></path>
+        <rect class="extra" x="305" y="137" width="435" height="11" fill="#999997"></rect>
+        <path class="extra" fill-rule="evenodd" clip-rule="evenodd" d="M753 244H293C208.5 244 140 312.5 140 397V702C140 786.5 208.5 855 293 855H753C837.5 855 906 786.5 906 702V397C906 312.5 837.5 244 753 244ZM293 234C202.978 234 130 306.978 130 397V702C130 792.022 202.978 865 293 865H753C843.022 865 916 792.022 916 702V397C916 306.978 843.022 234 753 234H293Z" fill="#999997"></path>
+        <text class="stand-name" fill="black" xml:space="preserve" style="white-space: pre" font-family="Arial" font-size="24" font-weight="bold" letter-spacing="0em"><tspan x="344.605" y="914.82">SIR BOBBY CHARLTON STAND</tspan></text>
+        <text class="stand-name" transform="translate(1037 391) rotate(90)" fill="black" xml:space="preserve" style="white-space: pre" font-family="Arial" font-size="24" font-weight="bold" letter-spacing="0em"><tspan x="79.6797" y="18.8203">EAST STAND</tspan></text>
+        <text class="stand-name" transform="translate(1.99982 698) rotate(-90)" fill="black" xml:space="preserve" style="white-space: pre" font-family="Arial" font-size="24" font-weight="bold" letter-spacing="0em"><tspan x="77.0195" y="18.8203">WEST STAND</tspan></text>
+        <text class="stand-name" fill="black" xml:space="preserve" style="white-space: pre" font-family="Arial" font-size="24" font-weight="bold" letter-spacing="0em"><tspan x="352.39" y="66.3203">SIR ALEX FERGUSON STAND</tspan></text>
+    </g>
+    <g data-id="C_86" class="color-f" data-original-color="color-f" data-original-id="C_86">
+        <g data-id="C_86 C_88" data-original-id="C_86 C_88" class="">
+            <g data-id="S_492" class="section tickets">
+                <path class="block" d="M775.38 775L803.397 841.24C788.867 846.301 773.255 849.051 757 849.051H747V782.684C757.063 781.756 766.623 779.094 775.38 775Z" fill="#52C3FF"></path>
+                <text fill="white" xml:space="preserve" style="white-space: pre" font-family="Arial" font-size="14" letter-spacing="0em"><tspan x="753.142" y="825.854">E230</tspan></text>
+            </g>
+            <g data-id="S_493" class="section tickets">
+                <path class="block" d="M800.491 757.007C806.89 750.544 812.32 743.181 816.318 735L886.397 764.406C879.36 780.609 869.369 795.232 857.103 807.594C855.144 809.638 847.506 816.5 838.75 822.727C828.825 829.786 817.947 835.592 806.346 839.914L778.202 773.373C783.759 770.533 788.966 767.107 793.742 763.176C793.584 762.967 800.47 756.986 800.491 757.007Z" fill="#52C3FF"></path>
+                <text fill="white" xml:space="preserve" style="white-space: pre" font-family="Arial" font-size="14" letter-spacing="0em"><tspan x="812.142" y="789.854">E231</tspan></text>
+            </g>
+            <g data-id="S_494" class="section tickets">
+                <path class="block" d="M817.98 731.991L887.953 761.353C894.685 744.896 898.397 726.881 898.397 708V704H825.116C824.319 713.898 821.845 723.324 817.98 731.991Z" fill="#52C3FF"></path>
+                <text fill="white" xml:space="preserve" style="white-space: pre" font-family="Arial" font-size="14" letter-spacing="0em"><tspan x="844.142" y="729.854">E232</tspan></text>
+            </g>
+        </g>
+        <g data-id="C_87" data-original-id="C_87" class="">
+            <g data-id="S_491" class="section">
+                <path class="block" d="M822.106 704C818.772 743.922 787.183 775.815 747.397 779.62V704H822.106Z" fill="#52C3FF"></path>
+                <text fill="white" xml:space="preserve" style="white-space: pre" font-family="Arial" font-size="14" letter-spacing="0em"><tspan x="761.142" y="738.854">E132</tspan></text>
+            </g>
+        </g>
+    </g>
+    <g data-id="C_94" data-original-id="C_94" class="">
+        <g data-id="C_94 C_99" class="color-c" data-original-color="color-c" data-original-id="C_94 C_99">
+            <g data-id="S_561" class="section">
+                <rect class="block" x="147" y="553" width="71" height="30" fill="#52C3FF"></rect>
+                <text fill="white" xml:space="preserve" style="white-space: pre" font-family="Arial" font-size="14" letter-spacing="0em"><tspan x="164.2" y="573.854">W205</tspan></text>
+            </g>
+        </g>
+        <g data-id="C_94 C_98" class="color-c" data-original-color="color-c" data-original-id="C_94 C_98">
+            <g data-id="S_560" class="section tickets">
+                <rect class="block" x="547" y="251" width="45" height="38" fill="#52C3FF"></rect>
+                <text fill="white" xml:space="preserve" style="white-space: pre" font-family="Arial" font-size="14" letter-spacing="0em"><tspan x="548.355" y="274.854">N2406</tspan></text>
+            </g>
+            <g data-id="S_559" class="section tickets">
+                <rect class="block" x="499" y="251" width="45" height="38" fill="#52C3FF"></rect>
+                <text fill="white" xml:space="preserve" style="white-space: pre" font-family="Arial" font-size="14" letter-spacing="0em"><tspan x="500.355" y="274.854">N2407</tspan></text>
+            </g>
+            <g data-id="S_558" class="section tickets">
+                <rect class="block" x="454" y="251" width="43" height="38" fill="#52C3FF"></rect>
+                <text fill="white" xml:space="preserve" style="white-space: pre" font-family="Arial" font-size="14" letter-spacing="0em"><tspan x="454.355" y="274.854">N2408</tspan></text>
+            </g>
+        </g>
+        <g data-id="C_94 C_97" class="color-c" data-original-color="color-c" data-original-id="C_94 C_97">
+            <g data-id="S_557" class="section">
+                <rect class="block" x="563" y="204" width="35" height="22" fill="#52C3FF"></rect>
+                <text fill="white" xml:space="preserve" style="white-space: pre" font-family="Arial" font-size="11" letter-spacing="0em"><tspan x="564.279" y="219.313">N3413</tspan></text>
+            </g>
+            <g data-id="S_556" class="section">
+                <rect class="block" x="523" y="204" width="36" height="22" fill="#52C3FF"></rect>
+                <text fill="white" xml:space="preserve" style="white-space: pre" font-family="Arial" font-size="11" letter-spacing="0em"><tspan x="525.279" y="219.313">N3414</tspan></text>
+            </g>
+            <g data-id="S_555" class="section tickets">
+                <rect class="block" x="485" y="204" width="35" height="22" fill="#52C3FF"></rect>
+                <text fill="white" xml:space="preserve" style="white-space: pre" font-family="Arial" font-size="11" letter-spacing="0em"><tspan x="486.279" y="219.313">N3415</tspan></text>
+            </g>
+            <g data-id="S_554" class="section">
+                <rect class="block" x="448" y="204" width="35" height="22" fill="#52C3FF"></rect>
+                <text fill="white" xml:space="preserve" style="white-space: pre" font-family="Arial" font-size="11" letter-spacing="0em"><tspan x="449.279" y="219.313">N3416</tspan></text>
+            </g>
+        </g>
+        <g data-id="C_94 C_96" class="color-c" data-original-color="color-c" data-original-id="C_94 C_96">
+            <g data-id="S_553" class="section">
+                <path class="block" d="M617 820H551V828H585V849H617V820Z" fill="#52C3FF"></path>
+                <text fill="white" xml:space="preserve" style="white-space: pre" font-family="Arial" font-size="8" letter-spacing="0em"><tspan x="592.152" y="838.273">S226</tspan></text>
+            </g>
+            <g data-id="S_552" class="section">
+                <rect class="block" x="551" y="808" width="41" height="9" fill="#52C3FF"></rect>
+                <rect class="block" x="551" y="831" width="32" height="18" fill="#52C3FF"></rect>
+                <text fill="white" xml:space="preserve" style="white-space: pre" font-family="Arial" font-size="8" letter-spacing="0em"><tspan x="558.152" y="843.273">S224</tspan></text>
+            </g>
+            <g data-id="S_551" class="section tickets">
+                <rect class="block" x="500" y="831" width="44" height="18" fill="#52C3FF"></rect>
+                <rect class="block" x="500" y="808" width="44" height="20" fill="#52C3FF"></rect>
+                <text fill="white" xml:space="preserve" style="white-space: pre" font-family="Arial" font-size="10" letter-spacing="0em"><tspan x="509.315" y="843.967">S223</tspan></text>
+            </g>
+            <g data-id="S_550" class="section tickets">
+                <rect class="block" x="450" y="808" width="47" height="41" fill="#52C3FF"></rect>
+                <text fill="white" xml:space="preserve" style="white-space: pre" font-family="Arial" font-size="12" letter-spacing="0em"><tspan x="459.479" y="832.16">S222</tspan></text>
+            </g>
+            <g data-id="S_549" class="section tickets">
+                <rect class="block" x="400" y="808" width="47" height="41" fill="#52C3FF"></rect>
+                <text fill="white" xml:space="preserve" style="white-space: pre" font-family="Arial" font-size="12" letter-spacing="0em"><tspan x="409.479" y="832.16">S221</tspan></text>
+            </g>
+        </g>
+    </g>
+    <g data-id="C_70 C_94 C_95" data-forced-color="color-c" data-original-id="C_70 C_94 C_95" class="">
+        <g data-id="C_94 C_95 C_81 C_7343" class="color-g" data-forced-color="color-c" data-original-color="color-g" data-original-id="C_94 C_95 C_81 C_7343">
+            <g data-id="S_544 S_546 S_29043 S_29030" class="section">
+                <path class="block" d="M893.485 257.672C928.248 293.466 949.734 342.224 949.998 396H922V392C922 346.929 903.707 306.13 874.14 276.623L893.485 257.672Z" fill="#52C3FF"></path>
+                <text transform="translate(917.614 298) rotate(65.9746)" fill="white" xml:space="preserve" style="white-space: pre" font-family="Arial" font-size="14" letter-spacing="0em"><tspan x="0.186523" y="12.8535">NE3418</tspan></text>
+            </g>
+            <g data-id="S_543 S_545 S_29044 S_28873" class="section tickets">
+                <path class="block" d="M871.997 274.523L891.379 255.536C855.189 219.368 805.207 197 750 197H749V229H759C802.872 229 842.696 246.332 871.997 274.523Z" fill="#52C3FF"></path>
+                <text transform="translate(799.184 210.01) rotate(19.7856)" fill="white" xml:space="preserve" style="white-space: pre" font-family="Arial" font-size="14" letter-spacing="0em"><tspan x="0.186523" y="12.8535">NE3423</tspan></text>
+            </g>
+        </g>
+        <g data-id="C_94 C_95 C_81 C_7343" class="color-g" data-forced-color="color-c" data-original-color="color-g" data-original-id="C_94 C_95 C_81 C_7343">
+            <g data-id="S_547 S_29042 S_29037" class="section tickets">
+                <path class="block" d="M865.7 207.72L855.945 223.805C869.625 232.191 882.234 242.152 893.522 253.436L907.298 239.94C894.784 227.642 880.825 216.81 865.7 207.72Z" fill="#52C3FF"></path>
+                <text transform="translate(868.989 211.137) rotate(38.4922)" fill="white" xml:space="preserve" style="white-space: pre" font-family="Arial" font-size="12" letter-spacing="0em"><tspan x="0.302734" y="11.1602">NE3426</tspan></text>
+            </g>
+        </g>
+        <g data-id="C_94 C_95 C_81 C_3026 C_7343" class="color-g" data-forced-color="color-c" data-original-color="color-g" data-original-id="C_94 C_95 C_81 C_3026 C_7343">
+            <g data-id="S_548 S_29041 S_20593 S_29036" class="section">
+                <path class="block" d="M924.937 259.434C939.274 277.279 950.922 297.378 959.264 319.114L940.25 326.034C932.862 306.234 922.471 287.898 909.631 271.579L924.937 259.434Z" fill="#52C3FF"></path>
+                <text transform="translate(928.937 270) rotate(58.4961)" fill="white" xml:space="preserve" style="white-space: pre" font-family="Arial" font-size="12" letter-spacing="0em"><tspan x="0.302734" y="11.1602">NE3425</tspan></text>
+            </g>
+        </g>
+        <g data-id="C_94 C_95 C_81 C_2638" class="color-g" data-forced-color="color-c" data-original-color="color-g" data-original-id="C_94 C_95 C_81 C_2638">
+            <g data-id="S_29045 S_29009 S_29039" class="section">
+                <path class="block" d="M122.063 259.434C107.726 277.279 96.0785 297.378 87.7357 319.114L106.75 326.034C114.138 306.234 124.529 287.898 137.369 271.579L122.063 259.434Z" fill="#52C3FF"></path>
+                <text transform="translate(93 312.733) rotate(-61.296)" fill="white" xml:space="preserve" style="white-space: pre" font-family="Arial" font-size="13" letter-spacing="0em"><tspan x="0.191895" y="12.0068">NW3435</tspan></text>
+            </g>
+            <g data-id="S_542 S_29010 S_29040" class="section tickets">
+                <path class="block" d="M181.3 207.72L191.055 223.805C177.376 232.191 164.766 242.152 153.478 253.436L139.702 239.94C152.216 227.642 166.175 216.81 181.3 207.72Z" fill="#52C3FF"></path>
+                <text transform="translate(141 239.747) rotate(-37.0766)" fill="white" xml:space="preserve" style="white-space: pre" font-family="Arial" font-size="13" letter-spacing="0em"><tspan x="0.191895" y="12.0068">NW3436</tspan></text>
+            </g>
+        </g>
+        <g data-id="C_94 C_95 C_81 C_2638" class="color-g" data-forced-color="color-c" data-original-color="color-g" data-original-id="C_94 C_95 C_81 C_2638">
+            <g data-id="S_541 S_8155 S_29005" class="section">
+                <path class="block" d="M175.003 274.523L155.621 255.536C191.811 219.368 241.793 197 297 197H298V229H288C244.128 229 204.304 246.332 175.003 274.523Z" fill="#52C3FF"></path>
+                <text transform="translate(197 231.177) rotate(-23.7791)" fill="white" xml:space="preserve" style="white-space: pre" font-family="Arial" font-size="14" letter-spacing="0em"><tspan x="0.245117" y="12.8535">NW3428</tspan></text>
+            </g>
+            <g data-id="S_540 S_8154 S_29004" class="section">
+                <path class="block" d="M153.515 257.672C118.752 293.466 97.2657 342.224 97.0024 396H125V392C125 346.929 143.293 306.13 172.86 276.623L153.515 257.672Z" fill="#52C3FF"></path>
+                <text transform="translate(107.326 347.604) rotate(-65.1307)" fill="white" xml:space="preserve" style="white-space: pre" font-family="Arial" font-size="14" letter-spacing="0em"><tspan x="0.245117" y="12.8535">NW3433</tspan></text>
+            </g>
+        </g>
+    </g>
+    <g data-id="C_70 C_79" data-original-id="C_70 C_79" class="">
+        <g data-id="C_79 C_81 C_7343" class="color-g" data-hover="C_95" data-include="C_95" data-forced-color="color-c" data-original-color="color-g" data-original-id="C_79 C_81 C_7343">
+            <g data-id="S_484 S_29035" class="section tickets">
+                <path class="block" d="M804.892 201.509L816.059 163.334C795.959 157.899 774.818 155 753 155H749V194H750C769.022 194 787.433 196.616 804.892 201.509Z" fill="#52C3FF"></path>
+                <text transform="translate(755.502 166.179) rotate(7.7568)" fill="white" xml:space="preserve" style="white-space: pre" font-family="Arial" font-size="14" letter-spacing="0em"><tspan x="0.186523" y="12.8535">NE3424</tspan></text>
+            </g>
+            <g data-id="S_483 S_29034" class="section tickets">
+                <path class="block" d="M853.375 222.256L874.322 187.719C857.109 177.671 838.537 169.695 818.95 164.135L807.775 202.34C823.904 207.119 839.195 213.849 853.375 222.256Z" fill="#52C3FF"></path>
+                <text transform="translate(819.914 175.141) rotate(22.7182)" fill="white" xml:space="preserve" style="white-space: pre" font-family="Arial" font-size="14" letter-spacing="0em"><tspan x="0.186523" y="12.8535">NE3422</tspan></text>
+            </g>
+            <g data-id="S_482 S_29033" class="section tickets">
+                <path class="block" d="M867.256 205.155L876.903 189.248C893.583 199.265 908.95 211.243 922.686 224.864L909.441 237.84C896.752 225.364 882.596 214.375 867.256 205.155Z" fill="#52C3FF"></path>
+                <text transform="translate(881.714 195) rotate(38.4922)" fill="white" xml:space="preserve" style="white-space: pre" font-family="Arial" font-size="12" letter-spacing="0em"><tspan x="0.302734" y="11.1602">NE3421</tspan></text>
+            </g>
+            <g data-id="S_480 S_29031" class="section tickets">
+                <path class="block" d="M979.968 314.771C975.8 303.126 970.761 291.895 964.93 281.157L948.952 289.868C954.428 299.779 959.181 310.145 963.14 320.896L941.278 328.852C943.248 334.381 944.985 340.021 946.478 345.76L986.384 335.659C984.555 328.565 982.411 321.597 979.968 314.771Z" fill="#52C3FF"></path>
+                <text transform="translate(968.049 290) rotate(68.7591)" fill="white" xml:space="preserve" style="white-space: pre" font-family="Arial" font-size="12" letter-spacing="0em"><tspan x="0.302734" y="11.1602">NE3419</tspan></text>
+            </g>
+            <g data-id="S_479 S_29029" class="section tickets">
+                <path class="block" d="M987.115 338.569C991.614 356.974 994 376.208 994 396H952.998C952.919 379.697 950.919 363.849 947.211 348.669L987.115 338.569Z" fill="#52C3FF"></path>
+                <text transform="translate(974.829 348) rotate(81.0333)" fill="white" xml:space="preserve" style="white-space: pre" font-family="Arial" font-size="12" letter-spacing="0em"><tspan x="0.302734" y="11.1602">NE3417</tspan></text>
+            </g>
+        </g>
+        <g data-id="C_79 C_81 C_3026 C_7343" class="color-g" data-hover="C_95" data-include="C_95" data-forced-color="color-c" data-original-color="color-g" data-original-id="C_79 C_81 C_3026 C_7343">
+            <g data-id="S_481 S_20592 S_29032" class="section tickets">
+                <path class="block" d="M924.804 226.99C925.275 227.468 925.744 227.949 926.211 228.432C930.968 233.348 935.518 238.467 939.847 243.774C948.69 254.615 956.609 266.241 963.482 278.53L947.484 287.251C941.033 275.934 933.634 265.229 925.393 255.243L907.759 269.235C903.919 264.5 899.871 259.941 895.628 255.573L924.804 226.99Z" fill="#52C3FF"></path>
+                <text transform="translate(930.038 236) rotate(52.0386)" fill="white" xml:space="preserve" style="white-space: pre" font-family="Arial" font-size="12" letter-spacing="0em"><tspan x="0.302734" y="11.1602">NE3420</tspan></text>
+            </g>
+        </g>
+        <g data-id="C_80" class="color-g" data-original-color="color-g" data-original-id="C_80">
+            <g data-id="S_477" class="section tickets">
+                <path class="block" d="M188.576 292.02C162.897 317.558 147 352.923 147 392V396H220.281C221.862 376.376 230.031 358.611 242.574 344.921L188.576 292.02Z" fill="#52C3FF"></path>
+                <text fill="white" xml:space="preserve" style="white-space: pre" font-family="Arial" font-size="14" letter-spacing="0em"><tspan x="170.355" y="359.854">N2413</tspan></text>
+            </g>
+            <g data-id="S_478" class="section tickets">
+                <path class="block" d="M244.639 342.744L190.726 289.927C216.028 265.808 250.285 251 288 251H298V317.367C277.17 319.289 258.492 328.639 244.639 342.744Z" fill="#52C3FF"></path>
+                <text fill="white" xml:space="preserve" style="white-space: pre" font-family="Arial" font-size="14" letter-spacing="0em"><tspan x="231.355" y="297.854">N2412</tspan></text>
+            </g>
+            <g data-id="S_476" class="section tickets">
+                <path class="block" d="M223.291 396C226.625 356.078 258.214 324.186 298 320.381V396H223.291Z" fill="#52C3FF"></path>
+                <text fill="white" xml:space="preserve" style="white-space: pre" font-family="Arial" font-size="14" letter-spacing="0em"><tspan x="247.355" y="372.854">N1413</tspan></text>
+            </g>
+            <g data-id="S_475" class="section tickets">
+                <path class="block" d="M802.361 342.744L856.274 289.927C830.972 265.808 796.715 251 759 251H749V317.367C769.83 319.289 788.508 328.639 802.361 342.744Z" fill="#52C3FF"></path>
+                <text fill="white" xml:space="preserve" style="white-space: pre" font-family="Arial" font-size="14" letter-spacing="0em"><tspan x="774.355" y="297.854">N2402</tspan></text>
+            </g>
+            <g data-id="S_474" class="section tickets">
+                <path class="block" d="M858.424 292.02C884.103 317.558 900 352.923 900 392V396H826.719C825.138 376.376 816.969 358.611 804.426 344.921L858.424 292.02Z" fill="#52C3FF"></path>
+                <text fill="white" xml:space="preserve" style="white-space: pre" font-family="Arial" font-size="14" letter-spacing="0em"><tspan x="835.355" y="357.854">N2401</tspan></text>
+            </g>
+            <g data-id="S_473" class="section tickets">
+                <path class="block" d="M823.709 396C820.375 356.078 788.786 324.186 749 320.381V396H823.709Z" fill="#52C3FF"></path>
+                <text fill="white" xml:space="preserve" style="white-space: pre" font-family="Arial" font-size="14" letter-spacing="0em"><tspan x="761.355" y="372.854">N1401</tspan></text>
+            </g>
+        </g>
+        <g data-id="C_79 C_81 C_2638" class="color-g" data-hover="C_95" data-include="C_95" data-forced-color="color-c" data-original-color="color-g" data-original-id="C_79 C_81 C_2638">
+            <g data-id="S_490 S_28870" class="section tickets">
+                <path class="block" d="M242.108 201.509L230.941 163.334C251.041 157.899 272.182 155 294 155H298V194H297C277.978 194 259.567 196.616 242.108 201.509Z" fill="#52C3FF"></path>
+                <text transform="translate(241.111 171.723) rotate(-7.29604)" fill="white" xml:space="preserve" style="white-space: pre" font-family="Arial" font-size="13" letter-spacing="0em"><tspan x="0.191895" y="12.0068">NW3427</tspan></text>
+            </g>
+            <g data-id="S_489 S_29006" class="section tickets">
+                <path class="block" d="M193.625 222.256L172.678 187.719C189.891 177.671 208.463 169.695 228.05 164.135L239.225 202.34C223.096 207.119 207.805 213.849 193.625 222.256Z" fill="#52C3FF"></path>
+                <text transform="translate(182.232 195.573) rotate(-22.9336)" fill="white" xml:space="preserve" style="white-space: pre" font-family="Arial" font-size="13" letter-spacing="0em"><tspan x="0.191895" y="12.0068">NW3429</tspan></text>
+            </g>
+            <g data-id="S_488 S_29007" class="section tickets">
+                <path class="block" d="M179.744 205.155L170.097 189.248C153.417 199.265 138.05 211.243 124.314 224.864L137.559 237.84C150.248 225.364 164.404 214.375 179.744 205.155Z" fill="#52C3FF"></path>
+                <text transform="translate(128 223.747) rotate(-37.0766)" fill="white" xml:space="preserve" style="white-space: pre" font-family="Arial" font-size="13" letter-spacing="0em"><tspan x="0.191895" y="12.0068">NW3430</tspan></text>
+            </g>
+            <g data-id="S_487 S_29008" class="section tickets">
+                <path class="block" d="M122.196 226.99C121.725 227.468 121.256 227.949 120.789 228.432C116.032 233.348 111.482 238.467 107.153 243.774C98.3098 254.615 90.3913 266.241 83.5179 278.53L99.5162 287.251C105.967 275.934 113.366 265.229 121.607 255.243L139.241 269.235C143.081 264.5 147.129 259.941 151.372 255.573L122.196 226.99Z" fill="#52C3FF"></path>
+                <text transform="translate(88 273.449) rotate(-54.3631)" fill="white" xml:space="preserve" style="white-space: pre" font-family="Arial" font-size="13" letter-spacing="0em"><tspan x="0.191895" y="12.0068">NW3431</tspan></text>
+            </g>
+            <g data-id="S_486 S_28872" class="section tickets">
+                <path class="block" d="M67.0318 314.771C71.1999 303.126 76.2388 291.895 82.0699 281.157L98.048 289.868C92.5721 299.779 87.8191 310.145 83.8598 320.896L105.722 328.852C103.752 334.381 102.015 340.021 100.522 345.76L60.616 335.659C62.4449 328.565 64.5888 321.597 67.0318 314.771Z" fill="#52C3FF"></path>
+                <text transform="translate(62.6465 332.085) rotate(-68.5476)" fill="white" xml:space="preserve" style="white-space: pre" font-family="Arial" font-size="13" letter-spacing="0em"><tspan x="0.191895" y="12.0068">NW3432</tspan></text>
+            </g>
+            <g data-id="S_485 S_29003" class="section tickets">
+                <path class="block" d="M59.8853 338.569C55.3857 356.974 53 376.208 53 396H94.0024C94.081 379.697 96.0814 363.849 99.7887 348.669L59.8853 338.569Z" fill="#52C3FF"></path>
+                <text transform="translate(63 393.147) rotate(-79.5045)" fill="white" xml:space="preserve" style="white-space: pre" font-family="Arial" font-size="13" letter-spacing="0em"><tspan x="0.191895" y="12.0068">NW3434</tspan></text>
+            </g>
+        </g>
+    </g>
+    <g data-id="C_82 C_83 C_93" data-original-id="C_82 C_83 C_93" class="">
+        <g data-id="C_83 C_93" class="color-d" data-hover="C_96 C_98" data-include="C_96 C_98" data-original-color="color-d" data-original-id="C_83 C_93">
+            <g data-id="S_536" class="section tickets">
+                <rect class="block" x="698" y="776" width="44" height="32" fill="#52C3FF"></rect>
+                <text fill="white" xml:space="preserve" style="white-space: pre" font-family="Arial" font-size="12" letter-spacing="0em"><tspan x="705.479" y="801.16">S128</tspan></text>
+            </g>
+            <g data-id="S_535" class="section tickets">
+                <rect class="block" x="647" y="776" width="47" height="41" fill="#52C3FF"></rect>
+                <text fill="white" xml:space="preserve" style="white-space: pre" font-family="Arial" font-size="12" letter-spacing="0em"><tspan x="656.479" y="801.16">S127</tspan></text>
+            </g>
+            <g data-id="S_534" class="section tickets">
+                <rect class="block" x="598" y="776" width="47" height="41" fill="#52C3FF"></rect>
+                <text fill="white" xml:space="preserve" style="white-space: pre" font-family="Arial" font-size="12" letter-spacing="0em"><tspan x="607.479" y="801.16">S126</tspan></text>
+            </g>
+            <g data-id="S_533" class="section tickets">
+                <rect class="block" x="524" y="776" width="68" height="26" fill="#52C3FF"></rect>
+                <text fill="white" xml:space="preserve" style="white-space: pre" font-family="Arial" font-size="12" letter-spacing="0em"><tspan x="543.479" y="793.16">S125</tspan></text>
+            </g>
+            <g data-id="S_532" class="section tickets">
+                <rect class="block" x="450" y="776" width="71" height="26" fill="#52C3FF"></rect>
+                <text fill="white" xml:space="preserve" style="white-space: pre" font-family="Arial" font-size="12" letter-spacing="0em"><tspan x="470.479" y="793.16">S124</tspan></text>
+            </g>
+            <g data-id="S_531" class="section tickets">
+                <rect class="block" x="400" y="776" width="47" height="26" fill="#52C3FF"></rect>
+                <text fill="white" xml:space="preserve" style="white-space: pre" font-family="Arial" font-size="12" letter-spacing="0em"><tspan x="409.479" y="793.16">S123</tspan></text>
+            </g>
+            <g data-id="S_530" class="section tickets">
+                <rect class="block" x="352" y="776" width="46" height="73" fill="#52C3FF"></rect>
+                <text fill="white" xml:space="preserve" style="white-space: pre" font-family="Arial" font-size="12" letter-spacing="0em"><tspan x="361.479" y="815.16">S122</tspan></text>
+            </g>
+            <g data-id="S_529" class="section tickets">
+                <rect class="block" x="303" y="776" width="47" height="73" fill="#52C3FF"></rect>
+                <text fill="white" xml:space="preserve" style="white-space: pre" font-family="Arial" font-size="12" letter-spacing="0em"><tspan x="312.479" y="815.16">S121</tspan></text>
+            </g>
+            <g data-id="S_539" class="section">
+                <rect class="block" x="698" y="810" width="44" height="39" fill="#52C3FF"></rect>
+                <text fill="white" xml:space="preserve" style="white-space: pre" font-family="Arial" font-size="12" letter-spacing="0em"><tspan x="705.479" y="834.16">S229</tspan></text>
+            </g>
+            <g data-id="S_538" class="section">
+                <rect class="block" x="659" y="820" width="35" height="29" fill="#52C3FF"></rect>
+                <text fill="white" xml:space="preserve" style="white-space: pre" font-family="Arial" font-size="9" letter-spacing="0em"><tspan x="665.484" y="838.12">S228</tspan></text>
+            </g>
+            <g data-id="S_537" class="section tickets">
+                <rect class="block" x="620" y="820" width="37" height="29" fill="#52C3FF"></rect>
+                <text fill="white" xml:space="preserve" style="white-space: pre" font-family="Arial" font-size="8" letter-spacing="0em"><tspan x="629.152" y="838.273">S227</tspan></text>
+            </g>
+        </g>
+        <g data-id="C_83 C_93 C_2798 " class="color-d" data-hover="C_96 C_98" data-include="C_96 C_98" data-forced-color="color-c" data-original-color="color-d" data-original-id="C_83 C_93 C_2798 ">
+            <g data-id="S_536 S_29028" class="section tickets">
+                <rect class="block" x="694" y="715" width="48" height="54" fill="#52C3FF"></rect>
+                <text fill="white" xml:space="preserve" style="white-space: pre" font-family="Arial" font-size="12" letter-spacing="0em"><tspan x="703.479" y="746.16">S128</tspan></text>
+            </g>
+            <g data-id="S_535 S_29027" class="section tickets">
+                <rect class="block" x="647" y="715" width="45" height="54" fill="#52C3FF"></rect>
+                <text fill="white" xml:space="preserve" style="white-space: pre" font-family="Arial" font-size="12" letter-spacing="0em"><tspan x="655.479" y="746.16">S127</tspan></text>
+            </g>
+            <g data-id="S_534 S_28868" class="section tickets">
+                <rect class="block" x="600" y="715" width="45" height="54" fill="#52C3FF"></rect>
+                <text fill="white" xml:space="preserve" style="white-space: pre" font-family="Arial" font-size="12" letter-spacing="0em"><tspan x="608.479" y="746.16">S126</tspan></text>
+            </g>
+            <g data-id="S_533 S_29026" class="section tickets">
+                <rect class="block" x="551" y="715" width="47" height="54" fill="#52C3FF"></rect>
+                <text fill="white" xml:space="preserve" style="white-space: pre" font-family="Arial" font-size="12" letter-spacing="0em"><tspan x="560.479" y="746.16">S125</tspan></text>
+            </g>
+            <g data-id="S_532 S_28867" class="section tickets">
+                <rect class="block" x="450" y="715" width="47" height="54" fill="#52C3FF"></rect>
+                <text fill="white" xml:space="preserve" style="white-space: pre" font-family="Arial" font-size="12" letter-spacing="0em"><tspan x="460.479" y="746.16">S124</tspan></text>
+            </g>
+            <g data-id="S_531 S_29025" class="section tickets">
+                <rect class="block" x="400" y="715" width="47" height="54" fill="#52C3FF"></rect>
+                <text fill="white" xml:space="preserve" style="white-space: pre" font-family="Arial" font-size="12" letter-spacing="0em"><tspan x="409.479" y="746.16">S123</tspan></text>
+            </g>
+            <g data-id="S_530 S_29002" class="section tickets">
+                <rect class="block" x="352" y="715" width="46" height="54" fill="#52C3FF"></rect>
+                <text fill="white" xml:space="preserve" style="white-space: pre" font-family="Arial" font-size="12" letter-spacing="0em"><tspan x="361.479" y="746.16">S122</tspan></text>
+            </g>
+            <g data-id="S_529 S_29024" class="section tickets">
+                <rect class="block" x="303" y="715" width="47" height="54" fill="#52C3FF"></rect>
+                <text fill="white" xml:space="preserve" style="white-space: pre" font-family="Arial" font-size="12" letter-spacing="0em"><tspan x="312.479" y="746.16">S121</tspan></text>
+            </g>
+        </g>
+    </g>
+    <g data-id="C_82 C_89" data-original-id="C_82 C_89" class="">
+        <g data-id="C_83 C_90" class="color-d" data-hover="C_96 C_98" data-include="C_96 C_98" data-original-color="color-d" data-original-id="C_83 C_90">
+            <g data-id="S_512" class="section tickets">
+                <rect class="block" x="692" y="251" width="48" height="68" fill="#52C3FF"></rect>
+                <text fill="white" xml:space="preserve" style="white-space: pre" font-family="Arial" font-size="14" letter-spacing="0em"><tspan x="695.355" y="288.854">N2403</tspan></text>
+            </g>
+            <g data-id="S_511" class="section tickets">
+                <rect class="block" x="646" y="251" width="44" height="68" fill="#52C3FF"></rect>
+                <text fill="white" xml:space="preserve" style="white-space: pre" font-family="Arial" font-size="14" letter-spacing="0em"><tspan x="647.355" y="288.854">N2404</tspan></text>
+            </g>
+            <g data-id="S_510" class="section tickets">
+                <rect class="block" x="601" y="251" width="43" height="68" fill="#52C3FF"></rect>
+                <text fill="white" xml:space="preserve" style="white-space: pre" font-family="Arial" font-size="14" letter-spacing="0em"><tspan x="601.355" y="288.854">N2405</tspan></text>
+            </g>
+            <g data-id="S_509" class="section tickets">
+                <rect class="block" x="547" y="296" width="45" height="23" fill="#52C3FF"></rect>
+                <text fill="white" xml:space="preserve" style="white-space: pre" font-family="Arial" font-size="14" letter-spacing="0em"><tspan x="548.355" y="311.854">N2406</tspan></text>
+            </g>
+            <g data-id="S_508" class="section tickets">
+                <rect class="block" x="499" y="296" width="45" height="23" fill="#52C3FF"></rect>
+                <text fill="white" xml:space="preserve" style="white-space: pre" font-family="Arial" font-size="14" letter-spacing="0em"><tspan x="500.355" y="311.854">N2407</tspan></text>
+            </g>
+            <g data-id="S_507" class="section tickets">
+                <rect class="block" x="454" y="296" width="43" height="23" fill="#52C3FF"></rect>
+                <text fill="white" xml:space="preserve" style="white-space: pre" font-family="Arial" font-size="14" letter-spacing="0em"><tspan x="454.355" y="311.854">N2408</tspan></text>
+            </g>
+            <g data-id="S_506" class="section tickets">
+                <rect class="block" x="399" y="251" width="46" height="68" fill="#52C3FF"></rect>
+                <text fill="white" xml:space="preserve" style="white-space: pre" font-family="Arial" font-size="14" letter-spacing="0em"><tspan x="401.355" y="288.854">N2409</tspan></text>
+            </g>
+            <g data-id="S_505" class="section tickets">
+                <rect class="block" x="354" y="251" width="42" height="68" fill="#52C3FF"></rect>
+                <text fill="white" xml:space="preserve" style="white-space: pre" font-family="Arial" font-size="14" letter-spacing="0em"><tspan x="354.355" y="288.854">N2410</tspan></text>
+            </g>
+            <g data-id="S_504" class="section tickets">
+                <rect class="block" x="305" y="251" width="46" height="68" fill="#52C3FF"></rect>
+                <text fill="white" xml:space="preserve" style="white-space: pre" font-family="Arial" font-size="14" letter-spacing="0em"><tspan x="308.375" y="288.854">N2411</tspan></text>
+            </g>
+        </g>
+        <g data-id="C_83 C_90 C_2798" class="color-d" data-hover="C_96 C_98" data-include="C_96 C_98" data-forced-color="color-c" data-original-color="color-d" data-original-id="C_83 C_90 C_2798">
+            <g data-id="S_503 S_29019" class="section tickets">
+                <rect class="block" x="692" y="329" width="48" height="52" fill="#52C3FF"></rect>
+                <text fill="white" xml:space="preserve" style="white-space: pre" font-family="Arial" font-size="14" letter-spacing="0em"><tspan x="695.355" y="359.854">N1403</tspan></text>
+            </g>
+            <g data-id="S_502 S_18621" class="section tickets">
+                <rect class="block" x="646" y="329" width="44" height="52" fill="#52C3FF"></rect>
+                <text fill="white" xml:space="preserve" style="white-space: pre" font-family="Arial" font-size="14" letter-spacing="0em"><tspan x="647.355" y="359.854">N1404</tspan></text>
+            </g>
+            <g data-id="S_501 S_18624" class="section tickets">
+                <rect class="block" x="599" y="329" width="45" height="52" fill="#52C3FF"></rect>
+                <text fill="white" xml:space="preserve" style="white-space: pre" font-family="Arial" font-size="14" letter-spacing="0em"><tspan x="600.355" y="359.854">N1405</tspan></text>
+            </g>
+            <g data-id="S_500 S_29020" class="section tickets">
+                <rect class="block" x="547" y="329" width="50" height="52" fill="#52C3FF"></rect>
+                <text fill="white" xml:space="preserve" style="white-space: pre" font-family="Arial" font-size="14" letter-spacing="0em"><tspan x="551.355" y="359.854">N1406</tspan></text>
+            </g>
+            <g data-id="S_499 S_28865" class="section tickets">
+                <rect class="block" x="499" y="329" width="45" height="52" fill="#52C3FF"></rect>
+                <text fill="white" xml:space="preserve" style="white-space: pre" font-family="Arial" font-size="14" letter-spacing="0em"><tspan x="500.355" y="359.854">N1407</tspan></text>
+            </g>
+            <g data-id="S_498 S_28866" class="section tickets">
+                <rect class="block" x="450" y="329" width="47" height="52" fill="#52C3FF"></rect>
+                <text fill="white" xml:space="preserve" style="white-space: pre" font-family="Arial" font-size="14" letter-spacing="0em"><tspan x="452.355" y="359.854">N1408</tspan></text>
+            </g>
+            <g data-id="S_497 S_29021" class="section tickets">
+                <rect class="block" x="399" y="329" width="49" height="52" fill="#52C3FF"></rect>
+                <text fill="white" xml:space="preserve" style="white-space: pre" font-family="Arial" font-size="14" letter-spacing="0em"><tspan x="402.355" y="359.854">N1409</tspan></text>
+            </g>
+            <g data-id="S_496 S_29022" class="section tickets">
+                <rect class="block" x="353" y="329" width="44" height="52" fill="#52C3FF"></rect>
+                <text fill="white" xml:space="preserve" style="white-space: pre" font-family="Arial" font-size="14" letter-spacing="0em"><tspan x="354.355" y="359.854">N1410</tspan></text>
+            </g>
+            <g data-id="S_495 S_29023" class="section tickets">
+                <rect class="block" x="305" y="329" width="46" height="52" fill="#52C3FF"></rect>
+                <text fill="white" xml:space="preserve" style="white-space: pre" font-family="Arial" font-size="14" letter-spacing="0em"><tspan x="308.375" y="359.854">N1411</tspan></text>
+            </g>
+        </g>
+        <g data-id="C_84 C_91 C_2642" class="color-b" data-hover="C_96 C_98 C_83 C_90 C_97" data-include="C_96 C_98 C_83 C_90 C_97" data-forced-color="color-c" data-original-color="color-b" data-original-id="C_84 C_91 C_2642">
+            <g data-id="S_515 S_29016" class="section tickets">
+                <path class="block" d="M445 199V226H411V155H467V199H445Z" fill="#52C3FF"></path>
+                <text fill="white" xml:space="preserve" style="white-space: pre" font-family="Arial" font-size="14" letter-spacing="0em"><tspan x="418.355" y="181.854">N3406</tspan></text>
+            </g>
+            <g data-id="S_514 S_29017" class="section tickets">
+                <rect class="block" x="354" y="155" width="55" height="71" fill="#52C3FF"></rect>
+                <text fill="white" xml:space="preserve" style="white-space: pre" font-family="Arial" font-size="14" letter-spacing="0em"><tspan x="360.355" y="181.854">N3407</tspan></text>
+            </g>
+        </g>
+        <g data-id="C_84 C_91 C_2642 C_7281" class="color-b" data-hover="C_96 C_98 C_83 C_90 C_97" data-include="C_96 C_98 C_83 C_90 C_97" data-forced-color="color-c" data-original-color="color-b" data-original-id="C_84 C_91 C_2642 C_7281">
+            <g data-id="S_513 S_29018 S_28869" class="section tickets">
+                <rect class="block" x="305" y="202" width="46" height="24" fill="#52C3FF"></rect>
+                <rect class="block" x="305" y="155" width="46" height="44" fill="#52C3FF"></rect>
+                <text fill="white" xml:space="preserve" style="white-space: pre" font-family="Arial" font-size="14" letter-spacing="0em"><tspan x="313.61" y="173.854">FAM
+</tspan><tspan x="307.355" y="189.854">N3408</tspan></text>
+            </g>
+        </g>
+        <g data-id="C_84 C_91 C_2642" class="color-b" data-hover="C_96 C_98 C_83 C_90 C_97" data-include="C_96 C_98 C_83 C_90 C_97" data-forced-color="color-c" data-original-color="color-b" data-original-id="C_84 C_91 C_2642">
+            <g data-id="S_520 S_29011" class="section tickets">
+                <rect class="block" x="692" y="155" width="48" height="71" fill="#52C3FF"></rect>
+                <text fill="white" xml:space="preserve" style="white-space: pre" font-family="Arial" font-size="14" letter-spacing="0em"><tspan x="695.355" y="181.854">N3401</tspan></text>
+            </g>
+            <g data-id="S_519 S_29012" class="section tickets">
+                <rect class="block" x="638" y="155" width="52" height="71" fill="#52C3FF"></rect>
+                <text fill="white" xml:space="preserve" style="white-space: pre" font-family="Arial" font-size="14" letter-spacing="0em"><tspan x="643.355" y="181.854">N3402</tspan></text>
+            </g>
+            <g data-id="S_518 S_29013" class="section tickets">
+                <path class="block" d="M601 226V199H579V155H636V226H601Z" fill="#52C3FF"></path>
+                <text fill="white" xml:space="preserve" style="white-space: pre" font-family="Arial" font-size="14" letter-spacing="0em"><tspan x="586.355" y="181.854">N3403</tspan></text>
+            </g>
+            <g data-id="S_517 S_29014" class="section tickets">
+                <rect class="block" x="525" y="155" width="52" height="44" fill="#52C3FF"></rect>
+                <text fill="white" xml:space="preserve" style="white-space: pre" font-family="Arial" font-size="14" letter-spacing="0em"><tspan x="530.355" y="181.854">N3404</tspan></text>
+            </g>
+        </g>
+        <g data-id="C_84 C_91 C_1988 C_2642" class="color-b" data-hover="C_96 C_98 C_83 C_90 C_97" data-include="C_96 C_98 C_83 C_90 C_97" data-forced-color="color-c" data-original-color="color-b" data-original-id="C_84 C_91 C_1988 C_2642">
+            <g data-id="S_516 S_9634 S_29015" class="section tickets">
+                <rect class="block" x="469" y="155" width="54" height="44" fill="#52C3FF"></rect>
+                <text fill="white" xml:space="preserve" style="white-space: pre" font-family="Arial" font-size="14" letter-spacing="0em"><tspan x="475.355" y="181.854">N3405</tspan></text>
+            </g>
+        </g>
+        <g data-id="C_82 C_85 C_89 C_92" class="color-a" data-hover="C_96 C_98 C_83 C_90 C_97" data-include="C_96 C_98 C_83 C_90 C_97" data-original-color="color-a" data-original-id="C_82 C_85 C_89 C_92">
+            <g data-id="S_528" class="section tickets">
+                <rect class="block" x="692" y="96" width="48" height="35" fill="#52C3FF"></rect>
+                <text fill="white" xml:space="preserve" style="white-space: pre" font-family="Arial" font-size="14" letter-spacing="0em"><tspan x="696.355" y="117.854">N4401</tspan></text>
+            </g>
+            <g data-id="S_527" class="section tickets">
+                <rect class="block" x="638" y="96" width="52" height="35" fill="#52C3FF"></rect>
+                <text fill="white" xml:space="preserve" style="white-space: pre" font-family="Arial" font-size="14" letter-spacing="0em"><tspan x="643.355" y="117.854">N4402</tspan></text>
+            </g>
+            <g data-id="S_526" class="section tickets">
+                <rect class="block" x="579" y="96" width="56" height="35" fill="#52C3FF"></rect>
+                <text fill="white" xml:space="preserve" style="white-space: pre" font-family="Arial" font-size="14" letter-spacing="0em"><tspan x="587.355" y="117.854">N4403</tspan></text>
+            </g>
+            <g data-id="S_525" class="section tickets">
+                <rect class="block" x="526" y="96" width="51" height="35" fill="#52C3FF"></rect>
+                <text fill="white" xml:space="preserve" style="white-space: pre" font-family="Arial" font-size="14" letter-spacing="0em"><tspan x="531.355" y="117.854">N4404</tspan></text>
+            </g>
+            <g data-id="S_524" class="section tickets">
+                <rect class="block" x="468" y="96" width="55" height="35" fill="#52C3FF"></rect>
+                <text fill="white" xml:space="preserve" style="white-space: pre" font-family="Arial" font-size="14" letter-spacing="0em"><tspan x="474.355" y="117.854">N4405</tspan></text>
+            </g>
+            <g data-id="S_523" class="section tickets">
+                <rect class="block" x="411" y="96" width="55" height="35" fill="#52C3FF"></rect>
+                <text fill="white" xml:space="preserve" style="white-space: pre" font-family="Arial" font-size="14" letter-spacing="0em"><tspan x="418.355" y="117.854">N4406</tspan></text>
+            </g>
+            <g data-id="S_522" class="section tickets">
+                <rect class="block" x="354" y="96" width="55" height="35" fill="#52C3FF"></rect>
+                <text fill="white" xml:space="preserve" style="white-space: pre" font-family="Arial" font-size="14" letter-spacing="0em"><tspan x="360.355" y="117.854">N4407</tspan></text>
+            </g>
+            <g data-id="S_521" class="section tickets">
+                <rect class="block" x="305" y="96" width="46" height="35" fill="#52C3FF"></rect>
+                <text fill="white" xml:space="preserve" style="white-space: pre" font-family="Arial" font-size="14" letter-spacing="0em"><tspan x="307.355" y="117.854">N4408</tspan></text>
+            </g>
+        </g>
+    </g>
+    <g data-id="C_70 C_73" data-original-id="C_70 C_73" class="">
+        <g data-id="C_70 C_72 C_73 C_74" class="color-b" data-hover="C_99" data-include="C_99" data-original-color="color-b" data-original-id="C_70 C_72 C_73 C_74">
+            <g data-id="S_430" class="section tickets">
+                <rect class="block" x="923" y="654" width="70" height="37" fill="#52C3FF"></rect>
+                <text fill="white" xml:space="preserve" style="white-space: pre" font-family="Arial" font-size="14" letter-spacing="0em"><tspan x="941.142" y="677.854">E331</tspan></text>
+            </g>
+            <g data-id="S_431" class="section tickets">
+                <rect class="block" x="923" y="601" width="70" height="50" fill="#52C3FF"></rect>
+                <text fill="white" xml:space="preserve" style="white-space: pre" font-family="Arial" font-size="14" letter-spacing="0em"><tspan x="941.142" y="631.854">E332</tspan></text>
+            </g>
+            <g data-id="S_432" class="section tickets">
+                <rect class="block" x="923" y="552" width="70" height="45" fill="#52C3FF"></rect>
+                <text fill="white" xml:space="preserve" style="white-space: pre" font-family="Arial" font-size="14" letter-spacing="0em"><tspan x="941.142" y="579.854">E333</tspan></text>
+            </g>
+            <g data-id="S_434" class="section tickets">
+                <rect class="block" x="923" y="452" width="70" height="49" fill="#52C3FF"></rect>
+                <text fill="white" xml:space="preserve" style="white-space: pre" font-family="Arial" font-size="14" letter-spacing="0em"><tspan x="942.142" y="480.854">E335</tspan></text>
+            </g>
+            <g data-id="S_435" class="section tickets">
+                <rect class="block" x="923" y="407" width="70" height="42" fill="#52C3FF"></rect>
+                <text fill="white" xml:space="preserve" style="white-space: pre" font-family="Arial" font-size="14" letter-spacing="0em"><tspan x="942.142" y="432.854">E336</tspan></text>
+            </g>
+        </g>
+        <g data-id="C_70 C_72 C_73 C_74 C_7342" class="color-b" data-hover="C_99" data-include="C_99" data-forced-color="color-c" data-original-color="color-b" data-original-id="C_70 C_72 C_73 C_74 C_7342">
+            <g data-id="S_433 S_28871" class="section tickets">
+                <rect class="block" x="923" y="505" width="70" height="43" fill="#52C3FF"></rect>
+                <text fill="white" xml:space="preserve" style="white-space: pre" font-family="Arial" font-size="14" letter-spacing="0em"><tspan x="941.142" y="531.854">E334</tspan></text>
+            </g>
+        </g>
+        <g data-id="C_71 C_75" class="color-e" data-hover="C_99" data-include="C_99" data-original-color="color-e" data-original-id="C_71 C_75">
+            <g data-id="S_442" class="section">
+                <rect class="block" x="826" y="657" width="72" height="34" fill="#52C3FF"></rect>
+                <text fill="white" xml:space="preserve" style="white-space: pre" font-family="Arial" font-size="14" letter-spacing="0em"><tspan x="845.142" y="678.854">E233</tspan></text>
+            </g>
+            <g data-id="S_443" class="section tickets">
+                <rect class="block" x="826" y="614" width="72" height="39" fill="#52C3FF"></rect>
+                <text fill="white" xml:space="preserve" style="white-space: pre" font-family="Arial" font-size="14" letter-spacing="0em"><tspan x="845.142" y="638.854">E234</tspan></text>
+            </g>
+            <g data-id="S_444" class="section tickets">
+                <rect class="block" x="826" y="573" width="72" height="37" fill="#52C3FF"></rect>
+                <text fill="white" xml:space="preserve" style="white-space: pre" font-family="Arial" font-size="14" letter-spacing="0em"><tspan x="845.142" y="596.854">E235</tspan></text>
+            </g>
+            <g data-id="S_445" class="section tickets">
+                <rect class="block" x="826" y="531" width="72" height="39" fill="#52C3FF"></rect>
+                <text fill="white" xml:space="preserve" style="white-space: pre" font-family="Arial" font-size="14" letter-spacing="0em"><tspan x="845.142" y="555.854">E236</tspan></text>
+            </g>
+            <g data-id="S_446" class="section tickets">
+                <rect class="block" x="826" y="485" width="72" height="42" fill="#52C3FF"></rect>
+                <text fill="white" xml:space="preserve" style="white-space: pre" font-family="Arial" font-size="14" letter-spacing="0em"><tspan x="845.142" y="509.854">E237</tspan></text>
+            </g>
+            <g data-id="S_447" class="section tickets">
+                <rect class="block" x="826" y="444" width="72" height="38" fill="#52C3FF"></rect>
+                <text fill="white" xml:space="preserve" style="white-space: pre" font-family="Arial" font-size="14" letter-spacing="0em"><tspan x="845.142" y="466.854">E238</tspan></text>
+            </g>
+            <g data-id="S_448" class="section tickets">
+                <rect class="block" x="826" y="406" width="72" height="35" fill="#52C3FF"></rect>
+                <text fill="white" xml:space="preserve" style="white-space: pre" font-family="Arial" font-size="14" letter-spacing="0em"><tspan x="845.142" y="427.854">E239</tspan></text>
+            </g>
+            <g data-id="S_436" class="section">
+                <rect class="block" x="764" y="641" width="13" height="50" fill="#52C3FF"></rect>
+                <rect class="block" x="796" y="641" width="24" height="50" fill="#52C3FF"></rect>
+                <text transform="translate(816 649) rotate(90)" fill="white" xml:space="preserve" style="white-space: pre" font-family="Arial" font-size="14" letter-spacing="0em"><tspan x="0.141602" y="12.8535">E133</tspan></text>
+            </g>
+            <g data-id="S_437" class="section">
+                <rect class="block" x="764" y="588" width="13" height="50" fill="#52C3FF"></rect>
+                <rect class="block" x="796" y="588" width="24" height="50" fill="#52C3FF"></rect>
+                <text transform="translate(817 597) rotate(90)" fill="white" xml:space="preserve" style="white-space: pre" font-family="Arial" font-size="14" letter-spacing="0em"><tspan x="0.141602" y="12.8535">E134</tspan></text>
+            </g>
+            <g data-id="S_438" class="section tickets">
+                <rect class="block" x="764" y="534" width="13" height="51" fill="#52C3FF"></rect>
+                <rect class="block" x="796" y="534" width="24" height="51" fill="#52C3FF"></rect>
+                <text transform="translate(816 545) rotate(90)" fill="white" xml:space="preserve" style="white-space: pre" font-family="Arial" font-size="14" letter-spacing="0em"><tspan x="0.141602" y="12.8535">E135</tspan></text>
+            </g>
+            <g data-id="S_439" class="section">
+                <rect class="block" x="765" y="485" width="55" height="39" fill="#52C3FF"></rect>
+                <text fill="white" xml:space="preserve" style="white-space: pre" font-family="Arial" font-size="14" letter-spacing="0em"><tspan x="776.142" y="509.854">E136</tspan></text>
+            </g>
+            <g data-id="S_440" class="section tickets">
+                <rect class="block" x="765" y="444" width="55" height="38" fill="#52C3FF"></rect>
+                <text fill="white" xml:space="preserve" style="white-space: pre" font-family="Arial" font-size="14" letter-spacing="0em"><tspan x="775.142" y="466.854">E137</tspan></text>
+            </g>
+            <g data-id="S_441" class="section tickets">
+                <rect class="block" x="765" y="406" width="55" height="35" fill="#52C3FF"></rect>
+                <text fill="white" xml:space="preserve" style="white-space: pre" font-family="Arial" font-size="14" letter-spacing="0em"><tspan x="776.142" y="427.854">E138</tspan></text>
+            </g>
+        </g>
+    </g>
+    <g data-id="C_70 C_76" data-ticket-colors="C_95: c, C_2638: c, C_1988: c, C_2642: c, C_2798: c, C_3026: c, C_7281: c, C_7342: c, C_7343: c" data-original-id="C_70 C_76" class="">
+        <g data-id="C_70 C_72 C_76 C_77" class="color-b" data-hover="C_99" data-include="C_99" data-original-color="color-b" data-original-id="C_70 C_72 C_76 C_77">
+            <g data-id="S_454" class="section tickets">
+                <rect class="block" x="53" y="651" width="70" height="42" fill="#52C3FF"></rect>
+                <text fill="white" xml:space="preserve" style="white-space: pre" font-family="Arial" font-size="14" letter-spacing="0em"><tspan x="66.3037" y="676.854">W3106</tspan></text>
+            </g>
+            <g data-id="S_453" class="section tickets">
+                <rect class="block" x="53" y="600" width="70" height="47" fill="#52C3FF"></rect>
+                <text fill="white" xml:space="preserve" style="white-space: pre" font-family="Arial" font-size="14" letter-spacing="0em"><tspan x="66.3037" y="628.854">W3105</tspan></text>
+            </g>
+            <g data-id="S_452" class="section tickets">
+                <rect class="block" x="53" y="552" width="70" height="44" fill="#52C3FF"></rect>
+                <text fill="white" xml:space="preserve" style="white-space: pre" font-family="Arial" font-size="14" letter-spacing="0em"><tspan x="66.3037" y="578.854">W3104</tspan></text>
+            </g>
+            <g data-id="S_451" class="section tickets">
+                <rect class="block" x="53" y="501" width="70" height="46" fill="#52C3FF"></rect>
+                <text fill="white" xml:space="preserve" style="white-space: pre" font-family="Arial" font-size="14" letter-spacing="0em"><tspan x="66.3037" y="528.854">W3103</tspan></text>
+            </g>
+            <g data-id="S_450" class="section tickets">
+                <rect class="block" x="53" y="452" width="70" height="45" fill="#52C3FF"></rect>
+                <text fill="white" xml:space="preserve" style="white-space: pre" font-family="Arial" font-size="14" letter-spacing="0em"><tspan x="66.3037" y="479.854">W3102</tspan></text>
+            </g>
+            <g data-id="S_449" class="section tickets">
+                <rect class="block" x="53" y="406" width="70" height="41" fill="#52C3FF"></rect>
+                <text fill="white" xml:space="preserve" style="white-space: pre" font-family="Arial" font-size="14" letter-spacing="0em"><tspan x="66.3037" y="431.854">W3101</tspan></text>
+            </g>
+        </g>
+        <g data-id="C_71 C_78" class="color-e" data-hover="C_99" data-include="C_99" data-original-color="color-e" data-original-id="C_71 C_78">
+            <g data-id="S_472" class="section tickets">
+                <path class="block" d="M270.017 775L242 841.24C256.53 846.301 272.142 849.051 288.397 849.051H298.397V782.684C288.334 781.756 278.774 779.094 270.017 775Z" fill="#52C3FF"></path>
+                <text transform="translate(262.642 830.474) rotate(-75.9496)" fill="white" xml:space="preserve" style="white-space: pre" font-family="Arial" font-size="14" letter-spacing="0em"><tspan x="0.200195" y="12.8535">W212</tspan></text>
+            </g>
+            <g data-id="S_471" class="section tickets">
+                <path class="block" d="M239.051 839.914C220.993 833.186 204.686 822.864 191 809.817L244.913 757C251.379 763.585 258.897 769.133 267.195 773.373L239.051 839.914Z" fill="#52C3FF"></path>
+                <text transform="translate(218.142 807.832) rotate(-57.1236)" fill="white" xml:space="preserve" style="white-space: pre" font-family="Arial" font-size="14" letter-spacing="0em"><tspan x="0.219727" y="12.8535">W211</tspan></text>
+            </g>
+            <g data-id="S_470" class="section tickets">
+                <path class="block" d="M229.078 735C232.723 742.459 237.416 749.312 242.965 755.368L188.967 808.268C176.393 795.764 166.165 780.904 159 764.406L229.078 735Z" fill="#52C3FF"></path>
+                <text transform="translate(184.676 770.222) rotate(-34.2786)" fill="white" xml:space="preserve" style="white-space: pre" font-family="Arial" font-size="14" letter-spacing="0em"><tspan x="0.200195" y="12.8535">W210</tspan></text>
+            </g>
+            <g data-id="S_469" class="section tickets">
+                <path class="block" d="M227.417 731.991L157.444 761.353C150.711 744.896 147 726.881 147 708V704H220.281C221.078 713.898 223.552 723.324 227.417 731.991Z" fill="#52C3FF"></path>
+                <text transform="translate(167.511 722.913) rotate(-14.6662)" fill="white" xml:space="preserve" style="white-space: pre" font-family="Arial" font-size="14" letter-spacing="0em"><tspan x="0.200195" y="12.8535">W209</tspan></text>
+            </g>
+            <g data-id="S_468" class="section tickets">
+                <rect class="block" x="147" y="662" width="71" height="32" fill="#52C3FF"></rect>
+                <text fill="white" xml:space="preserve" style="white-space: pre" font-family="Arial" font-size="14" letter-spacing="0em"><tspan x="164.2" y="682.854">W208</tspan></text>
+            </g>
+            <g data-id="S_467" class="section tickets">
+                <rect class="block" x="147" y="624" width="71" height="35" fill="#52C3FF"></rect>
+                <text fill="white" xml:space="preserve" style="white-space: pre" font-family="Arial" font-size="14" letter-spacing="0em"><tspan x="164.2" y="645.854">W207</tspan></text>
+            </g>
+            <g data-id="S_466" class="section tickets">
+                <rect class="block" x="147" y="586" width="71" height="36" fill="#52C3FF"></rect>
+                <text fill="white" xml:space="preserve" style="white-space: pre" font-family="Arial" font-size="14" letter-spacing="0em"><tspan x="164.2" y="608.854">W206</tspan></text>
+            </g>
+            <g data-id="S_465" class="section tickets">
+                <rect class="block" x="147" y="514" width="71" height="36" fill="#52C3FF"></rect>
+                <text fill="white" xml:space="preserve" style="white-space: pre" font-family="Arial" font-size="14" letter-spacing="0em"><tspan x="164.2" y="537.854">W204</tspan></text>
+            </g>
+            <g data-id="S_464" class="section tickets">
+                <rect class="block" x="147" y="473" width="71" height="38" fill="#52C3FF"></rect>
+                <text fill="white" xml:space="preserve" style="white-space: pre" font-family="Arial" font-size="14" letter-spacing="0em"><tspan x="164.2" y="496.854">W203</tspan></text>
+            </g>
+            <g data-id="S_463" class="section tickets">
+                <rect class="block" x="147" y="442" width="71" height="28" fill="#52C3FF"></rect>
+                <text fill="white" xml:space="preserve" style="white-space: pre" font-family="Arial" font-size="14" letter-spacing="0em"><tspan x="164.2" y="460.854">W202</tspan></text>
+            </g>
+            <g data-id="S_462" class="section tickets">
+                <rect class="block" x="147" y="406" width="71" height="33" fill="#52C3FF"></rect>
+                <text fill="white" xml:space="preserve" style="white-space: pre" font-family="Arial" font-size="14" letter-spacing="0em"><tspan x="164.2" y="427.854">W201</tspan></text>
+            </g>
+            <g data-id="S_461" class="section tickets">
+                <rect class="block" x="230" y="649" width="52" height="45" fill="#52C3FF"></rect>
+                <text fill="white" xml:space="preserve" style="white-space: pre" font-family="Arial" font-size="14" letter-spacing="0em"><tspan x="238.2" y="675.854">W106</tspan></text>
+            </g>
+            <g data-id="S_460" class="section tickets">
+                <rect class="block" x="230" y="598" width="52" height="47" fill="#52C3FF"></rect>
+                <text fill="white" xml:space="preserve" style="white-space: pre" font-family="Arial" font-size="14" letter-spacing="0em"><tspan x="238.2" y="627.854">W105</tspan></text>
+            </g>
+            <g data-id="S_459" class="section tickets">
+                <rect class="block" x="230" y="551" width="52" height="43" fill="#52C3FF"></rect>
+                <text fill="white" xml:space="preserve" style="white-space: pre" font-family="Arial" font-size="14" letter-spacing="0em"><tspan x="238.2" y="577.854">W104</tspan></text>
+            </g>
+            <g data-id="S_458" class="section tickets">
+                <rect class="block" x="230" y="499" width="52" height="49" fill="#52C3FF"></rect>
+                <text fill="white" xml:space="preserve" style="white-space: pre" font-family="Arial" font-size="14" letter-spacing="0em"><tspan x="238.2" y="529.854">W103</tspan></text>
+            </g>
+            <g data-id="S_457" class="section tickets">
+                <rect class="block" x="230" y="451" width="52" height="45" fill="#52C3FF"></rect>
+                <text fill="white" xml:space="preserve" style="white-space: pre" font-family="Arial" font-size="14" letter-spacing="0em"><tspan x="238.2" y="479.854">W102</tspan></text>
+            </g>
+            <g data-id="S_456" class="section tickets">
+                <rect class="block" x="230" y="406" width="52" height="42" fill="#52C3FF"></rect>
+                <text fill="white" xml:space="preserve" style="white-space: pre" font-family="Arial" font-size="14" letter-spacing="0em"><tspan x="238.2" y="431.854">W101</tspan></text>
+            </g>
+            <g data-id="S_455" class="section tickets">
+                <path class="block" d="M223.291 704C226.625 743.922 258.214 775.815 298 779.62V704H223.291Z" fill="#52C3FF"></path>
+                <text fill="white" xml:space="preserve" style="white-space: pre" font-family="Arial" font-size="14" letter-spacing="0em"><tspan x="253.097" y="738.854">WL0</tspan></text>
+            </g>
+        </g>
+    </g>
+</g></svg>

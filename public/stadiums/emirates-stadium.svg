@@ -1,0 +1,537 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="-5.832 -5.832 1051.664 872.683"><g id="viewport-20250902224744847" class="svg-pan-zoom_viewport">
+    <g class="extras">
+        <g class="extra">
+            <path class="extra" d="M689 321H343V539.13H689V321Z" fill="#999997" stroke="white" stroke-width="1.72727"></path>
+            <path class="extra" d="M682.23 327.145H349.77V532.986H682.23V327.145Z" stroke="white" stroke-width="2"></path>
+            <path class="extra" d="M516 327.759V532.371" stroke="white" stroke-width="1.72727" stroke-linecap="square"></path>
+            <path class="extra" d="M516 463.913C534.694 463.913 549.848 448.759 549.848 430.065C549.848 411.372 534.694 396.217 516 396.217C497.306 396.217 482.152 411.372 482.152 430.065C482.152 448.759 497.306 463.913 516 463.913Z" stroke="white" stroke-width="1.72727"></path>
+            <path class="extra" d="M404.98 370.771H349.811V487.517H404.98V370.771Z" stroke="white" stroke-width="1.72727"></path>
+            <path class="extra" d="M372.969 400.264H349.811V458.637H372.969V400.264Z" stroke="white" stroke-width="1.72727"></path>
+            <path class="extra" d="M627.061 370.771H682.231V487.517H627.061V370.771Z" stroke="white" stroke-width="2"></path>
+            <path class="extra" d="M659.073 400.264H682.231V458.637H659.073V400.264Z" stroke="white" stroke-width="1.72727"></path>
+        </g>
+        <text class="stand-name" fill="black" xml:space="preserve" style="white-space: pre" font-family="Arial" font-size="24" font-weight="bold" letter-spacing="0em"><tspan x="442.02" y="859.82">WEST STAND</tspan></text>
+        <text class="stand-name" transform="translate(1039 224) rotate(90)" fill="black" xml:space="preserve" style="white-space: pre" font-family="Arial" font-size="24" font-weight="bold" letter-spacing="0em"><tspan x="121.172" y="18.8203">SOUTH STAND</tspan></text>
+        <text class="stand-name" transform="translate(1.00002 586) rotate(-90)" fill="black" xml:space="preserve" style="white-space: pre" font-family="Arial" font-size="24" font-weight="bold" letter-spacing="0em"><tspan x="69.0039" y="18.8203">NORTH STAND</tspan></text>
+        <text class="stand-name" fill="black" xml:space="preserve" style="white-space: pre" font-family="Arial" font-size="24" font-weight="bold" letter-spacing="0em"><tspan x="444.68" y="19.8203">EAST STAND</tspan></text>
+        <path class="extra" d="M492 696.5H544V660H492V696.5Z" fill="#999997"></path>
+        <path class="extra" d="M525.5 572V612.5H512V572H525.5Z" fill="#999997"></path>
+        <path class="extra" d="M720.52 301.606L727.907 310.999L760.026 285.742L752.639 276.349L720.52 301.606Z" fill="#999997"></path>
+    </g>
+    <g data-id="C_7" class="color-f" data-original-color="color-f" data-original-id="C_7">
+        <g data-id="S_18" class="section">
+            <path class="block" d="M744 351.245V348C744 342.972 743.477 338.067 742.484 333.335L816.175 317.274C816.72 322.107 817 327.021 817 332V347.113L744 351.245Z" fill="#52C3FF"></path>
+            <text fill="white" xml:space="preserve" style="white-space: pre" font-family="Arial" font-size="16" letter-spacing="0em"><tspan x="773.094" y="355.547">23</tspan></text>
+        </g>
+        <g data-id="S_17" class="section tickets">
+            <path class="block" d="M815.664 313.291L741.551 329.444C739.818 323.027 737.208 316.969 733.857 311.409L765.643 286.414L764.064 284.406L796.763 262.312C806.402 277.463 812.991 294.744 815.664 313.291Z" fill="#52C3FF"></path>
+            <text fill="white" xml:space="preserve" style="white-space: pre" font-family="Arial" font-size="16" letter-spacing="0em"><tspan x="768.094" y="306.547">22</tspan></text>
+        </g>
+        <g data-id="S_16" class="section tickets">
+            <path class="block" d="M761.585 281.253L753.311 270.732L721.267 295.93C717.113 292.077 712.496 288.715 707.51 285.937L738.764 212.714C761.461 222.577 780.795 238.729 794.564 258.97L761.585 281.253Z" fill="#52C3FF"></path>
+            <text fill="white" xml:space="preserve" style="white-space: pre" font-family="Arial" font-size="16" letter-spacing="0em"><tspan x="738.094" y="263.547">21</tspan></text>
+        </g>
+        <g data-id="S_15" class="section">
+            <path class="block" d="M735.071 211.177L703.952 284.084C694.597 279.545 684.096 277 673 277H663V202H687C703.981 202 720.201 205.256 735.071 211.177Z" fill="#52C3FF"></path>
+            <text fill="white" xml:space="preserve" style="white-space: pre" font-family="Arial" font-size="16" letter-spacing="0em"><tspan x="677.759" y="248.145">20</tspan></text>
+        </g>
+    </g>
+    <g data-id="C_2" data-original-id="C_2" class="">
+        <g data-id="C_3" class="color-e" data-original-color="color-e" data-original-id="C_3">
+            <g data-id="S_6" class="section tickets">
+                <path class="block" d="M291.428 333.762L218.786 317.619C218.267 322.341 218 327.139 218 332V369H290V348C290 343.123 290.492 338.362 291.428 333.762Z" fill="#52C3FF"></path>
+                <text fill="white" xml:space="preserve" style="white-space: pre" font-family="Arial" font-size="16" letter-spacing="0em"><tspan x="243.094" y="352.547">10</tspan></text>
+            </g>
+            <g data-id="S_5" class="section tickets">
+                <path class="block" d="M290 373V424H218V373H290Z" fill="#52C3FF"></path>
+                <text fill="white" xml:space="preserve" style="white-space: pre" font-family="Arial" font-size="16" letter-spacing="0em"><tspan x="248.047" y="404.547">9</tspan></text>
+            </g>
+            <g data-id="S_4" class="section tickets">
+                <path class="block" d="M290 477V428H218V477H290Z" fill="#52C3FF"></path>
+                <text fill="white" xml:space="preserve" style="white-space: pre" font-family="Arial" font-size="16" letter-spacing="0em"><tspan x="248.047" y="457.547">8</tspan></text>
+            </g>
+            <g data-id="S_3" class="section tickets">
+                <path class="block" d="M290 481V510C290 512.613 290.141 515.194 290.416 517.734L218.398 536.253C218.134 532.87 218 529.451 218 526V481H290Z" fill="#52C3FF"></path>
+                <text fill="white" xml:space="preserve" style="white-space: pre" font-family="Arial" font-size="16" letter-spacing="0em"><tspan x="249.047" y="508.547">7</tspan></text>
+            </g>
+            <g data-id="S_2" class="section tickets">
+                <path class="block" d="M301.544 548.821C296.279 540.774 292.603 531.593 290.963 521.724L218.776 540.286C221.072 561.287 228.369 580.784 239.451 597.561L301.544 548.821Z" fill="#52C3FF"></path>
+                <text fill="white" xml:space="preserve" style="white-space: pre" font-family="Arial" font-size="16" letter-spacing="0em"><tspan x="255.047" y="558.547">6</tspan></text>
+            </g>
+            <g data-id="S_1" class="section tickets">
+                <path class="block" d="M303.831 552.111C310.272 560.841 318.665 568.043 328.366 573.072L294.279 644.416C273.114 634.799 254.981 619.674 241.712 600.871L303.831 552.111Z" fill="#52C3FF"></path>
+                <text fill="white" xml:space="preserve" style="white-space: pre" font-family="Arial" font-size="16" letter-spacing="0em"><tspan x="285.047" y="600.547">5</tspan></text>
+            </g>
+            <g data-id="S_14" class="section tickets">
+                <path class="block" d="M711.264 569.817C718.351 565.274 724.578 559.506 729.645 552.813L792.334 602.204C780.14 619.03 764.013 632.82 745.302 642.225L711.264 569.817Z" fill="#52C3FF"></path>
+                <text fill="white" xml:space="preserve" style="white-space: pre" font-family="Arial" font-size="16" letter-spacing="0em"><tspan x="737.094" y="600.547">28</tspan></text>
+            </g>
+            <g data-id="S_13" class="section tickets">
+                <path class="block" d="M742.991 521.998C741.278 532.063 737.446 541.406 731.971 549.553L794.635 598.925C806.547 581.378 814.28 560.765 816.405 538.516L742.991 521.998Z" fill="#52C3FF"></path>
+                <text fill="white" xml:space="preserve" style="white-space: pre" font-family="Arial" font-size="16" letter-spacing="0em"><tspan x="765.094" y="558.547">27</tspan></text>
+            </g>
+            <g data-id="S_8" class="section tickets">
+                <path class="block" d="M244.433 253.415C257.936 235.646 275.908 221.458 296.674 212.525L328.922 284.643C320.212 289.061 312.536 295.223 306.352 302.669L244.433 253.415Z" fill="#52C3FF"></path>
+                <text fill="white" xml:space="preserve" style="white-space: pre" font-family="Arial" font-size="16" letter-spacing="0em"><tspan x="279.094" y="264.547">12</tspan></text>
+            </g>
+            <g data-id="S_7" class="section tickets">
+                <path class="block" d="M242.06 256.639C230.273 273.179 222.262 292.596 219.287 313.633L292.337 329.866C294.655 321.065 298.621 312.932 303.884 305.817L242.06 256.639Z" fill="#52C3FF"></path>
+                <text fill="white" xml:space="preserve" style="white-space: pre" font-family="Arial" font-size="16" letter-spacing="0em"><tspan x="250.188" y="304.547">11</tspan></text>
+            </g>
+            <g data-id="S_12" class="section tickets">
+                <path class="block" d="M743.552 518.024C743.848 515.39 744 512.713 744 510V479H817V526C817 528.852 816.908 531.682 816.727 534.489L743.552 518.024Z" fill="#52C3FF"></path>
+                <text fill="white" xml:space="preserve" style="white-space: pre" font-family="Arial" font-size="16" letter-spacing="0em"><tspan x="771.094" y="507.547">26</tspan></text>
+            </g>
+            <g data-id="S_11" class="section tickets">
+                <path class="block" d="M744 429V475H817V429H744Z" fill="#52C3FF"></path>
+                <text fill="white" xml:space="preserve" style="white-space: pre" font-family="Arial" font-size="16" letter-spacing="0em"><tspan x="772.094" y="457.547">25</tspan></text>
+            </g>
+            <g data-id="S_10" class="section tickets">
+                <path class="block" d="M744 425V373H817V425H744Z" fill="#52C3FF"></path>
+                <text fill="white" xml:space="preserve" style="white-space: pre" font-family="Arial" font-size="16" letter-spacing="0em"><tspan x="772.094" y="404.547">24</tspan></text>
+            </g>
+            <g data-id="S_9" class="section tickets">
+                <path class="block" d="M817 347.113L744 351.245V369H817V347.113Z" fill="#52C3FF"></path>
+                <text fill="white" xml:space="preserve" style="white-space: pre" font-family="Arial" font-size="16" letter-spacing="0em"><tspan x="773.094" y="355.547">23</tspan></text>
+            </g>
+        </g>
+        <g data-id="C_8 C_10" class="color-c" data-original-color="color-c" data-original-id="C_8 C_10">
+            <g data-id="S_83" class="section">
+                <path class="block" d="M246.462 665.544C235.558 658.363 225.444 650.081 216.278 640.856L245.989 612.893C252.33 620.33 259.469 627.065 267.275 632.965L246.462 665.544Z" fill="#52C3FF"></path>
+                <text fill="white" xml:space="preserve" style="white-space: pre" font-family="Arial" font-size="16" letter-spacing="0em"><tspan x="228.312" y="643.547">C46</tspan></text>
+            </g>
+            <g data-id="S_82" class="section tickets">
+                <path class="block" d="M270.509 635.334C277.898 640.581 285.842 645.097 294.235 648.778L278.657 682.531C268.58 678.408 258.94 673.437 249.825 667.708L270.509 635.334Z" fill="#52C3FF"></path>
+                <text fill="white" xml:space="preserve" style="white-space: pre" font-family="Arial" font-size="16" letter-spacing="0em"><tspan x="257.312" y="664.547">C45</tspan></text>
+            </g>
+            <g data-id="S_117" class="section">
+                <path class="block" d="M747.005 645.847C753.724 642.476 760.121 638.557 766.136 634.148L789.265 664.393C780.878 670.049 772.011 675.049 762.739 679.317L747.005 645.847Z" fill="#52C3FF"></path>
+                <text fill="white" xml:space="preserve" style="white-space: pre" font-family="Arial" font-size="16" letter-spacing="0em"><tspan x="752.312" y="661.547">C80</tspan></text>
+            </g>
+            <g data-id="S_116" class="section tickets">
+                <path class="block" d="M818.405 640.165L788.305 613.714C782.582 620.318 776.225 626.357 769.327 631.735L792.561 662.119C801.826 655.581 810.475 648.228 818.405 640.165Z" fill="#52C3FF"></path>
+                <text fill="white" xml:space="preserve" style="white-space: pre" font-family="Arial" font-size="16" letter-spacing="0em"><tspan x="778.312" y="643.547">C79</tspan></text>
+            </g>
+            <g data-id="S_115" class="section tickets">
+                <path class="block" d="M821.182 637.281C828.505 629.513 835.176 621.123 841.107 612.198L805.677 588.283C801.489 596.246 796.523 603.736 790.88 610.652L821.182 637.281Z" fill="#52C3FF"></path>
+                <text fill="white" xml:space="preserve" style="white-space: pre" font-family="Arial" font-size="16" letter-spacing="0em"><tspan x="800.312" y="618.547">C78</tspan></text>
+            </g>
+            <g data-id="S_114" class="section tickets">
+                <path class="block" d="M861.109 572.684C856.45 585.438 850.452 597.548 843.286 608.843L807.499 584.687C812.17 575.115 815.733 564.903 818.023 554.219L861.109 572.684Z" fill="#52C3FF"></path>
+                <text fill="white" xml:space="preserve" style="white-space: pre" font-family="Arial" font-size="16" letter-spacing="0em"><tspan x="819.312" y="585.547">C77</tspan></text>
+            </g>
+            <g data-id="S_113" class="section tickets">
+                <path class="block" d="M862.444 568.905C867.21 554.936 870.383 540.229 871.744 525H821V526C821 534.266 820.252 542.356 818.819 550.208L862.444 568.905Z" fill="#52C3FF"></path>
+                <text fill="white" xml:space="preserve" style="white-space: pre" font-family="Arial" font-size="16" letter-spacing="0em"><tspan x="829.312" y="547.547">C76</tspan></text>
+            </g>
+            <g data-id="S_112" class="section tickets">
+                <path class="block" d="M872.5 484V508C872.5 512.37 872.351 516.705 872.059 521H821V484H872.5Z" fill="#52C3FF"></path>
+                <text fill="white" xml:space="preserve" style="white-space: pre" font-family="Arial" font-size="16" letter-spacing="0em"><tspan x="831.312" y="508.547">C75</tspan></text>
+            </g>
+            <g data-id="S_111" class="section tickets">
+                <path class="block" d="M872.5 480V423H821V480H872.5Z" fill="#52C3FF"></path>
+                <text fill="white" xml:space="preserve" style="white-space: pre" font-family="Arial" font-size="16" letter-spacing="0em"><tspan x="831.312" y="457.547">C74</tspan></text>
+            </g>
+            <g data-id="S_110" class="section tickets">
+                <path class="block" d="M872.5 368V419H821V368H872.5Z" fill="#52C3FF"></path>
+                <text fill="white" xml:space="preserve" style="white-space: pre" font-family="Arial" font-size="16" letter-spacing="0em"><tspan x="831.312" y="399.547">C73</tspan></text>
+            </g>
+            <g data-id="S_109" class="section tickets">
+                <path class="block" d="M872.5 350C872.5 339.527 871.646 329.254 870.004 319.246L820.805 324.713C820.935 327.126 821 329.555 821 332V364H872.5V350Z" fill="#52C3FF"></path>
+                <text fill="white" xml:space="preserve" style="white-space: pre" font-family="Arial" font-size="16" letter-spacing="0em"><tspan x="831.312" y="350.547">C72</tspan></text>
+            </g>
+            <g data-id="S_108" class="section tickets">
+                <path class="block" d="M859.334 280.651C863.717 291.725 867.082 303.312 869.313 315.299L820.532 320.719C819.915 313.322 818.698 306.095 816.928 299.088L859.334 280.651Z" fill="#52C3FF"></path>
+                <text fill="white" xml:space="preserve" style="white-space: pre" font-family="Arial" font-size="16" letter-spacing="0em"><tspan x="829.312" y="309.547">C71</tspan></text>
+            </g>
+            <g data-id="S_107" class="section tickets">
+                <path class="block" d="M857.822 276.947C853.184 265.926 847.529 255.438 840.974 245.601L803.878 266.411C808.939 275.409 812.99 285.051 815.879 295.183L857.822 276.947Z" fill="#52C3FF"></path>
+                <text fill="white" xml:space="preserve" style="white-space: pre" font-family="Arial" font-size="16" letter-spacing="0em"><tspan x="816.312" y="276.547">C70</tspan></text>
+            </g>
+            <g data-id="S_106" class="section tickets">
+                <path class="block" d="M816.637 216.061C824.759 224.104 832.153 232.881 838.712 242.284L801.865 262.954C798.006 256.548 793.626 250.491 788.784 244.841L816.637 216.061Z" fill="#52C3FF"></path>
+                <text fill="white" xml:space="preserve" style="white-space: pre" font-family="Arial" font-size="16" letter-spacing="0em"><tspan x="798.312" y="246.547">C69</tspan></text>
+            </g>
+            <g data-id="S_105" class="section tickets">
+                <path class="block" d="M813.765 213.276C805 204.954 795.435 197.466 785.198 190.939L764.394 222.597C772.319 228.213 779.607 234.669 786.128 241.834L813.765 213.276Z" fill="#52C3FF"></path>
+                <text fill="white" xml:space="preserve" style="white-space: pre" font-family="Arial" font-size="16" letter-spacing="0em"><tspan x="774.312" y="221.547">C68</tspan></text>
+            </g>
+            <g data-id="S_104" class="section">
+                <path class="block" d="M741.156 209.395L754.971 175.317C764.311 179.116 773.278 183.642 781.801 188.824L761.096 220.332C754.803 216.148 748.136 212.482 741.156 209.395Z" fill="#52C3FF"></path>
+                <text fill="white" xml:space="preserve" style="white-space: pre" font-family="Arial" font-size="16" letter-spacing="0em"><tspan x="747.312" y="203.547">C67</tspan></text>
+            </g>
+            <g data-id="S_95" class="section">
+                <path class="block" d="M270.815 222.449C278.354 217.128 286.466 212.565 295.04 208.872L279.882 174.973C269.396 179.177 259.375 184.297 249.919 190.233L270.815 222.449Z" fill="#52C3FF"></path>
+                <text fill="white" xml:space="preserve" style="white-space: pre" font-family="Arial" font-size="16" letter-spacing="0em"><tspan x="258.312" y="204.547">C58</tspan></text>
+            </g>
+            <g data-id="S_94" class="section">
+                <path class="block" d="M219.686 213.8L250.032 240.576C255.403 234.823 261.275 229.544 267.578 224.807L246.554 192.396C236.95 198.712 227.958 205.883 219.686 213.8Z" fill="#52C3FF"></path>
+                <text fill="white" xml:space="preserve" style="white-space: pre" font-family="Arial" font-size="16" letter-spacing="0em"><tspan x="229.312" y="222.547">C57</tspan></text>
+            </g>
+            <g data-id="S_93" class="section">
+                <path class="block" d="M194.665 243.183C201.231 233.652 208.652 224.755 216.817 216.604L247.346 243.54C241.3 250.413 235.948 257.911 231.398 265.923L194.665 243.183Z" fill="#52C3FF"></path>
+                <text fill="white" xml:space="preserve" style="white-space: pre" font-family="Arial" font-size="16" letter-spacing="0em"><tspan x="207.312" y="247.547">C56</tspan></text>
+            </g>
+            <g data-id="S_92" class="section">
+                <path class="block" d="M175.262 279.164L219.652 293.369C222.162 285.019 225.465 277.012 229.472 269.435L192.429 246.504C185.692 256.739 179.927 267.669 175.262 279.164Z" fill="#52C3FF"></path>
+                <text fill="white" xml:space="preserve" style="white-space: pre" font-family="Arial" font-size="16" letter-spacing="0em"><tspan x="188.312" y="276.547">C55</tspan></text>
+            </g>
+            <g data-id="S_91" class="section">
+                <path class="block" d="M163.278 324C165.248 309.726 168.815 295.962 173.795 282.894L218.558 297.219C216.249 305.834 214.777 314.792 214.235 324H163.278Z" fill="#52C3FF"></path>
+                <text fill="white" xml:space="preserve" style="white-space: pre" font-family="Arial" font-size="16" letter-spacing="0em"><tspan x="174.312" y="312.547">C54</tspan></text>
+            </g>
+            <g data-id="S_90" class="section">
+                <path class="block" d="M161.5 364H214V332C214 330.662 214.02 329.329 214.059 328H162.77C161.931 335.217 161.5 342.558 161.5 350V364Z" fill="#52C3FF"></path>
+                <text fill="white" xml:space="preserve" style="white-space: pre" font-family="Arial" font-size="16" letter-spacing="0em"><tspan x="173.312" y="352.547">C53</tspan></text>
+            </g>
+            <g data-id="S_89" class="section">
+                <path class="block" d="M161.5 421V368H214V421H161.5Z" fill="#52C3FF"></path>
+                <text fill="white" xml:space="preserve" style="white-space: pre" font-family="Arial" font-size="16" letter-spacing="0em"><tspan x="173.312" y="400.547">C52</tspan></text>
+            </g>
+            <g data-id="S_88" class="section">
+                <path class="block" d="M161.5 478H214V425H161.5V478Z" fill="#52C3FF"></path>
+                <text fill="white" xml:space="preserve" style="white-space: pre" font-family="Arial" font-size="16" letter-spacing="0em"><tspan x="173.312" y="457.547">C51</tspan></text>
+            </g>
+            <g data-id="S_87" class="section">
+                <path class="block" d="M162.427 526.816C161.814 520.627 161.5 514.35 161.5 508V482H214V523.133L162.427 526.816Z" fill="#52C3FF"></path>
+                <text fill="white" xml:space="preserve" style="white-space: pre" font-family="Arial" font-size="16" letter-spacing="0em"><tspan x="173.312" y="509.547">C50</tspan></text>
+            </g>
+            <g data-id="S_86" class="section">
+                <path class="block" d="M170.961 567.13L216.51 551.947C214.934 543.913 214.076 535.622 214.005 527.143L162.864 530.795C164.375 543.327 167.115 555.48 170.961 567.13Z" fill="#52C3FF"></path>
+                <text fill="white" xml:space="preserve" style="white-space: pre" font-family="Arial" font-size="16" letter-spacing="0em"><tspan x="174.076" y="550.267">C49</tspan></text>
+            </g>
+            <g data-id="S_85" class="section">
+                <path class="block" d="M188.806 605.771C182.158 594.833 176.591 583.165 172.255 570.915L217.345 555.885C219.433 565.054 222.462 573.866 226.325 582.212L188.806 605.771Z" fill="#52C3FF"></path>
+                <text fill="white" xml:space="preserve" style="white-space: pre" font-family="Arial" font-size="16" letter-spacing="0em"><tspan x="186.312" y="584.547">C48</tspan></text>
+            </g>
+            <g data-id="S_84" class="section">
+                <path class="block" d="M213.488 637.988L243.434 609.805C237.506 602.418 232.344 594.389 228.07 585.84L190.92 609.167C197.507 619.503 205.073 629.154 213.488 637.988Z" fill="#52C3FF"></path>
+                <text fill="white" xml:space="preserve" style="white-space: pre" font-family="Arial" font-size="16" letter-spacing="0em"><tspan x="204.312" y="616.547">C47</tspan></text>
+            </g>
+        </g>
+        <g data-id="C_1198" class="color-c" data-original-color="color-c" data-original-id="C_1198">
+            <g data-id="S_1198" class="section">
+                <path class="block" d="M142.5 350C142.5 263.003 196.039 188.51 271.966 157.673L278.128 171.365C207.414 199.843 157.5 269.093 157.5 350V508C157.5 588.421 206.815 657.323 276.854 686.116L270.545 699.744C195.372 668.558 142.5 594.453 142.5 508V350Z" fill="#52C3FF"></path>
+                <path class="block" d="M762.365 157.808L756.641 171.677C826.948 200.346 876.5 269.386 876.5 350V508C876.5 585.71 830.453 652.665 764.156 683.069L770.475 696.678C841.899 663.889 891.5 591.737 891.5 508V350C891.5 263.129 838.117 188.727 762.365 157.808Z" fill="#52C3FF"></path>
+            </g>
+        </g>
+        <g data-id="C_2 C_4" class="color-b" data-hover="C_10 C_1198" data-include="C_10 C_1198" data-original-color="color-b" data-original-id="C_2 C_4">
+            <g data-id="S_32" class="section">
+                <path class="block" d="M247.961 101.174C232.902 108.654 218.652 116.833 205.219 125.653L236.47 171.522C247.456 164.519 259.132 158.503 271.374 153.598L247.961 101.174Z" fill="#52C3FF"></path>
+                <text fill="white" xml:space="preserve" style="white-space: pre" font-family="Arial" font-size="16" letter-spacing="0em"><tspan x="226.141" y="144.547">108</tspan></text>
+            </g>
+            <g data-id="S_31" class="section tickets">
+                <path class="block" d="M201.887 127.866C187.619 137.444 174.292 147.754 161.914 158.726L201.788 199.118C211.382 189.692 221.872 181.174 233.117 173.704L201.887 127.866Z" fill="#52C3FF"></path>
+                <text fill="white" xml:space="preserve" style="white-space: pre" font-family="Arial" font-size="16" letter-spacing="0em"><tspan x="184.141" y="170.547">107</tspan></text>
+            </g>
+            <g data-id="S_30" class="section tickets">
+                <path class="block" d="M158.932 161.399C145.911 173.198 133.967 185.741 123.111 198.94L175.13 230.998C182.211 220.614 190.192 210.893 198.961 201.948L158.932 161.399Z" fill="#52C3FF"></path>
+                <text fill="white" xml:space="preserve" style="white-space: pre" font-family="Arial" font-size="16" letter-spacing="0em"><tspan x="149.141" y="205.547">106</tspan></text>
+            </g>
+            <g data-id="S_29" class="section">
+                <path class="block" d="M120.567 202.07C109.773 215.507 100.09 229.606 91.5276 244.278L155.082 267.766C160.034 256.042 166.013 244.858 172.907 234.326L120.567 202.07Z" fill="#52C3FF"></path>
+                <text fill="white" xml:space="preserve" style="white-space: pre" font-family="Arial" font-size="16" letter-spacing="0em"><tspan x="119.141" y="242.547">105</tspan></text>
+            </g>
+            <g data-id="S_28" class="section tickets">
+                <path class="block" d="M89.5031 247.795C79.9048 264.695 71.776 282.338 65.1319 300.587L142.507 308.819C145.055 295.908 148.778 283.419 153.56 271.468L89.5031 247.795Z" fill="#52C3FF"></path>
+                <text fill="white" xml:space="preserve" style="white-space: pre" font-family="Arial" font-size="16" letter-spacing="0em"><tspan x="95.1406" y="288.547">104</tspan></text>
+            </g>
+            <g data-id="S_27" class="section tickets">
+                <path class="block" d="M63.7466 304.462C57.5473 322.127 52.7273 340.346 49.3 359H138.5V350C138.5 337.295 139.62 324.851 141.767 312.763L63.7466 304.462Z" fill="#52C3FF"></path>
+                <text fill="white" xml:space="preserve" style="white-space: pre" font-family="Arial" font-size="16" letter-spacing="0em"><tspan x="83.3583" y="341.471">103</tspan></text>
+            </g>
+            <g data-id="S_26" class="section">
+                <path class="block" d="M48.5876 363C45.3206 381.939 43.4809 401.314 43.0825 421H138.5V363H48.5876Z" fill="#52C3FF"></path>
+                <text fill="white" xml:space="preserve" style="white-space: pre" font-family="Arial" font-size="16" letter-spacing="0em"><tspan x="76.1406" y="398.547">102</tspan></text>
+            </g>
+            <g data-id="S_25" class="section tickets">
+                <path class="block" d="M43.0215 425C43.0072 426.39 43 427.781 43 429.173C43 448.485 44.5877 467.461 47.6919 486H138.5V425H43.0215Z" fill="#52C3FF"></path>
+                <text fill="white" xml:space="preserve" style="white-space: pre" font-family="Arial" font-size="16" letter-spacing="0em"><tspan x="77.1406" y="461.547">101</tspan></text>
+            </g>
+            <g data-id="S_24" class="section tickets">
+                <path class="block" d="M48.3864 490C51.9292 509.701 57.1904 528.897 64.084 547.466L140.382 536.339C139.141 527.07 138.5 517.61 138.5 508V490H48.3864Z" fill="#52C3FF"></path>
+                <text fill="white" xml:space="preserve" style="white-space: pre" font-family="Arial" font-size="16" letter-spacing="0em"><tspan x="82.1406" y="522.547">100</tspan></text>
+            </g>
+            <g data-id="S_23" class="section">
+                <path class="block" d="M65.5329 551.297C72.3033 568.876 80.545 585.88 90.1839 602.203L150.705 578.98C146.288 566.579 142.996 553.644 140.951 540.299L65.5329 551.297Z" fill="#52C3FF"></path>
+                <text fill="white" xml:space="preserve" style="white-space: pre" font-family="Arial" font-size="16" letter-spacing="0em"><tspan x="103.094" y="573.547">99</tspan></text>
+            </g>
+            <g data-id="S_22" class="section">
+                <path class="block" d="M92.2689 605.688C101.552 620.998 112.074 635.695 123.773 649.692L169.608 618.471C162.699 607.212 156.814 595.257 152.083 582.736L92.2689 605.688Z" fill="#52C3FF"></path>
+                <text fill="white" xml:space="preserve" style="white-space: pre" font-family="Arial" font-size="16" letter-spacing="0em"><tspan x="125.094" y="620.547">98</tspan></text>
+            </g>
+            <g data-id="S_21" class="section">
+                <path class="block" d="M126.369 652.763C137.037 665.248 148.652 677.161 161.168 688.438L195.72 652.673C186.817 643.183 178.78 632.87 171.734 621.862L126.369 652.763Z" fill="#52C3FF"></path>
+                <text fill="white" xml:space="preserve" style="white-space: pre" font-family="Arial" font-size="16" letter-spacing="0em"><tspan x="152.465" y="659.41">97</tspan></text>
+            </g>
+            <g data-id="S_20" class="section">
+                <path class="block" d="M164.155 691.102C176.225 701.759 189.112 711.833 202.775 721.269L229.356 681.739C218.242 674.007 207.905 665.236 198.486 655.567L164.155 691.102Z" fill="#52C3FF"></path>
+                <text fill="white" xml:space="preserve" style="white-space: pre" font-family="Arial" font-size="16" letter-spacing="0em"><tspan x="190.413" y="691.046">96</tspan></text>
+            </g>
+            <g data-id="S_19" class="section tickets">
+                <path class="block" d="M206.077 723.526C218.542 731.964 231.639 739.876 245.34 747.221L266.419 702.344C254.567 697.24 243.275 691.083 232.661 683.992L206.077 723.526Z" fill="#52C3FF"></path>
+                <text fill="white" xml:space="preserve" style="white-space: pre" font-family="Arial" font-size="16" letter-spacing="0em"><tspan x="228.361" y="717.937">95</tspan></text>
+            </g>
+            <g data-id="S_46" class="section">
+                <path class="block" d="M769.241 701.62C780.999 696.436 792.197 690.212 802.716 683.065L829.296 722.593C816.904 731.051 803.881 738.988 790.256 746.362L769.241 701.62Z" fill="#52C3FF"></path>
+                <text fill="white" xml:space="preserve" style="white-space: pre" font-family="Arial" font-size="16" letter-spacing="0em"><tspan x="784.141" y="719.547">130</tspan></text>
+            </g>
+            <g data-id="S_45" class="section">
+                <path class="block" d="M806.003 680.785C816.994 673.01 827.211 664.213 836.514 654.532L870.922 690.148C858.943 700.801 846.153 710.878 832.589 720.323L806.003 680.785Z" fill="#52C3FF"></path>
+                <text fill="white" xml:space="preserve" style="white-space: pre" font-family="Arial" font-size="16" letter-spacing="0em"><tspan x="822.141" y="691.547">129</tspan></text>
+            </g>
+            <g data-id="S_44" class="section">
+                <path class="block" d="M839.262 651.619C848.088 642.082 856.046 631.73 863.011 620.689L908.537 651.699C897.924 664.214 886.363 676.16 873.9 687.473L839.262 651.619Z" fill="#52C3FF"></path>
+                <text fill="white" xml:space="preserve" style="white-space: pre" font-family="Arial" font-size="16" letter-spacing="0em"><tspan x="857.141" y="657.547">128</tspan></text>
+            </g>
+            <g data-id="S_43" class="section tickets">
+                <path class="block" d="M865.116 617.282C871.835 606.17 877.56 594.39 882.169 582.065L942.108 605.065C932.969 620.208 922.62 634.755 911.12 648.619L865.116 617.282Z" fill="#52C3FF"></path>
+                <text fill="white" xml:space="preserve" style="white-space: pre" font-family="Arial" font-size="16" letter-spacing="0em"><tspan x="887.141" y="618.547">127</tspan></text>
+            </g>
+            <g data-id="S_42" class="section tickets">
+                <path class="block" d="M883.534 578.304C887.953 565.762 891.224 552.677 893.218 539.178L968.883 550.212C962.121 567.952 953.863 585.109 944.185 601.577L883.534 578.304Z" fill="#52C3FF"></path>
+                <text fill="white" xml:space="preserve" style="white-space: pre" font-family="Arial" font-size="16" letter-spacing="0em"><tspan x="910.141" y="571.547">126</tspan></text>
+            </g>
+            <g data-id="S_41" class="section tickets">
+                <path class="block" d="M895.5 508V490H985.614C982.14 509.317 977.014 528.148 970.318 546.379L893.765 535.215C894.91 526.305 895.5 517.221 895.5 508Z" fill="#52C3FF"></path>
+                <text fill="white" xml:space="preserve" style="white-space: pre" font-family="Arial" font-size="16" letter-spacing="0em"><tspan x="923.141" y="519.547">125</tspan></text>
+            </g>
+            <g data-id="S_40" class="section">
+                <path class="block" d="M895.5 425H990.979C990.993 426.39 991 427.781 991 429.173C991 448.485 989.412 467.461 986.308 486H895.5V425Z" fill="#52C3FF"></path>
+                <text fill="white" xml:space="preserve" style="white-space: pre" font-family="Arial" font-size="16" letter-spacing="0em"><tspan x="922.966" y="460.105">124</tspan></text>
+            </g>
+            <g data-id="S_39" class="section tickets">
+                <path class="block" d="M895.5 363V421H990.917C990.519 401.314 988.679 381.939 985.412 363H895.5Z" fill="#52C3FF"></path>
+                <text fill="white" xml:space="preserve" style="white-space: pre" font-family="Arial" font-size="16" letter-spacing="0em"><tspan x="922.966" y="398.415">123</tspan></text>
+            </g>
+            <g data-id="S_38" class="section tickets">
+                <path class="block" d="M895.5 350C895.5 337.675 894.446 325.596 892.422 313.849L970.626 305.529C976.646 322.86 981.342 340.721 984.7 359H895.5V350Z" fill="#52C3FF"></path>
+                <text fill="white" xml:space="preserve" style="white-space: pre" font-family="Arial" font-size="16" letter-spacing="0em"><tspan x="922.966" y="341.47">122</tspan></text>
+            </g>
+            <g data-id="S_37" class="section tickets">
+                <path class="block" d="M880.914 272.662C885.6 284.585 889.235 297.037 891.704 309.903L969.254 301.653C962.687 283.432 954.643 265.813 945.137 248.927L880.914 272.662Z" fill="#52C3FF"></path>
+                <text fill="white" xml:space="preserve" style="white-space: pre" font-family="Arial" font-size="16" letter-spacing="0em"><tspan x="907.141" y="288.547">121</tspan></text>
+            </g>
+            <g data-id="S_36" class="section">
+                <path class="block" d="M861.843 235.48C868.651 246.03 874.545 257.225 879.415 268.952L943.128 245.406C934.633 230.722 925.02 216.608 914.299 203.153L861.843 235.48Z" fill="#52C3FF"></path>
+                <text fill="white" xml:space="preserve" style="white-space: pre" font-family="Arial" font-size="16" letter-spacing="0em"><tspan x="885.141" y="243.547">120</tspan></text>
+            </g>
+            <g data-id="S_35" class="section">
+                <path class="block" d="M836.032 202.967C844.73 211.959 852.637 221.72 859.642 232.138L911.769 200.014C900.971 186.779 889.085 174.198 876.122 162.357L836.032 202.967Z" fill="#52C3FF"></path>
+                <text fill="white" xml:space="preserve" style="white-space: pre" font-family="Arial" font-size="16" letter-spacing="0em"><tspan x="856.234" y="205.547">119</tspan></text>
+            </g>
+            <g data-id="S_34" class="section">
+                <path class="block" d="M802.256 174.624C813.378 182.138 823.746 190.682 833.224 200.118L873.151 159.673C860.869 148.701 847.644 138.382 833.484 128.79L802.256 174.624Z" fill="#52C3FF"></path>
+                <text fill="white" xml:space="preserve" style="white-space: pre" font-family="Arial" font-size="16" letter-spacing="0em"><tspan x="823.234" y="170.547">118</tspan></text>
+            </g>
+            <g data-id="S_33" class="section tickets">
+                <path class="block" d="M764.32 154.285C776.461 159.272 788.036 165.357 798.92 172.416L830.161 126.563C816.81 117.716 802.646 109.506 787.674 101.991L764.32 154.285Z" fill="#52C3FF"></path>
+                <text fill="white" xml:space="preserve" style="white-space: pre" font-family="Arial" font-size="16" letter-spacing="0em"><tspan x="782.234" y="145.547">117</tspan></text>
+            </g>
+        </g>
+    </g>
+    <g data-id="C_1" data-original-id="C_1" class="">
+        <g data-id="C_5" class="color-d" data-original-color="color-d" data-original-id="C_5">
+            <g data-id="S_50" class="section tickets">
+                <path class="block" d="M297.948 646.015L331.968 574.812C338.513 577.749 345.584 579.723 353 580.554V656H348C330.262 656 313.354 652.448 297.948 646.015Z" fill="#52C3FF"></path>
+                <text fill="white" xml:space="preserve" style="white-space: pre" font-family="Arial" font-size="16" letter-spacing="0em"><tspan x="328.047" y="621.547">4</tspan></text>
+            </g>
+            <g data-id="S_49" class="section tickets">
+                <path class="block" d="M357 656V580.889C358.324 580.963 359.658 581 361 581H409V656H357Z" fill="#52C3FF"></path>
+                <text fill="white" xml:space="preserve" style="white-space: pre" font-family="Arial" font-size="16" letter-spacing="0em"><tspan x="378.047" y="624.547">3</tspan></text>
+            </g>
+            <g data-id="S_48" class="section tickets">
+                <path class="block" d="M461 581H413V656H461V581Z" fill="#52C3FF"></path>
+                <text fill="white" xml:space="preserve" style="white-space: pre" font-family="Arial" font-size="16" letter-spacing="0em"><tspan x="432.047" y="624.547">2</tspan></text>
+            </g>
+            <g data-id="S_47" class="section tickets">
+                <path class="block" d="M508 581V616.5H513V656H465V581H508Z" fill="#52C3FF"></path>
+                <text fill="white" xml:space="preserve" style="white-space: pre" font-family="Arial" font-size="16" letter-spacing="0em"><tspan x="483.047" y="624.547">1</tspan></text>
+            </g>
+            <g data-id="S_52" class="section tickets">
+                <path class="block" d="M626 581H672V656H626V581Z" fill="#52C3FF"></path>
+                <text fill="white" xml:space="preserve" style="white-space: pre" font-family="Arial" font-size="16" letter-spacing="0em"><tspan x="638.888" y="624.611">30</tspan></text>
+            </g>
+            <g data-id="S_51" class="section tickets">
+                <path class="block" d="M707.819 571.89L741.701 643.966C725.074 651.689 706.54 656 687 656H676V580.938C687.529 580.458 698.348 577.23 707.819 571.89Z" fill="#52C3FF"></path>
+                <text fill="white" xml:space="preserve" style="white-space: pre" font-family="Arial" font-size="16" letter-spacing="0em"><tspan x="692.094" y="623.547">29</tspan></text>
+            </g>
+            <g data-id="S_54" class="section tickets">
+                <path class="block" d="M529.5 581H568V656H517V616.5H529.5V581Z" fill="#52C3FF"></path>
+                <text fill="white" xml:space="preserve" style="white-space: pre" font-family="Arial" font-size="16" letter-spacing="0em"><tspan x="534.094" y="624.547">32</tspan></text>
+            </g>
+            <g data-id="S_53" class="section tickets">
+                <path class="block" d="M572 581V656H622V581H572Z" fill="#52C3FF"></path>
+                <text fill="white" xml:space="preserve" style="white-space: pre" font-family="Arial" font-size="16" letter-spacing="0em"><tspan x="588.094" y="624.547">31</tspan></text>
+            </g>
+            <g data-id="S_55" class="section tickets">
+                <path class="block" d="M348 202C331.188 202 315.122 205.191 300.374 211.001L332.539 282.934C339.513 279.88 347.071 277.913 355 277.25V202H348Z" fill="#52C3FF"></path>
+                <text fill="white" xml:space="preserve" style="white-space: pre" font-family="Arial" font-size="16" letter-spacing="0em"><tspan x="323.094" y="242.547">13</tspan></text>
+            </g>
+            <g data-id="S_56" class="section tickets">
+                <path class="block" d="M359 202V277.028C359.664 277.009 360.331 277 361 277H408V202H359Z" fill="#52C3FF"></path>
+                <text fill="white" xml:space="preserve" style="white-space: pre" font-family="Arial" font-size="16" letter-spacing="0em"><tspan x="371.249" y="246.563">14</tspan></text>
+            </g>
+            <g data-id="S_57" class="section tickets">
+                <path class="block" d="M412 202V277H461V202H412Z" fill="#52C3FF"></path>
+                <text fill="white" xml:space="preserve" style="white-space: pre" font-family="Arial" font-size="16" letter-spacing="0em"><tspan x="424.351" y="246.563">15</tspan></text>
+            </g>
+            <g data-id="S_58" class="section tickets">
+                <path class="block" d="M465 202H513V277H465V202Z" fill="#52C3FF"></path>
+                <text fill="white" xml:space="preserve" style="white-space: pre" font-family="Arial" font-size="16" letter-spacing="0em"><tspan x="479.111" y="246.563">16</tspan></text>
+            </g>
+            <g data-id="S_59" class="section tickets">
+                <path class="block" d="M567 202V277H517V202H567Z" fill="#52C3FF"></path>
+                <text fill="white" xml:space="preserve" style="white-space: pre" font-family="Arial" font-size="16" letter-spacing="0em"><tspan x="533.094" y="246.547">17</tspan></text>
+            </g>
+            <g data-id="S_60" class="section tickets">
+                <path class="block" d="M620 202V277H571V202H620Z" fill="#52C3FF"></path>
+                <text fill="white" xml:space="preserve" style="white-space: pre" font-family="Arial" font-size="16" letter-spacing="0em"><tspan x="587.094" y="246.547">18</tspan></text>
+            </g>
+            <g data-id="S_61" class="section tickets">
+                <path class="block" d="M659 202V277H624V202H659Z" fill="#52C3FF"></path>
+                <text fill="white" xml:space="preserve" style="white-space: pre" font-family="Arial" font-size="16" letter-spacing="0em"><tspan x="630.905" y="246.563">19</tspan></text>
+            </g>
+        </g>
+        <g data-id="C_8" data-original-id="C_8" class="">
+            <g data-id="C_9" class="color-c" data-original-color="color-c" data-original-id="C_9">
+                <g data-id="S_81" class="section tickets">
+                    <path class="block" d="M340 696.239V659.765C325.201 658.894 311.048 655.621 297.925 650.33L282.381 684.009C300.416 690.942 319.786 695.183 340 696.239Z" fill="#52C3FF"></path>
+                    <text fill="white" xml:space="preserve" style="white-space: pre" font-family="Arial" font-size="16" letter-spacing="0em"><tspan x="299.312" y="679.547">C44</tspan></text>
+                </g>
+                <g data-id="S_80" class="section tickets">
+                    <path class="block" d="M348 660H397V696.5H350C347.993 696.5 345.992 696.469 344 696.406V659.941C345.329 659.98 346.662 660 348 660Z" fill="#52C3FF"></path>
+                    <text fill="white" xml:space="preserve" style="white-space: pre" font-family="Arial" font-size="16" letter-spacing="0em"><tspan x="356.312" y="683.547">C43</tspan></text>
+                </g>
+                <g data-id="S_79" class="section tickets">
+                    <path class="block" d="M454 696.5H401V660H454V696.5Z" fill="#52C3FF"></path>
+                    <text fill="white" xml:space="preserve" style="white-space: pre" font-family="Arial" font-size="16" letter-spacing="0em"><tspan x="411.312" y="682.547">C42</tspan></text>
+                </g>
+                <g data-id="S_78" class="section tickets">
+                    <path class="block" d="M488 660H458V696.5H488V660Z" fill="#52C3FF"></path>
+                    <text fill="white" xml:space="preserve" style="white-space: pre" font-family="Arial" font-size="16" letter-spacing="0em"><tspan x="458.312" y="682.547">C41</tspan></text>
+                </g>
+                <g data-id="S_121" class="section tickets">
+                    <path class="block" d="M548 660H575V696.5H548V660Z" fill="#52C3FF"></path>
+                    <text fill="white" xml:space="preserve" style="white-space: pre" font-family="Arial" font-size="16" letter-spacing="0em"><tspan x="547.312" y="683.547">C84</tspan></text>
+                </g>
+                <g data-id="S_120" class="section tickets">
+                    <path class="block" d="M634 696.5H579V660H634V696.5Z" fill="#52C3FF"></path>
+                    <text fill="white" xml:space="preserve" style="white-space: pre" font-family="Arial" font-size="16" letter-spacing="0em"><tspan x="592.312" y="683.547">C83</tspan></text>
+                </g>
+                <g data-id="S_119" class="section tickets">
+                    <path class="block" d="M638 660H687V696.477C686.002 696.492 685.002 696.5 684 696.5H638V660Z" fill="#52C3FF"></path>
+                    <text fill="white" xml:space="preserve" style="white-space: pre" font-family="Arial" font-size="16" letter-spacing="0em"><tspan x="647.312" y="682.547">C82</tspan></text>
+                </g>
+                <g data-id="S_118" class="section tickets">
+                    <path class="block" d="M759.087 680.951C738.1 690.076 715.129 695.492 691 696.372V659.941C709.678 659.394 727.398 655.024 743.403 647.587L759.087 680.951Z" fill="#52C3FF"></path>
+                    <text fill="white" xml:space="preserve" style="white-space: pre" font-family="Arial" font-size="16" letter-spacing="0em"><tspan x="707.312" y="679.547">C81</tspan></text>
+                </g>
+                <g data-id="S_103" class="section tickets">
+                    <path class="block" d="M737.474 207.831C723.063 201.967 707.401 198.539 691 198.059V161.628C712.159 162.4 732.429 166.66 751.25 173.85L737.474 207.831Z" fill="#52C3FF"></path>
+                    <text fill="white" xml:space="preserve" style="white-space: pre" font-family="Arial" font-size="16" letter-spacing="0em"><tspan x="703.312" y="188.547">C66</tspan></text>
+                </g>
+                <g data-id="S_102" class="section tickets">
+                    <path class="block" d="M632 198H687V161.523C686.002 161.508 685.002 161.5 684 161.5H632V198Z" fill="#52C3FF"></path>
+                    <text fill="white" xml:space="preserve" style="white-space: pre" font-family="Arial" font-size="16" letter-spacing="0em"><tspan x="645.312" y="184.547">C65</tspan></text>
+                </g>
+                <g data-id="S_101" class="section tickets">
+                    <path class="block" d="M628 198H575V161.5H628V198Z" fill="#52C3FF"></path>
+                    <text fill="white" xml:space="preserve" style="white-space: pre" font-family="Arial" font-size="16" letter-spacing="0em"><tspan x="587.312" y="185.547">C64</tspan></text>
+                </g>
+                <g data-id="S_100" class="section tickets">
+                    <path class="block" d="M517 198H571V161.5H517V198Z" fill="#52C3FF"></path>
+                    <text fill="white" xml:space="preserve" style="white-space: pre" font-family="Arial" font-size="16" letter-spacing="0em"><tspan x="530.312" y="185.547">C63</tspan></text>
+                </g>
+                <g data-id="S_99" class="section tickets">
+                    <path class="block" d="M458 198H513V161.5H458V198Z" fill="#52C3FF"></path>
+                    <text fill="white" xml:space="preserve" style="white-space: pre" font-family="Arial" font-size="16" letter-spacing="0em"><tspan x="471.312" y="185.547">C62</tspan></text>
+                </g>
+                <g data-id="S_98" class="section tickets">
+                    <path class="block" d="M401 161.5H454V198H401V161.5Z" fill="#52C3FF"></path>
+                    <text fill="white" xml:space="preserve" style="white-space: pre" font-family="Arial" font-size="16" letter-spacing="0em"><tspan x="413.312" y="184.547">C61</tspan></text>
+                </g>
+                <g data-id="S_97" class="section tickets">
+                    <path class="block" d="M348 198C346.662 198 345.329 198.02 344 198.059V161.594C345.992 161.531 347.993 161.5 350 161.5H397V198H348Z" fill="#52C3FF"></path>
+                    <text fill="white" xml:space="preserve" style="white-space: pre" font-family="Arial" font-size="16" letter-spacing="0em"><tspan x="355.312" y="184.547">C60</tspan></text>
+                </g>
+                <g data-id="S_96" class="section tickets">
+                    <path class="block" d="M283.615 173.522L298.739 207.345C311.633 202.245 325.507 199.088 340 198.235V161.761C320.247 162.793 301.299 166.867 283.615 173.522Z" fill="#52C3FF"></path>
+                    <text fill="white" xml:space="preserve" style="white-space: pre" font-family="Arial" font-size="16" letter-spacing="0em"><tspan x="300.312" y="188.547">C59</tspan></text>
+                </g>
+            </g>
+        </g>
+        <g data-id="C_1199" class="color-c" data-original-color="color-c" data-original-id="C_1199">
+            <g data-id="S_1199" class="section">
+                <path class="block" d="M766.823 698.311L760.503 684.699C737.054 694.865 711.185 700.5 684 700.5H350C325.522 700.5 302.112 695.931 280.574 687.6L274.259 701.242C297.723 710.446 323.271 715.5 350 715.5H684C713.442 715.5 741.453 709.368 766.823 698.311Z" fill="#52C3FF"></path>
+                <path class="block" d="M350 142.5C323.814 142.5 298.761 147.351 275.691 156.202L281.859 169.908C303.041 161.889 326.008 157.5 350 157.5H684C708.287 157.5 731.523 161.998 752.921 170.205L758.647 156.332C735.483 147.398 710.314 142.5 684 142.5H350Z" fill="#52C3FF"></path>
+            </g>
+        </g>
+        <g data-id="C_1 C_6" class="color-a" data-hover="C_9 C_1199" data-include="C_9 C_1199" data-original-color="color-a" data-original-id="C_1 C_6">
+            <g data-id="S_65" class="section">
+                <path class="block" d="M248.878 749.098C266.178 758.182 284.422 766.37 303.553 773.581L310.856 715.885C296.73 713.241 283.098 709.194 270.111 703.892L248.878 749.098Z" fill="#52C3FF"></path>
+                <text fill="white" xml:space="preserve" style="white-space: pre" font-family="Arial" font-size="16" letter-spacing="0em"><tspan x="272.094" y="741.547">94</tspan></text>
+            </g>
+            <g data-id="S_69" class="section tickets">
+                <path class="block" d="M520 719.5H574V807.871C556.422 809.327 538.414 810.104 520 810.169V719.5Z" fill="#52C3FF"></path>
+                <text fill="white" xml:space="preserve" style="white-space: pre" font-family="Arial" font-size="16" letter-spacing="0em"><tspan x="534.141" y="767.547">134</tspan></text>
+            </g>
+            <g data-id="S_68" class="section tickets">
+                <path class="block" d="M578 719.5H637V799.463C617.938 803.018 598.258 805.724 578 807.527V719.5Z" fill="#52C3FF"></path>
+                <text fill="white" xml:space="preserve" style="white-space: pre" font-family="Arial" font-size="16" letter-spacing="0em"><tspan x="594.141" y="765.547">133</tspan></text>
+            </g>
+            <g data-id="S_67" class="section tickets">
+                <path class="block" d="M684 719.5C696.677 719.5 709.094 718.385 721.158 716.247L728.507 774.308C701.09 784.517 671.865 792.727 641 798.703V719.5H684Z" fill="#52C3FF"></path>
+                <text fill="white" xml:space="preserve" style="white-space: pre" font-family="Arial" font-size="16" letter-spacing="0em"><tspan x="669.141" y="759.547">132</tspan></text>
+            </g>
+            <g data-id="S_66" class="section tickets">
+                <path class="block" d="M725.096 715.51C739.134 712.746 752.672 708.593 765.564 703.2L786.725 748.253C769.524 757.37 751.382 765.598 732.356 772.858L725.096 715.51Z" fill="#52C3FF"></path>
+                <text fill="white" xml:space="preserve" style="white-space: pre" font-family="Arial" font-size="16" letter-spacing="0em"><tspan x="740.141" y="741.547">131</tspan></text>
+            </g>
+            <g data-id="S_70" class="section tickets">
+                <path class="block" d="M299.921 79.3423C282.982 85.2772 266.857 91.9865 251.554 99.4105L275.105 152.143C285.04 148.381 295.331 145.345 305.915 143.101L299.921 79.3423Z" fill="#52C3FF"></path>
+                <text fill="white" xml:space="preserve" style="white-space: pre" font-family="Arial" font-size="16" letter-spacing="0em"><tspan x="268.141" y="123.547">109</tspan></text>
+            </g>
+            <g data-id="S_71" class="section tickets">
+                <path class="block" d="M350 138.5C336.275 138.5 322.855 139.807 309.858 142.304L303.812 77.9975C330.26 68.9825 358.664 61.8385 389 56.7873V138.5H350Z" fill="#52C3FF"></path>
+                <text fill="white" xml:space="preserve" style="white-space: pre" font-family="Arial" font-size="16" letter-spacing="0em"><tspan x="333.234" y="108.547">110</tspan></text>
+            </g>
+            <g data-id="S_72" class="section tickets">
+                <path class="block" d="M451 138.5H393V56.1352C411.616 53.1649 430.951 50.9775 451 49.6236V138.5Z" fill="#52C3FF"></path>
+                <text fill="white" xml:space="preserve" style="white-space: pre" font-family="Arial" font-size="16" letter-spacing="0em"><tspan x="409.328" y="103.547">111</tspan></text>
+            </g>
+            <g data-id="S_73" class="section tickets">
+                <path class="block" d="M515 138.5H455V49.3651C474.344 48.1713 494.346 47.7492 515 48.1434V138.5Z" fill="#52C3FF"></path>
+                <text fill="white" xml:space="preserve" style="white-space: pre" font-family="Arial" font-size="16" letter-spacing="0em"><tspan x="471.234" y="103.547">112</tspan></text>
+            </g>
+            <g data-id="S_74" class="section tickets">
+                <path class="block" d="M581 138.5V49.4915C561.035 48.2014 540.367 47.7356 519 48.1434V138.5H581Z" fill="#52C3FF"></path>
+                <text fill="white" xml:space="preserve" style="white-space: pre" font-family="Arial" font-size="16" letter-spacing="0em"><tspan x="536.234" y="103.547">113</tspan></text>
+            </g>
+            <g data-id="S_75" class="section tickets">
+                <path class="block" d="M643 138.5V56.4578C624.388 53.4236 605.052 51.1746 585 49.7616V138.5H643Z" fill="#52C3FF"></path>
+                <text fill="white" xml:space="preserve" style="white-space: pre" font-family="Arial" font-size="16" letter-spacing="0em"><tspan x="601.234" y="103.547">114</tspan></text>
+            </g>
+            <g data-id="S_76" class="section tickets">
+                <path class="block" d="M726.105 142.691L732.125 78.6625C705.709 69.5337 677.325 62.2797 647 57.1238V138.5H684C698.418 138.5 712.498 139.943 726.105 142.691Z" fill="#52C3FF"></path>
+                <text fill="white" xml:space="preserve" style="white-space: pre" font-family="Arial" font-size="16" letter-spacing="0em"><tspan x="670.234" y="109.547">115</tspan></text>
+            </g>
+            <g data-id="S_77" class="section tickets">
+                <path class="block" d="M760.602 152.799C750.753 148.97 740.546 145.858 730.045 143.526L736.015 80.0251C752.853 86.0052 768.879 92.7537 784.088 100.211L760.602 152.799Z" fill="#52C3FF"></path>
+                <text fill="white" xml:space="preserve" style="white-space: pre" font-family="Arial" font-size="16" letter-spacing="0em"><tspan x="738.234" y="123.547">116</tspan></text>
+            </g>
+            <g data-id="S_64" class="section tickets">
+                <path class="block" d="M307.403 775.015C334.86 785.115 364.114 793.217 395 799.086V719.5H350C338.007 719.5 326.247 718.502 314.799 716.584L307.403 775.015Z" fill="#52C3FF"></path>
+                <text fill="white" xml:space="preserve" style="white-space: pre" font-family="Arial" font-size="16" letter-spacing="0em"><tspan x="342.094" y="758.547">93</tspan></text>
+            </g>
+            <g data-id="S_63" class="section tickets">
+                <path class="block" d="M399 799.832C418.066 803.321 437.746 805.962 458 807.702V719.5H399V799.832Z" fill="#52C3FF"></path>
+                <text fill="white" xml:space="preserve" style="white-space: pre" font-family="Arial" font-size="16" letter-spacing="0em"><tspan x="418.103" y="766.972">92</tspan></text>
+            </g>
+            <g data-id="S_62" class="section tickets">
+                <path class="block" d="M462 719.5H516V810.173C497.588 810.16 479.58 809.435 462 808.033V719.5Z" fill="#52C3FF"></path>
+                <text fill="white" xml:space="preserve" style="white-space: pre" font-family="Arial" font-size="16" letter-spacing="0em"><tspan x="481.094" y="767.547">91</tspan></text>
+            </g>
+        </g>
+    </g>
+</g></svg>

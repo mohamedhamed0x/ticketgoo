@@ -1,0 +1,26 @@
+/*================================================================================
+	Item Name: Vuexy - Vuejs, HTML & Laravel Admin Dashboard Template
+	Version: 2.0
+	Author: PIXINVENT
+	Author URL: http://www.themeforest.net/user/pixinvent
+================================================================================
+
+NOTE:
+------
+PLACE HERE YOUR OWN SCSS CODES AND IF NEEDED, OVERRIDE THE STYLES FROM THE OTHER STYLESHEETS.
+WE WILL RELEASE FUTURE UPDATES SO IN ORDER TO NOT OVERWRITE YOUR STYLES IT'S BETTER LIKE THIS.  */
+.main-menu.menu-light .navigation > li ul .active {
+    color: white;
+    background: linear-gradient(118deg, #f7941d, rgba(233,65,64, 0.7));
+    box-shadow: 0 0 10px 1px rgba(233,65,64, 0.7);
+    border-radius: 4px;
+    z-index: 1;
+}
+
+.black-png {
+    filter: invert(1) brightness(0) !important;
+}
+.main-menu.menu-light .navigation > li ul .active {
+    color:white;
+}
+

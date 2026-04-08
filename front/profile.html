@@ -1,0 +1,397 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ticket Go - Sports Ticket Booking</title>
+
+    <!-- Bootstrap 4 CSS -->
+    <link rel="stylesheet" href="https://stackpath.bootstrapcdn.com/bootstrap/4.5.2/css/bootstrap.min.css">
+
+    <!-- Owl Carousel CSS -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/OwlCarousel2/2.3.4/assets/owl.carousel.min.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/OwlCarousel2/2.3.4/assets/owl.theme.default.min.css">
+
+    <!-- Fancybox CSS -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/fancybox/3.5.7/jquery.fancybox.min.css">
+
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.4/css/all.min.css">
+
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+    <!-- Flash Sale Header -->
+    <div class="flash-sale-header">
+        <div class="flash-sale-header__content">
+            <i class="fas fa-fire text-warning"></i>
+            <span>Flash Sale on Premier League Tickets</span>
+            <button class="flash-sale-header__button">Book Now</button>
+        </div>
+    </div>
+
+    <!-- Updated navigation to use proper Bootstrap 4 navbar -->
+    <!-- Main Navigation -->
+    <nav class="navbar navbar-expand-lg navbar-light bg-white main-nav">
+        <div class="container">
+            <a class="navbar-brand main-nav__logo" href="#">
+                <img src="https://ticketgoo.com/logo.webp" alt="">
+            </a>
+
+            <button class="navbar-toggler" type="button" data-toggle="collapse" data-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav mx-auto">
+                    <li class="nav-item">
+                        <a class="nav-link main-nav__link main-nav__link--active" href="#">HOME</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link main-nav__link" href="#">ALL MATCHES</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link main-nav__link" href="#">ALL LEAGUES</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link main-nav__link" href="#">NEWS</a>
+                    </li>
+                </ul>
+                <button class="btn main-nav__login-btn">Login</button>
+            </div>
+        </div>
+    </nav>
+
+    <div class="matches-header">
+        <div class="container">
+            <h1>Profile</h1>
+            <p>All your data in one place and you can manage your account</p>
+        </div>
+    </div>
+
+
+
+    <div class="profile-container">
+        <div class="container">
+
+            <div class="row">
+                <!-- Sidebar -->
+                <div class="col-md-3 sidebar">
+                    <div class="welcome-section">
+                        <h4>Hi, Amr</h4>
+                        <p>Thanks for being a Truevalue customer!</p>
+                    </div>
+                    <nav class="nav flex-column">
+                        <a class="nav-link active" href="profile.html">
+                            <img class="img-fluid" src="assets/images/profile-icon.png" alt=""> Profile
+                        </a>
+                        <a class="nav-link" href="tickets-history.html">
+                            <img class="img-fluid" src="assets/images/history-icon.png" alt=""> Tickets history
+                        </a>
+                        <a class="nav-link" href="security.html">
+                            <img class="img-fluid" src="assets/images/security-icon.png" alt=""> Security
+                        </a>
+                        <a class="nav-link" href="#signout">
+                            <img class="img-fluid" src="assets/images/logout-icon.png" alt=""> Sign out
+                        </a>
+                    </nav>
+                </div>
+
+                <!-- Main Content -->
+                <div class="col-md-9 main-content">
+
+
+                    <div class="profile-card">
+                        <!-- Name Field -->
+                        <div class="profile-field">
+                            <div class="field-info">
+                                <h6>Name</h6>
+                                <div class="field-value">Amr El-Brolosy</div>
+                            </div>
+                            <button class="btn edit-btn" data-toggle="modal" data-target="#editNameModal">
+                                Edit
+                            </button>
+                        </div>
+
+                        <!-- Email Field -->
+                        <div class="profile-field">
+                            <div class="field-info">
+                                <h6>Email</h6>
+                                <div class="field-value">shopper@domain.com</div>
+                                <div class="field-status">
+                                    Unverified
+                                    <a href="#" class="verify-link ml-2" data-toggle="modal" data-target="#verifyEmailModal">Verify now</a>
+                                </div>
+                            </div>
+                            <button class="btn edit-btn" data-toggle="modal" data-target="#editEmailModal">
+                                Edit
+                            </button>
+                        </div>
+
+                        <!-- Phone Field -->
+                        <div class="profile-field">
+                            <div class="field-info">
+                                <h6>Phone number</h6>
+                                <div class="field-value">+201069142042</div>
+                            </div>
+                            <button class="btn edit-btn" data-toggle="modal" data-target="#editPhoneModal">
+                                Edit
+                            </button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Edit Name Modal -->
+    <div class="modal fade profile-popup" id="editNameModal" tabindex="-1" role="dialog">
+        <div class="modal-dialog modal-dialog-centered" role="document">
+            <div class="modal-content">
+                <div class="modal-header">
+                    <h5 class="modal-title">Edit Name</h5>
+                    <button type="button" class="close" data-dismiss="modal">
+                        <span>&times;</span>
+                    </button>
+                </div>
+                <div class="modal-body">
+                    <form>
+                        <div class="form-group">
+                            <label for="nameInput">Full Name</label>
+                            <input type="text" class="form-control" id="nameInput" value="Amr El-Brolosy">
+                        </div>
+                    </form>
+                </div>
+                <div class="modal-footer">
+                    <button type="button" class="btn " data-dismiss="modal">Cancel</button>
+                    <button type="button" class="btn btn-primary" onclick="saveName()">Save Changes</button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Edit Email Modal -->
+    <div class="modal fade profile-popup" id="editEmailModal" tabindex="-1" role="dialog">
+        <div class="modal-dialog modal-dialog-centered" role="document">
+            <div class="modal-content">
+                <div class="modal-header">
+                    <h5 class="modal-title">Edit Email</h5>
+                    <button type="button" class="close" data-dismiss="modal">
+                        <span>&times;</span>
+                    </button>
+                </div>
+                <div class="modal-body">
+                    <form>
+                        <div class="form-group">
+                            <label for="emailInput">Email Address</label>
+                            <input type="email" class="form-control" id="emailInput" value="shopper@domain.com">
+                        </div>
+                    </form>
+                </div>
+                <div class="modal-footer">
+                    <button type="button" class="btn " data-dismiss="modal">Cancel</button>
+                    <button type="button" class="btn btn-primary" onclick="saveEmail()">Save Changes</button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Edit Phone Modal -->
+    <div class="modal fade profile-popup" id="editPhoneModal" tabindex="-1" role="dialog">
+        <div class="modal-dialog modal-dialog-centered" role="document">
+            <div class="modal-content">
+                <div class="modal-header">
+                    <h5 class="modal-title">Edit Phone Number</h5>
+                    <button type="button" class="close" data-dismiss="modal">
+                        <span>&times;</span>
+                    </button>
+                </div>
+                <div class="modal-body">
+                    <form>
+                        <div class="form-group">
+                            <label for="phoneInput">Phone Number</label>
+                            <input type="tel" class="form-control" id="phoneInput" value="+201069142042">
+                        </div>
+                    </form>
+                </div>
+                <div class="modal-footer">
+                    <button type="button" class="btn " data-dismiss="modal">Cancel</button>
+                    <button type="button" class="btn btn-primary" onclick="savePhone()">Save Changes</button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Verify Email Modal -->
+    <div class="modal fade profile-popup" id="verifyEmailModal" tabindex="-1" role="dialog">
+        <div class="modal-dialog modal-dialog-centered modal-md" role="document">
+            <div class="modal-content" style="border-radius: 12px; border: none;">
+                <div class="modal-header border-0 pb-2">
+                    <h5 class="modal-title font-weight-bold">Verify Email</h5>
+                    <button type="button" class="close" data-dismiss="modal">
+                        <span>&times;</span>
+                    </button>
+                </div>
+                <div class="modal-body pt-0 ">
+                    <p class="text-muted mb-4">We've sent a verification code to your email address. Please enter the 6-digit code below to verify your account.</p>
+
+                    <div class="d-flex justify-content-between mb-4" id="verificationInputs">
+                        <input type="text" class="form-control text-center verification-input" maxlength="1" style="width: 45px; height: 45px; border-radius: 8px; border: 2px solid #e0e0e0;">
+                        <input type="text" class="form-control text-center verification-input" maxlength="1" style="width: 45px; height: 45px; border-radius: 8px; border: 2px solid #e0e0e0;">
+                        <input type="text" class="form-control text-center verification-input" maxlength="1" style="width: 45px; height: 45px; border-radius: 8px; border: 2px solid #e0e0e0;">
+                        <input type="text" class="form-control text-center verification-input" maxlength="1" style="width: 45px; height: 45px; border-radius: 8px; border: 2px solid #e0e0e0;">
+                        <input type="text" class="form-control text-center verification-input" maxlength="1" style="width: 45px; height: 45px; border-radius: 8px; border: 2px solid #e0e0e0;">
+                        <input type="text" class="form-control text-center verification-input" maxlength="1" style="width: 45px; height: 45px; border-radius: 8px; border: 2px solid #e0e0e0;">
+                    </div>
+
+                    <div class="d-flex gap-3 pb-3">
+                        <button type="button" class="btn  flex-fill" data-dismiss="modal">Cancel</button>
+                        <button type="button" class="btn btn-primary flex-fill" onclick="verifyEmailNew()">Verify Email</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+
+    <!-- Footer background changed to black -->
+    <!-- Main Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="row">
+                <!-- Top Clubs -->
+                <div class="col-md-3 col-sm-6 mb-4">
+                    <h6>TOP CLUBS</h6>
+                    <ul>
+                        <li><a href="#">Barcelona</a></li>
+                        <li><a href="#">Real Madrid</a></li>
+                        <li><a href="#">Paris Saint-Germain</a></li>
+                        <li><a href="#">Napoli</a></li>
+                        <li><a href="#">Liverpool</a></li>
+                        <li><a href="#">Deortmund</a></li>
+                        <li><a href="#">Inter Milan</a></li>
+                    </ul>
+                </div>
+
+                <!-- Top Leagues -->
+                <div class="col-md-3 col-sm-6 mb-4">
+                    <h6>TOP LEAGUES</h6>
+                    <ul>
+                        <li><a href="#">Copa América</a></li>
+                        <li><a href="#">LaLiga Santander</a></li>
+                        <li><a href="#">NBA League</a></li>
+                        <li><a href="#">Primier League</a></li>
+                        <li><a href="#">Europa League</a></li>
+                        <li><a href="#">SerieA Italian</a></li>
+                        <li><a href="#">Major League Soccer</a></li>
+                    </ul>
+                </div>
+
+                <!-- Help -->
+                <div class="col-md-3 col-sm-6 mb-4">
+                    <h6>HELP</h6>
+                    <ul>
+                        <li><a href="#">Request Help</a></li>
+                        <li><a href="#">Tickets Refund</a></li>
+                        <li><a href="#">Terms and Conditions</a></li>
+                        <li><a href="#">Privacy Policy</a></li>
+                        <li><a href="#">Payments Options</a></li>
+                        <li><a href="#">Contact Us</a></li>
+                    </ul>
+                </div>
+
+                <!-- Company -->
+                <div class="col-md-3 col-sm-6 mb-4 text-center text-md-left">
+                    <h6>COMPANY</h6>
+                    <ul>
+                        <li><a href="#">About Ticket Go</a></li>
+                        <li><a href="#">News</a></li>
+                    </ul>
+                    <div class="footer-logo mt-3">
+                        <img src="https://ticketgoo.com/logo.webp" alt="Ticket Go Logo">
+                    </div>
+                </div>
+            </div>
+
+
+        </div>
+        <!-- Footer Bottom -->
+        <div class="footer-bottom mt-4">
+            <a href="#">Terms of Use</a>
+            <a href="#">Privacy Policy</a>
+            <p class="mt-3 mb-0">© 2025 Ticket Go. All rights reserved. Developed by <a href="https://techlabs.group" target="_blank" rel="noopener"><img src="https://techlabs.group/logo.png" alt="Tech Labs Logo" class="developed-by__logo"></a></p>
+        </div>
+    </footer>
+
+    <!-- jQuery -->
+    <script src="https://code.jquery.com/jquery-3.5.1.min.js"></script>
+
+    <!-- Bootstrap 4 JS -->
+    <script src="https://stackpath.bootstrapcdn.com/bootstrap/4.5.2/js/bootstrap.bundle.min.js"></script>
+
+    <!-- Owl Carousel JS -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/OwlCarousel2/2.3.4/owl.carousel.min.js"></script>
+
+    <!-- Fancybox JS -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/fancybox/3.5.7/jquery.fancybox.min.js"></script>
+
+    <!-- Custom JS -->
+    <script src="script.js"></script>
+    <script>
+        function saveName() {
+            const newName = document.getElementById('nameInput').value;
+            document.querySelector('.profile-field .field-value').textContent = newName;
+            document.querySelector('.welcome-section h2').textContent = `Hi, ${newName.split(' ')[0]}`;
+            $('#editNameModal').modal('hide');
+        }
+
+        function saveEmail() {
+            const newEmail = document.getElementById('emailInput').value;
+            document.querySelectorAll('.profile-field .field-value')[1].textContent = newEmail;
+            $('#editEmailModal').modal('hide');
+        }
+
+        function savePhone() {
+            const newPhone = document.getElementById('phoneInput').value;
+            document.querySelectorAll('.profile-field .field-value')[2].textContent = newPhone;
+            $('#editPhoneModal').modal('hide');
+        }
+
+        function verifyEmailNew() {
+            const inputs = document.querySelectorAll('.verification-input');
+            let code = '';
+            inputs.forEach(input => code += input.value);
+
+            if (code.length === 6) {
+                // Update status to verified
+                document.querySelector('.field-status').innerHTML = '<span class="text-success"><i class="fas fa-check-circle"></i> Verified</span>';
+                $('#verifyEmailModal').modal('hide');
+                // Clear inputs
+                inputs.forEach(input => input.value = '');
+                // Show success message
+                alert('Email verified successfully!');
+            } else {
+                alert('Please enter a valid 6-digit code');
+            }
+        }
+
+        $(document).ready(function() {
+            $('.verification-input').on('input', function() {
+                if (this.value.length === 1) {
+                    $(this).next('.verification-input').focus();
+                }
+            });
+
+            $('.verification-input').on('keydown', function(e) {
+                if (e.key === 'Backspace' && this.value === '') {
+                    $(this).prev('.verification-input').focus();
+                }
+            });
+        });
+    </script>
+</body>
+
+</html>

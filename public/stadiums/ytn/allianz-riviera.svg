@@ -1,0 +1,400 @@
+<svg id="Layer_1" style="enable-background:new 0 0 960 560;" version="1.1" viewBox="0 0 872 743" x="0px" xml:space="preserve" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" y="0px">
+<style type="text/css">
+	.st0{fill:#9A9CA0;stroke:#FFFFFF;stroke-width:2;stroke-miterlimit:10;}
+	.st1{fill:#FFFFFF;}
+	.st2{font-family:'Arial-BoldMT';}
+	.st3{font-size:17px;}
+	.st4{font-size:13px;}
+	.st5{font-size:21px;}
+	.st6{font-size:23px;}
+	.st7{font-size:18px;}
+	.st8{font-size:20px;}
+	.st9{font-size:23.11px;}
+	.st10{font-size:22.06px;}
+	.st11{font-size:21.01px;}
+	.st12{fill:url(#SVGID_1_);stroke:#FFFFFF;stroke-width:0.5;stroke-miterlimit:10;}
+	.st13{fill:none;stroke:#FFFFFF;stroke-width:1.5;stroke-miterlimit:10;}
+	.st14{fill:none;stroke:#FFFFFF;stroke-miterlimit:10;}
+	.st15{fill:none;stroke:#FFFFFF;stroke-width:0.75;stroke-miterlimit:10;}
+	.st16{fill:#0F7BC0;}
+	.st17{fill:#F9DC07;}
+	.st18{fill:#F78F1E;}
+	.st19{fill:#39B54A;}
+</style>
+<g id="cat1g">
+<g id="_0J1-1">
+<path class="st0" d="M235.2,166.8c-11,0-21.9,2.4-31.9,7.1l33.1,48.6H255v-55.7H235.2z" id="_0J1-1-2"></path>
+<text class="st1 st2 st3" id="__0J1-1" transform="matrix(1 0 0 1 226.95 196.75)">J1</text>
+</g>
+<g id="_0J1-2-2">
+<path class="st0" d="M212.3,187.2l-9.1-13.3c-13.8,6.4-25.3,16.8-33.2,29.9l16.5,9.2L212.3,187.2z" id="_0J1-2-3"></path>
+<text class="st1 st2 st4" id="__0J1-2" transform="matrix(1 0 0 1 185.15 196.89)">J1</text>
+</g>
+<g id="_0J2">
+<path class="st0" d="M203.3,173.9c10-4.7,20.9-7.1,31.9-7.1h19.6l0.3-65.1h-31.3c-21.2,0-42.1,5-60.9,14.8    L203.3,173.9z" id="_0J2-2"></path>
+<text class="st1 st2 st5" id="__0J2" transform="matrix(1 0 0 1 204.77 140.01)">J2</text>
+</g>
+<g id="_0L1-1">
+<path class="st0" d="M672.4,174.1c-10.1-4.8-21.2-7.3-32.4-7.3h-17v55.7h21.3L672.4,174.1z" id="_0L1-1-2"></path>
+<text class="st1 st2 st5" id="__0L1-1" transform="matrix(1 0 0 1 630.27 197)">L1</text>
+</g>
+<g id="_0L1-2-2">
+<path class="st0" d="M690.2,212.1l15.2-7.9c-7.8-13.1-19.3-23.6-33-30.2l-6.9,11.8L690.2,212.1z" id="_0L1-2-3"></path>
+<text class="st1 st2 st4" id="__0L1-2" transform="matrix(1 0 0 1 676.75 196.89)">L1</text>
+</g>
+<g id="_0L2-1">
+<path class="st0" d="M709,116.3c-18.8-9.6-39.6-14.7-60.7-14.6h-25v65.1H640c11.2,0,22.3,2.5,32.4,7.3L709,116.3z" id="_0L2-1-2"></path>
+<text class="st1 st2 st5" id="__0L2-1" transform="matrix(1 0 0 1 644.91 143.6)">L2</text>
+</g>
+<g id="_0C1">
+<path class="st0" d="M672.5,514.3l4.6,2.4l-18.9,18.9l-12.2-20h-6.9l9.8,55.1c34.3-4.2,61.5-31,66.3-65.2l-42-10.2    L672.5,514.3z" id="_0C1-2"></path>
+<text class="st1 st2 st5" id="__0C1" transform="matrix(1 0 0 1 665.33 545.54)">C1</text>
+</g>
+<g id="_0G1">
+<path class="st0" d="M220.1,534.5l-20.1-21l-32.6,16.2c12.5,24.5,37.2,40.3,64.6,41.5l3.3-55.6h-0.8L220.1,534.5z" id="_0G1-2"></path>
+<text class="st1 st2 st6" id="__0G1" transform="matrix(1 0 0 1 185.35 548.02)">G1</text>
+</g>
+<g id="_0G1-1">
+<path class="st0" d="M235.3,515.6l-3.3,55.6c1,0,2.1,0.1,3.1,0.1h29.5l-0.1-55.7L235.3,515.6L235.3,515.6z" id="_0G1-1-2"></path>
+<text class="st1 st2 st7" id="__0G1-1" transform="matrix(1 0 0 1 238.16 548.47)">G1</text>
+</g>
+<g id="_0C1-3">
+<path class="st0" d="M613.3,515.6l-0.2,55.7h27c3,0,6-0.2,9-0.5l-9.8-55.1h-26V515.6z" id="_0C1-4"></path>
+<text class="st1 st2 st7" id="__0C1-2" transform="matrix(1 0 0 1 616.77 551.71)">C1</text>
+</g>
+<g id="_0D2">
+<path class="st0" d="M622.9,637.5h25.4c6.8,0,13.6-0.5,20.4-1.6l-6.9-67.8c-7.1,2.1-14.4,3.2-21.8,3.2h-17    L622.9,637.5z" id="_0D2-2"></path>
+<text class="st1 st2 st5" id="__0D2" transform="matrix(1 0 0 1 630.61 610.68)">D2</text>
+</g>
+<g id="_0F2">
+<path class="st0" d="M230.2,637.5H254l0.1-66.2h-19c-1.8,0-3.6-0.1-5.3-0.2L230.2,637.5z" id="_0F2-2"></path>
+<text class="st1 st2" id="__0F2" style="font-size:17.86px;" transform="matrix(1 0 0 1 231.24 610.53)">F2</text>
+</g>
+</g>
+<g id="cat1plat">
+<g id="_0J1">
+<polygon class="st0" id="_0J1-2" points="389.3,166.8 255,166.8 255,222.5 389.8,222.5   "></polygon>
+<text class="st1 st2 st8" id="__0J1" transform="matrix(1 0 0 1 307.48 201.28)">J1</text>
+</g>
+<g id="_0L1">
+<polygon class="st0" id="_0L1-2" points="492.6,166.8 492.7,222.5 623,222.5 623,166.8   "></polygon>
+<text class="st1 st2 st8" id="__0L1" transform="matrix(1 0 0 1 546.84 201.28)">L1</text>
+</g>
+<g id="_0VIP">
+<polygon class="st0" id="_V0IP" points="492.7,222.5 492.6,166.8 389.3,166.8 389.8,222.5   "></polygon>
+<text class="st1 st2 st8" transform="matrix(1 0 0 1 425.33 201.28)">VI</text>
+<text class="st1 st2 st8" transform="matrix(1 0 0 1 444.23 201.28)">P</text>
+</g>
+<g id="_0TribuneOfficielle">
+<rect class="st0" height="65.1" id="__0TribuneOfficielle" width="102.9" x="389.8" y="101.7"></rect>
+<text class="st1 st2 st7" transform="matrix(1 0 0 1 409.29 127.26)">T</text>
+<text class="st1 st2 st7" transform="matrix(1 0 0 1 419.29 127.26)">ribune</text>
+<text class="st1 st2 st7" transform="matrix(1 0 0 1 403.78 148.86)">Officielle</text>
+</g>
+<g id="_0VIP-4">
+<rect class="st0" height="65.1" id="_0VIP-4-2" width="130.5" x="492.8" y="101.7"></rect>
+<text class="st1 st2 st8" transform="matrix(1 0 0 1 542.58 142.55)">VI</text>
+<text class="st1 st2 st8" transform="matrix(1 0 0 1 561.48 142.55)">P</text>
+</g>
+<g id="_0VIP-3">
+<polygon class="st0" id="_0VIP-3-2" points="255.1,101.7 254.8,166.8 389.8,166.8 389.8,101.7   "></polygon>
+<text class="st1 st2 st8" transform="matrix(1 0 0 1 308.99 142.55)">VI</text>
+<text class="st1 st2 st8" transform="matrix(1 0 0 1 327.89 142.55)">P</text>
+</g>
+<g id="_0VIP-2">
+<polygon class="st0" id="_0VIP-2-2" points="477.2,571.3 477.2,637.5 622.9,637.5 623,571.3   "></polygon>
+<text class="st1 st2" style="font-size:24.16px;" transform="matrix(1 0 0 1 533.68 613.99)">VI</text>
+<text class="st1 st2" style="font-size:24.16px;" transform="matrix(1 0 0 1 556.51 613.99)">P</text>
+</g>
+<g id="_0VIP-1">
+<polygon class="st0" id="_0VIP-1-2" points="254.1,571.3 254,637.5 397.2,637.5 397.2,571.3   "></polygon>
+<text class="st1 st2" style="font-size:24.16px;" transform="matrix(1 0 0 1 309.6 613.99)">VI</text>
+<text class="st1 st2" style="font-size:24.16px;" transform="matrix(1 0 0 1 332.43 613.99)">P</text>
+</g>
+<g id="_0E">
+<rect class="st0" height="66.2" id="_0E-2" width="80" x="397.2" y="571.3"></rect>
+<text class="st1 st2 st9" id="__0E" transform="matrix(1 0 0 1 431.72 612.19)">E</text>
+</g>
+<g id="_0D1">
+<polygon class="st0" id="_0D1-2" points="438.5,515.6 438.5,571.3 613,571.3 613.3,515.6   "></polygon>
+<text class="st1 st2 st9" id="__0D1" transform="matrix(1 0 0 1 508.48 552.13)">D1</text>
+</g>
+<g id="_0F1">
+<polygon class="st0" id="_0F1-2" points="264.5,515.6 264.6,571.3 438.5,571.3 438.5,515.6   "></polygon>
+<text class="st1 st2 st9" id="__0F1" transform="matrix(1 0 0 1 336.47 552.13)">F1</text>
+</g>
+</g>
+<g id="no_cat">
+<g id="_0J3-1">
+<polygon class="st0" id="_0J3-1-2" points="321.5,101.7 366.3,101.7 366.1,45 321.9,45   "></polygon>
+<text class="st1 st2 st5" id="__0J3-1" transform="matrix(1 0 0 1 332.23 78.41)">J3</text>
+</g>
+<g id="_0L3-2-2">
+<polygon class="st0" id="_0L3-2-3" points="556,45 513.1,45 513.4,101.7 556.2,101.7   "></polygon>
+<text class="st1 st2 st5" id="__0L3-2" transform="matrix(1 0 0 1 522.39 81.67)">L3</text>
+</g>
+<g id="_0Presse">
+<polygon class="st0" id="_0Presse-2" points="513.1,45 366.1,45 366.3,101.7 513.4,101.7   "></polygon>
+<text class="st1 st2 st8" id="__0Presse" transform="matrix(1 0 0 1 402.4 80.47)">Presse</text>
+</g>
+<g id="_0D3">
+<polygon class="st0" id="_0D3-2" points="477.2,692.1 556,692.1 555.9,637.5 477.2,637.5   "></polygon>
+<text class="st1 st2 st9" id="__0D3" transform="matrix(1 0 0 1 502.14 672.07)">D3</text>
+</g>
+<g id="_0D3-1">
+<polygon class="st0" id="_0D3-1-2" points="439.1,692.1 477.2,692.1 477.2,637.5 439,637.5   "></polygon>
+<text class="st1 st2" id="__0D3-1" style="font-size:22px;" transform="matrix(1 0 0 1 443.98 671.27)">D3</text>
+</g>
+<g id="_0F3">
+<polygon class="st0" id="_0F3-2" points="321.4,692.1 397.9,692.1 397.6,637.5 321,637.5   "></polygon>
+<text class="st1 st2 st6" id="__0F3" transform="matrix(1 0 0 1 346.9 671.99)">F3</text>
+</g>
+<g id="_0F3-1">
+<polygon class="st0" id="_0F3-1-2" points="397.9,692.1 439.1,692.1 439,637.5 397.6,637.5   "></polygon>
+<text class="st1 st2" id="__0F3-1" style="font-size:22px;" transform="matrix(1 0 0 1 405.51 671.27)">F3</text>
+</g>
+</g>
+<g id="cat1">
+<g id="_0J3">
+<path class="st0" d="M321.9,45h-48.7c-9.2,0-18.4,0.6-27.5,1.7l-0.1,55h76L321.9,45z" id="_0J3-2"></path>
+<text class="st1 st2 st5" id="__0J3" transform="matrix(1 0 0 1 271.75 78.41)">J3</text>
+</g>
+<g id="_0J3-2-2">
+<path class="st0" d="M245.7,46.7c-37,4.7-72.3,18.7-102.4,40.8l19.6,29c18.8-9.7,39.7-14.8,60.9-14.8h21.7    L245.7,46.7z" id="_0J3-2-3"></path>
+<text class="st1 st2 st5" id="__0J3-2" transform="matrix(1 0 0 1 189.65 88.91)">J3</text>
+</g>
+<g id="_0L3">
+<path class="st0" d="M634.3,101.7h13.9c12.9,0,25.7,1.8,38,5.5l13.2-37.4c-19.6-10.2-40.6-17.4-62.3-21.3L634.3,101.7    z" id="_0L3-2"></path>
+<text class="st1 st2 st7" id="__0L3" transform="matrix(1 0 0 1 655.07 86.06)">L3</text>
+</g>
+<g id="_0L3-1">
+<path class="st0" d="M686.2,107.2c15.2,4.5,29.6,11.8,42.3,21.4l19.2-24.7c-14.5-13.4-30.8-24.9-48.3-34.1    L686.2,107.2z" id="_0L3-1-2"></path>
+<text class="st1 st2 st7" id="__0L3-1" transform="matrix(1 0 0 1 706.45 105.55)">L3</text>
+</g>
+<g id="_0L3-3">
+<path class="st0" d="M637,48.5c-12.9-2.4-26-3.5-39.2-3.5H556l0.1,56.7h78.1L637,48.5z" id="_0L3-3-2"></path>
+<text class="st1 st2 st5" id="__0L3-3" transform="matrix(1 0 0 1 583.45 80.08)">L3</text>
+</g>
+<g id="_0D3-2-2">
+<path class="st0" d="M556,692.1h41.8c12.6,0,25.1-1.1,37.5-3.2l-0.5-51.4h-78.9L556,692.1z" id="_0D3-2-3"></path>
+<text class="st1 st2" id="__0D3-2" style="font-size:22px;" transform="matrix(1 0 0 1 581.51 671.27)">D3</text>
+</g>
+<g id="_0D3-3">
+<path class="st0" d="M635.3,688.9c15.6-2.7,30.8-7,45.4-13l-6.4-41c-8.6,1.7-17.3,2.6-26.1,2.6h-13.5L635.3,688.9z" id="_0D3-3-2"></path>
+<text class="st1 st2 st5" id="__0D3-3" transform="matrix(1 0 0 1 643.28 668.56)">D3</text>
+</g>
+<g id="_0F3-2-2">
+<path class="st0" d="M241.1,689.8c10.6,1.6,21.3,2.3,32.1,2.3h48.2l-0.4-54.6h-79.8L241.1,689.8z" id="_0F3-2-3"></path>
+<text class="st1 st2" id="__0F3-2" style="font-size:22px;" transform="matrix(1 0 0 1 268.41 671.27)">F3</text>
+</g>
+<g id="_0F3-3">
+<path class="st0" d="M193.1,677c15.5,6.1,31.6,10.3,48,12.7v-52.3h-17.3c-9.6,0-19.1-1-28.4-3.1L193.1,677z" id="_0F3-3-2"></path>
+<text class="st1 st2" id="__0F3-3" style="font-size:22px;" transform="matrix(1 0 0 1 204.3 666.65)">F3</text>
+</g>
+</g>
+<g id="cat2">
+<g id="_0J2-1">
+<path class="st0" d="M170.1,203.8c7.9-13,19.4-23.4,33.2-29.9l-40.4-57.5c-23.7,12.2-43.3,31.2-56.3,54.5    L170.1,203.8z" id="_0J2-1-2"></path>
+<text class="st1 st2 st5" id="__0J2-1" transform="matrix(1 0 0 1 143.59 167.72)">J2</text>
+</g>
+<g id="_0L2">
+<path class="st0" d="M672.4,174.1c13.7,6.6,25.2,17.1,33,30.2l61.3-30.9c-13-24.5-33.1-44.4-57.8-57.1L672.4,174.1z" id="_0L2-2"></path>
+<text class="st1 st2 st5" id="__0L2" transform="matrix(1 0 0 1 707.42 169.43)">L2</text>
+</g>
+<g id="_0C2">
+<path class="st0" d="M715.3,505.7c-4.1,29.5-25,53.9-53.5,62.5l6.9,67.8c56.3-8.9,100.8-52.2,111.4-108.2    c0.4-2.1,0.7-4.2,1-6.3L715.3,505.7z" id="_0C2-2"></path>
+<text class="st1 st2 st5" id="__0C2" transform="matrix(1 0 0 1 705.25 580.36)">C2</text>
+</g>
+<g id="_0G2">
+<path class="st0" d="M104.9,565c13.7,26.3,35.7,47.4,62.6,60l33.9-61.7c-14.6-7.3-26.5-19.1-33.9-33.6L104.9,565z" id="_0G2-2"></path>
+<text class="st1 st2 st6" id="__0G2" transform="matrix(1 0 0 1 138.07 584.79)">G2</text>
+</g>
+<g id="_0G2-1">
+<path class="st0" d="M167.5,625c17.6,8.2,36.9,12.5,56.3,12.5h6.4l-0.4-66.4c-9.9-0.7-19.6-3.3-28.5-7.8L167.5,625z    " id="_0G2-1-2"></path>
+<text class="st1 st2 st6" id="__0G2-1" transform="matrix(1 0 0 1 191.65 614.86)">G2</text>
+</g>
+<g id="_0H1-1">
+<polygon class="st0" id="_0H1-1-2" points="222.2,369.1 159.2,369.1 159.2,431.6 159.2,474.3 222.2,474.4   "></polygon>
+<text class="st1 st2 st8" id="__0H1-1" transform="matrix(1 0 0 1 178.45 425.06)">H1</text>
+</g>
+<g id="_0H1-2">
+<path class="st0" d="M222.2,474.4l-63-0.1v21c0,12,2.8,23.7,8.3,34.4l54.8-27.2L222.2,474.4z" id="_0H1-2-2"></path>
+<text class="st1 st2 st7" id="__0H1-2" transform="matrix(1 0 0 1 179.2 499.58)">H1</text>
+</g>
+<g id="_0H2-1">
+<polygon class="st0" id="_0H2-1-2" points="89.8,369.1 89.8,431.6 89.8,483.2 159.2,481.6 159.2,431.6 159.2,369.1   "></polygon>
+<text class="st1 st2 st9" id="__0H2-1" transform="matrix(1 0 0 1 110.27 427.29)">H2</text>
+</g>
+<g id="_0H2-2">
+<path class="st0" d="M160,506.1c-0.5-3.6-0.8-7.2-0.8-10.8v-13.6l-69.3,1.6v20.3c0,1.1,0,2.2,0,3.3L160,506.1z" id="_0H2-2-2"></path>
+<text class="st1 st2 st5" id="__0H2-2" transform="matrix(1 0 0 1 111.62 501.81)">H2</text>
+</g>
+<g id="_0H2-3">
+<path class="st0" d="M89.9,506.9c0.5,20.3,5.6,40.2,15,58.1l62.6-35.3c-3.8-7.4-6.3-15.3-7.5-23.5L89.9,506.9z" id="_0H2-3-2"></path>
+<text class="st1 st2 st5" id="__0H2-3" transform="matrix(1 0 0 1 111.62 533.53)">H2</text>
+</g>
+<g id="_0I1-1">
+<polygon class="st0" id="_0I1-1-2" points="222.2,262 159.2,262.2 159.2,318.1 159.2,369.1 222.2,369.1   "></polygon>
+<text class="st1 st2 st8" id="__0I1-1" transform="matrix(1 0 0 1 182.89 317.9)">I1</text>
+</g>
+<g id="_0I1-2">
+<path class="st0" d="M222.2,233L170,203.8c-7.1,11.8-10.9,25.3-10.9,39.1v19.4l63-0.3L222.2,233z" id="_0I1-2-2"></path>
+<text class="st1 st2 st3" id="__0I1-2" transform="matrix(1 0 0 1 181.91 246.24)">I1</text>
+</g>
+<g id="_0I2-1">
+<path class="st0" d="M106.6,171c-11,19.8-16.8,42-16.8,64.7v21.7l69.3-0.9v-13.7c0-13.8,3.8-27.3,10.9-39.1    L106.6,171z" id="_0I2-1-2"></path>
+<text class="st1 st2 st5" id="__0I2-1" transform="matrix(1 0 0 1 115.24 226.34)">I2</text>
+</g>
+<g id="_0I2-2">
+<polygon class="st0" id="_0I2-2-2" points="89.8,257.4 89.8,318.1 89.8,369.1 159.2,369.1 159.2,318.1 159.2,256.5   "></polygon>
+<text class="st1 st2 st10" id="__0I2-2" transform="matrix(1 0 0 1 114.79 319.37)">I2</text>
+</g>
+<g id="_0A1-1">
+<polygon class="st0" id="_0A1-1-2" points="657.2,260.9 657.2,369.1 716,369.1 716,318.1 716,261   "></polygon>
+<text class="st1 st2 st8" id="__0A1-1" transform="matrix(1 0 0 1 672.22 323.15)">A1</text>
+</g>
+<g id="_0A1-2">
+<path class="st0" d="M705.4,204.3l-48.3,24.8v31.7L716,261v-18.2C716,229.3,712.4,216,705.4,204.3z" id="_0A1-2-2"></path>
+<text class="st1 st2 st8" id="__0A1-2" transform="matrix(1 0 0 1 672.22 246.14)">A1</text>
+</g>
+<g id="_0A2-1">
+<polygon class="st0" id="_0A2-1-2" points="716,255.3 716,318.1 716,369.1 782.2,369.1 782.2,318.1 782.2,255.2   "></polygon>
+<text class="st1 st2 st5" id="__0A2-1" transform="matrix(1 0 0 1 735.67 323.87)">A2</text>
+</g>
+<g id="_0A2-2">
+<path class="st0" d="M715,230.5c0.7,4.1,1,8.2,1,12.3v12.5l66.2-0.1v-19.6c0-1.8,0-3.6-0.1-5.4L715,230.5z" id="_0A2-2-2"></path>
+<text class="st1 st2 st5" id="__0A2-2" transform="matrix(1 0 0 1 735.67 250.11)">A2</text>
+</g>
+<g id="_0A2-3">
+<path class="st0" d="M782.1,230.2c-0.8-19.8-6-39.2-15.3-56.8l-61.3,30.9c4.8,8.1,8,16.9,9.5,26.2L782.1,230.2z" id="_0A2-3-2"></path>
+<text class="st1 st2 st5" id="__0A2-3" transform="matrix(1 0 0 1 730.81 215.97)">A2</text>
+</g>
+<g id="_0B1-1">
+<polygon class="st0" id="_0B1-1-2" points="657.2,369.1 657.2,473.7 716,473.5 716,431.6 716,369.1   "></polygon>
+<text class="st1 st2 st8" id="__0B1-1" transform="matrix(1 0 0 1 672.22 427.16)">B1</text>
+</g>
+<g id="_0B1-2">
+<path class="st0" d="M657.2,473.7v32.6l15.4,8l0.8-19l42,10.2c0.5-3.4,0.7-6.8,0.7-10.2v-21.9L657.2,473.7z" id="_0B1-2-2"></path>
+<text class="st1 st2 st7" id="__0B1-2" transform="matrix(1 0 0 1 673.5 491.38)">B1</text>
+</g>
+<g id="_0B2">
+<path class="st0" d="M716,369.1v126.2c0,3.5-0.2,6.9-0.7,10.4l65.7,15.8c0.8-5.9,1.2-11.9,1.2-17.9V369.1H716z" id="_0B2-2"></path>
+<text class="st1 st2 st5" id="__0B2" transform="matrix(1 0 0 1 735.67 427.88)">B2</text>
+</g>
+</g>
+<g id="cat3">
+<g id="_0C3">
+<path class="st0" d="M776.7,541.3c-14.2,47.7-53.6,83.7-102.4,93.6l6.4,41c56.7-23.2,101.4-68.7,123.6-125.9    L776.7,541.3z" id="_0C3-2"></path>
+<text class="st1 st2" id="__0C3" style="font-size:19.96px;" transform="matrix(1 0 0 1 733.08 622.14)">C3</text>
+</g>
+<g id="_0G3">
+<path class="st0" d="M128.6,638c19.1,16.6,40.9,29.8,64.5,39.1l2.2-42.6c-17.6-3.9-34.2-11.2-48.8-21.7L128.6,638z" id="_0G3-2"></path>
+<text class="st1 st2 st11" id="__0G3" transform="matrix(1 0 0 1 147.8 648.5)">G3</text>
+</g>
+<g id="_0G3-1">
+<path class="st0" d="M93.4,599.4c10.2,14.2,22,27.1,35.2,38.6l17.9-25.2c-12.2-8.7-22.9-19.4-31.7-31.6L93.4,599.4z    " id="_0G3-1-2"></path>
+<text class="st1 st2 st8" id="__0G3-1" transform="matrix(1 0 0 1 105.82 615.88)">G3</text>
+</g>
+<g id="_0H3">
+<path class="st0" d="M89.8,503.5V369.1L52,369v102c0,46.1,14.5,91,41.4,128.4l21.4-18.2    C98.6,558.6,89.8,531.4,89.8,503.5z" id="_0H3-2"></path>
+<text class="st1 st2 st10" id="__0H3" transform="matrix(1 0 0 1 57.36 486.24)">H3</text>
+</g>
+<g id="_0I3">
+<path class="st0" d="M93.3,137.8C66.5,175.2,52,220.1,52,266.1v103l37.8,0.1V235.6c0-29.5,9.8-58.1,27.8-81.4    L93.3,137.8z" id="_0I3-2"></path>
+<text class="st1 st2 st10" id="__0I3" transform="matrix(1 0 0 1 62.27 265.62)">I3</text>
+</g>
+<g id="_0I3-1">
+<path class="st0" d="M117.6,154.2c12.1-15.8,27.6-28.7,45.3-37.8l-19.6-29c-19.2,14-36.1,31-49.9,50.3L117.6,154.2z    " id="_0I3-1-2"></path>
+<text class="st1 st2 st8" id="__0I3-1" transform="matrix(1 0 0 1 117.75 128.78)">I3</text>
+</g>
+<g id="_0A3-1">
+<path class="st0" d="M809.7,203l-29.7,8.5c1.5,8,2.2,16,2.2,24.2v133.4H819v-103C819,244.7,815.9,223.5,809.7,203z" id="_0A3-1-2"></path>
+<text class="st1 st2 st11" id="__0A3-1" transform="matrix(1 0 0 1 787.14 299.53)">A3</text>
+</g>
+<g id="_0A3-2">
+<path class="st0" d="M758.4,159.7c10.8,15.5,18.1,33.2,21.6,51.8l29.7-8.5c-6.4-21.4-16.1-41.7-28.6-60.2    L758.4,159.7z" id="_0A3-2-2"></path>
+<text class="st1 st2 st7" id="__0A3-2" transform="matrix(1 0 0 1 773.3 183.88)">A3</text>
+</g>
+<g id="_0B3">
+<path class="st0" d="M782.2,369.1v134.5c0,8.1-0.7,16.2-2.2,24.2c-0.9,4.6-1.9,9.1-3.3,13.5l27.5,8.7    c2.1-5.4,4-11,5.7-16.6c6-20.3,9-41.3,9-62.4V369.1H782.2z" id="_0B3-2"></path>
+<text class="st1 st2 st5" id="__0B3" transform="matrix(1 0 0 1 787.15 462)">B3</text>
+</g>
+<g id="_0A3">
+<path class="st0" d="M728.5,128.6c11.6,8.7,21.7,19.2,30,31.1l22.7-17c-9.6-14.2-20.8-27.2-33.4-38.9L728.5,128.6z" id="_0A3-2-3"></path>
+<text class="st1 st2 st7" id="__0A3" transform="matrix(1 0 0 1 743.29 136.82)">A3</text>
+</g>
+</g>
+<g id="Field">
+<lineargradient gradienttransform="matrix(1 0 0 -1 0 560)" gradientunits="userSpaceOnUse" id="SVGID_1_" x1="222.2" x2="657.1" y1="190.95" y2="190.95">
+<stop offset="0" style="stop-color:#399B4C"></stop>
+<stop offset="1" style="stop-color:#5CBE40"></stop>
+</lineargradient>
+<rect class="st12" height="293.1" width="434.9" x="222.2" y="222.5"></rect>
+<g id="stadium">
+<rect class="st13" height="239.4" width="377.3" x="252.4" y="250.4"></rect>
+<rect class="st13" height="113" width="59.8" x="252.4" y="313.5"></rect>
+<rect class="st13" height="113" width="59.8" x="569.8" y="314.9"></rect>
+<rect class="st14" height="63.6" width="20.9" x="252.4" y="338.2"></rect>
+<path class="st14" d="M569.8,341.3c-15.9,14.6-16.9,39.2-2.4,55.1c0.8,0.8,1.5,1.6,2.4,2.4V341.3z"></path>
+<path class="st14" d="M312.3,341.3c15.9,14.6,16.9,39.2,2.4,55.1c-0.8,0.8-1.5,1.6-2.4,2.4V341.3z"></path>
+<rect class="st14" height="63.6" width="20.9" x="608.7" y="338.2"></rect>
+<path class="st14" d="M261.4,250.4c0,6.5-4.2,10-9,10"></path>
+<path class="st14" d="M261.4,489.7c0-6.5-4.2-10-9-10"></path>
+<path class="st14" d="M620.8,250.4c0,6.5,4.2,10,9,10"></path>
+<path class="st14" d="M620.8,489.7c0-6.5,4.2-10,9-10"></path>
+<rect class="st15" height="40.2" width="13.4" x="629.6" y="348.5"></rect>
+<line class="st15" x1="629.6" x2="643" y1="351.8" y2="351.8"></line>
+<line class="st15" x1="629.6" x2="643" y1="354.9" y2="354.9"></line>
+<line class="st15" x1="629.6" x2="643" y1="357.9" y2="357.9"></line>
+<line class="st15" x1="629.6" x2="643" y1="361.2" y2="361.2"></line>
+<line class="st15" x1="629.6" x2="643" y1="364.2" y2="364.2"></line>
+<line class="st15" x1="629.6" x2="643" y1="367.2" y2="367.2"></line>
+<line class="st15" x1="629.6" x2="643" y1="370.5" y2="370.5"></line>
+<line class="st15" x1="629.6" x2="643" y1="373.5" y2="373.5"></line>
+<line class="st15" x1="629.6" x2="642.7" y1="376.6" y2="376.6"></line>
+<line class="st15" x1="629.6" x2="642.7" y1="379.5" y2="379.5"></line>
+<line class="st15" x1="629.6" x2="642.7" y1="382.6" y2="382.6"></line>
+<line class="st15" x1="629.6" x2="642.7" y1="385.9" y2="385.9"></line>
+<line class="st15" x1="632.7" x2="632.7" y1="348.5" y2="388.7"></line>
+<line class="st15" x1="636" x2="636" y1="348.5" y2="388.7"></line>
+<line class="st15" x1="639.5" x2="639.5" y1="348.5" y2="388.7"></line>
+<rect class="st15" height="40.2" width="13.4" x="239" y="348.5"></rect>
+<line class="st15" x1="239" x2="252.4" y1="351.8" y2="351.8"></line>
+<line class="st15" x1="239" x2="252.4" y1="354.9" y2="354.9"></line>
+<line class="st15" x1="239" x2="252.4" y1="357.9" y2="357.9"></line>
+<line class="st15" x1="239" x2="252.4" y1="361.2" y2="361.2"></line>
+<line class="st15" x1="239" x2="252.4" y1="364.2" y2="364.2"></line>
+<line class="st15" x1="239" x2="252.4" y1="367.2" y2="367.2"></line>
+<line class="st15" x1="239" x2="252.4" y1="370.5" y2="370.5"></line>
+<line class="st15" x1="239" x2="252.4" y1="373.5" y2="373.5"></line>
+<line class="st15" x1="238.8" x2="252.2" y1="376.6" y2="376.6"></line>
+<line class="st15" x1="238.8" x2="252.2" y1="379.5" y2="379.5"></line>
+<line class="st15" x1="238.8" x2="252.2" y1="382.6" y2="382.6"></line>
+<line class="st15" x1="238.8" x2="252.2" y1="385.9" y2="385.9"></line>
+<line class="st15" x1="242.1" x2="242.1" y1="348.5" y2="388.7"></line>
+<line class="st15" x1="245.5" x2="245.5" y1="348.5" y2="388.7"></line>
+<line class="st15" x1="249" x2="249" y1="348.5" y2="388.7"></line>
+<line class="st14" x1="439.1" x2="439.1" y1="250.4" y2="489.7"></line>
+</g>
+</g>
+<g id="border">
+<g id="SEGURANE">
+<text class="st16 st2 st10" transform="matrix(1 0 0 1 380.85 18.93)">SEGURANE</text>
+<path class="st16" d="M134.9,94.2C174.2,62.3,223.3,45,274,45h323c58.8,0,115.2,23.5,156.7,65.2l15.1-15    C725.9,52.8,668.1,29,607.8,29H263.2c-51.3,0-101.1,17.2-141.4,48.9L134.9,94.2z" id="_SEGURANE"></path>
+</g>
+<g id="GARIBALDI">
+<text class="st17 st2 st10" transform="matrix(1 0 0 1 382.09 738.18)">GARIBALDI</text>
+<path class="st17" d="M775.5,601.7C735,656.4,670,692.1,597,692.1H274c-59.8,0-117-24.2-158.6-67.1l-14.6,17.4    c43,43.2,101.5,67.6,162.5,67.6h344.6c75.8,0,143.3-37.1,185.3-94.1L775.5,601.7z" id="_GARIBALDI"></path>
+</g>
+<g id="POPULIAIRE_SUD">
+<text class="st18 st2 st10" transform="matrix(0 -1 1 0 19.38 461.5098)">POPULIAIRE SUD</text>
+<path class="st18" d="M52,325.5v-58.6c0-69.5,32.4-131.9,82.9-172.6L121.8,78    c-53.9,42.1-88.7,107.7-88.7,181v220.9c0,61,24.3,119.4,67.6,162.5l14.6-17.4C74.8,583.7,52.1,528.1,52,470.2V325.5z" id="_POPULIAIRE_SUD"></path>
+</g>
+<g id="RAY">
+<text class="st19 st2 st10" transform="matrix(6.123234e-17 1 -1 6.123234e-17 850.2891 346.29)">R</text>
+<text class="st19 st2 st10" transform="matrix(6.123234e-17 1 -1 6.123234e-17 850.2891 362.22)">A</text>
+<text class="st19 st2 st10" transform="matrix(6.123234e-17 1 -1 6.123234e-17 850.2891 376.13)">Y</text>
+<path class="st19" d="M768.8,95.1l-15.1,15c41.7,41.5,65.2,97.9,65.2,156.7v203.3c0,47.4-15.2,93.5-43.4,131.5    l17.6,14.2c29.1-39.3,44.8-87,44.8-135.9V259C837.8,197.3,812.9,138.3,768.8,95.1z" id="_RAY"></path>
+</g>
+</g>
+</svg>

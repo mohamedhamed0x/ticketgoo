@@ -1,0 +1,3920 @@
+<style>
+    /****************** Tabs ********** Test update ***********/
+    
+    .video-header {
+        max-width: 1885px !important;
+        margin: 0 auto;
+        padding: 0 15px;
+    }
+    
+    .video-header video {
+        width: 100%
+    }
+    
+    .video-header .content-links {
+        margin-top: -5vw;
+        position: relative;
+        margin-bottom: 1.5vw;
+    }
+    
+    .video-header .content-links ul {
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        text-align: center;
+        list-style: none;
+        margin-bottom: 0;
+        padding-bottom: 0;
+        overflow-x: auto;
+        padding-top: 1.5vw;
+        overflow-y: hidden;
+        -ms-overflow-style: -ms-autohiding-scrollbar;
+        -webkit-overflow-scrolling: touch;
+        white-space: nowrap;
+    }
+    
+    .video-header .content-links ul li {
+        margin-right: 30px;
+    }
+    
+    .video-header .content-links ul a {
+        color: white;
+        font-size: 1.2vw;
+        text-decoration: underline;
+        font-weight: 300
+    }
+    
+    .video-mobile {
+        display: none
+    }
+    
+    .categories-h-mob {
+        display: none
+    }
+    
+    .categories-carousel {
+        padding: 0 0 10px;
+        max-width: 1780px;
+        margin: 0 auto
+    }
+    
+    .special-offers-home .owl-nav {
+        position: static !important;
+    }
+    
+    .special-offers-home .block.bzo-product-tabs .block-title {
+        display: none !important
+    }
+    
+    .special-offers-home div#producttabs_0 {
+        margin-bottom: 0 !important
+    }
+    
+    .special-offers-home .bzo-product-tabs .list-product-tabs {
+        padding: 20px 0 20px !important;
+    }
+    
+    .special-offers-home .item.product.product-item {
+        padding: 0;
+    }
+    
+    .special-offers-home .product-image-wrapper {
+        border: 1px solid #DDD;
+    }
+    
+    .special-offers-home .owl-dots {
+        display: none !important
+    }
+    
+    .special-offers-home .products-grid .product-item .product-item-info {
+        position: relative;
+        border: none !important;
+    }
+    
+    .special-offers-home .owl-nav .owl-next {
+        top: 34% !important;
+        width: 40px !important;
+        height: 40px !important;
+        position: absolute;
+        right: -6px;
+        margin-top: 22px;
+        text-align: center;
+        line-height: 40px !important;
+        font-size: 15px !important;
+        z-index: 1;
+        background: black !important;
+        color: white !important;
+        border-radius: 0 !important;
+    }
+    
+    .special-offers-home .owl-nav .owl-next span,
+    .special-offers-home .owl-nav .owl-prev span {
+        display: none
+    }
+    
+    .special-offers-home .owl-nav .owl-next:after {
+        content: "\f061";
+        font-family: fontAwesome;
+        top: 0;
+        position: absolute;
+        right: 0;
+        background: black !IMPORTANT;
+        width: 100%;
+    }
+    
+    .special-offers-home .product-discount-label {
+        margin: 0;
+        padding: 0;
+    }
+    
+    .special-offers-home .product-item-photo {
+        overflow: unset !important;
+    }
+    
+    .special-offers-home .owl-nav .owl-prev:after {
+        content: "\f060";
+        font-family: fontAwesome;
+        top: 0;
+        position: absolute;
+        left: 0;
+        background: black !IMPORTANT;
+        width: 100%;
+    }
+    
+    .special-offers-home .owl-nav .owl-prev {
+        top: 34% !important;
+        width: 40px !important;
+        height: 40px !important;
+        position: absolute;
+        left: -6px;
+        margin-top: 22px;
+        text-align: center;
+        line-height: 40px !important;
+        font-size: 15px !important;
+        z-index: 1;
+        background: black !important;
+        color: white !important;
+        border-radius: 0;
+    }
+    
+    .warranty-home-wg hr {
+        border-top: 1px solid #046256 !important
+    }
+    
+    .got-covered .bulk-icon {
+        height: 30px;
+    }
+    
+    .warranty-home-wg .bulk-icon img {
+        display: block;
+        margin: 0 auto;
+        position: relative;
+        top: -60px
+    }
+    
+    .categories-carousel .col-lg {
+        padding: 5px;
+    }
+    
+    .categories-carousel .relative-div {
+        position: relative;
+    }
+    
+    .cms-home .tabspro-block .product-items.tabspro-items .product-item .product-item-info,
+    .cms-home .tabspro-block .product-items.tabspro-items .product-item .product-item-info:hover {
+        border: none !important
+    }
+    
+    .cms-home .special-offers-home .product-item .product-item-actions {
+        margin-top: 5px !important;
+        width: 62%;
+        float: right;
+        position: absolute;
+        bottom: -80px;
+        right: -20px;
+    }
+    
+    .best-seller-home strong.product.name.product-item-name {
+        min-height: 50px !important;
+        overflow: hidden;
+    }
+    /* .cms-home div.yotpo.bottomLine.bottomline-position {
+        display: none;
+    } */
+    
+    .cms-home .product-item-details {
+        padding: 10px 0 0 !important;
+    }
+    
+    .cms-home .tabspro-swatch {
+        display: none !important;
+    }
+    
+    .cms-home .tabspro-block .product-items.tabspro-items .product-item .product-item-info .product-item-photo {
+        border: 1px solid #DDD !important;
+        border-radius: 0 !important;
+    }
+    
+    .cms-home #maincontent {
+        padding: 0 !important;
+    }
+    
+    .cms-home .breadcrumbs {
+        display: none !important
+    }
+    
+    .categories-carousel p {
+        position: absolute;
+        left: 0;
+        bottom: 2.5vw;
+        text-align: center;
+        width: 100%;
+        color: white;
+        font-size: 1.1vw;
+        padding: 0 10px;
+        transition: all 0.3s ease-in-out
+    }
+    
+    .categories-carousel .col-lg:hover p {
+        text-decoration: underline;
+        transform: scale(1.1)
+    }
+    
+    .owl_topseller_homepage {
+        padding: 0;
+        margin: 0
+    }
+    
+    .winter-hardware .title {
+        margin-bottom: 20px !important
+    }
+    
+    .featured-section-home .owl-dots {
+        display: none !important
+    }
+    
+    .featured-section-home .list-product-tabs-container {
+        display: none !important;
+    }
+    
+    .featured-section-home .tabspro-tabs-nav {
+        display: none !important
+    }
+    
+    .all-home-brands {
+        padding: 30px 0
+    }
+    
+    .special-offers-home {
+        padding-top: 0 !important;
+        padding-bottom: 0 !important;
+    }
+    
+    .special-offers-home .tabspro-block .product-items.tabspro-items .product-item .product-item-info {
+        background: none !important
+    }
+    
+    .categories-carousel .owl-prev {
+        position: absolute;
+        left: 0;
+        top: 40% !important;
+        background: black !important;
+        color: white !important;
+        padding: 7px 12px !important;
+        border-radius: 0 !important;
+        font-size: 21px !important;
+    }
+    
+    .categories-carousel .owl-next {
+        position: absolute;
+        right: 0;
+        top: 40% !important;
+        background: black !important;
+        color: white !important;
+        padding: 7px 12px !important;
+        border-radius: 0 !important;
+        font-size: 21px !important;
+    }
+    
+    .categories-carousel .title {
+        text-transform: capitalize;
+        font-size: 30px;
+        display: flex;
+        align-items: center;
+        margin-bottom: 20px;
+        margin-top: 0
+    }
+    
+    .categories-carousel .title a {
+        color: #046256;
+        font-weight: 300;
+        text-decoration: underline;
+        font-size: 20px;
+        margin-left: 15px;
+    }
+    
+    .categories-carousel .title span {
+        color: #046256
+    }
+    
+    .categories-carousel .title .span-precentage {
+        margin-left: 10px
+    }
+    
+    .categories-carousel .tabs {}
+    
+    .categories-carousel ul#tabs-nav {
+        list-style: none;
+        margin: 0;
+        padding: 20px 0 5px;
+        overflow-x: hidden;
+        overflow-y: hidden;
+        -ms-overflow-style: -ms-autohiding-scrollbar;
+        -webkit-overflow-scrolling: touch;
+        white-space: nowrap;
+    }
+    
+    .categories-carousel ul#tabs-nav li {
+        float: left;
+        font-weight: bold;
+        margin-right: 2px;
+        padding: 8px 16px;
+        border-radius: 25px;
+        cursor: pointer;
+        border: 1px solid black;
+        margin: 0 15px 0 0;
+    }
+    
+    .categories-carousel ul#tabs-nav li:hover,
+    .categories-carousel ul#tabs-nav li.active {
+        background-color: none;
+        color: #046256 !important;
+        border-color: #046256 !important;
+    }
+    
+    .categories-carousel ul#tabs-nav li.active a {
+        color: #046256 !important;
+    }
+    
+    .categories-carousel ul#tabs-nav li:hover {
+        background-color: none !important;
+        color: #046256 !important;
+        border-color: #046256 !important;
+    }
+    
+    .outlet-pro ul#tabs-nav li:hover {
+        background-color: none;
+        color: #046256 !important;
+        border-color: #046256 !important;
+    }
+    
+    .categories-carousel ul#tabs-nav li:hover a {
+        color: #046256 !important
+    }
+    
+    .outlet-pro ul#tabs-nav li:hover a {
+        color: #046256 !important
+    }
+    
+    .categories-carousel #tabs-nav li a {
+        text-decoration: none;
+        font-weight: 600;
+        font-size: 15px;
+    }
+    
+    .outlet-pro #tabs-nav li a {
+        text-decoration: none;
+        font-weight: 300;
+        font-size: 16px;
+    }
+    
+    .categories-carousel .price-final_price {
+        padding: 0;
+        margin: 0;
+    }
+    
+    .categories-carousel .tab-content {
+        padding: 0;
+        background-color: #FFF;
+    }
+    
+    .categories-carousel .widget {
+        margin: 0 !important;
+    }
+    
+    .special-offers-home .widget {
+        margin-bottom: 0 !important;
+    }
+    
+    .special-offers-home .title {
+        margin-bottom: 0 !important;
+    }
+    
+    .cms-home .tabspro-ajax-loading .tabspro-fade-loading i {
+        background: none repeat scroll 0 0 #008d7a !important;
+    }
+    
+    .cms-home .column.main .tabspro-block .item.title a {
+        transition: all 0.3s ease-in-out;
+        text-decoration: none !important;
+        color: #000 !important;
+        margin: 0 !important;
+        padding: 10px !important;
+        font-size: 15px !important;
+        font-weight: 600 !important;
+    }
+    
+    .cms-home .home-categories-section .actions-secondary {
+        display: none !important;
+    }
+    
+    .cms-home .home-categories-section .price-box .old-price {
+        display: block;
+    }
+    
+    .cms-home .home-categories-section .swatch-attribute-options {
+        display: none;
+    }
+    
+    .cms-home .home-categories-section .product-item-details .product-item-name {
+        font-size: 15px;
+        color: black !important;
+        line-height: 1.2;
+    }
+    
+    .cms-home .home-categories-section .product-item-details .price-box {
+        float: left;
+    }
+    
+    .cms-home .best-seller-home .product-item-details .price-box {
+        float: none !important
+    }
+    
+    .cms-home .home-categories-section .product-item-details .price-box .price {
+        font-weight: 600;
+        font-size: 22px !important;
+        color: #046256 !important
+    }
+    
+    .cms-home .home-categories-section a.minimal-price-link {
+        margin: 0 !important;
+        padding: 0 !important;
+    }
+    
+    .cms-home .home-categories-section .price-wrapper {
+        font-size: 22px;
+        font-weight: 600;
+        color: black;
+    }
+    
+    .cms-home .home-categories-section .tabspro-tabs-nav {
+        padding: 20px 0 5px;
+        overflow-x: hidden;
+        overflow-y: hidden;
+        -ms-overflow-style: -ms-autohiding-scrollbar;
+        -webkit-overflow-scrolling: touch;
+        white-space: nowrap;
+        margin-bottom: 16px;
+    }
+    
+    .cms-home .home-categories-section .arrow {
+        border: 1px solid #000;
+        border-radius: 0;
+        background: white;
+        cursor: pointer
+    }
+    
+    .cms-home .home-categories-section .nav-prev-a {
+        width: 40px;
+        height: 40px;
+        position: absolute;
+        left: 7px;
+        margin-top: 23px;
+        text-align: center;
+        line-height: 40px;
+        font-size: 15px;
+        z-index: 1;
+    }
+    
+    .cms-home .home-categories-section .nav-prev-a:after {
+        content: "\f060";
+        font-family: fontAwesome;
+    }
+    
+    .cms-home .home-categories-section .nav-next-a {
+        width: 40px;
+        height: 40px;
+        position: absolute;
+        top: 58px;
+        right: 7px;
+        margin-top: -1px;
+        text-align: center;
+        line-height: 40px;
+        font-size: 15px;
+        z-index: 1;
+    }
+    
+    .cms-home .home-categories-section .nav-next-a:after {
+        content: "\f061";
+        font-family: fontAwesome;
+    }
+    
+    .price-container .price-label {
+        font-size: 16px !important;
+        color: #000 !important;
+        display: block;
+    }
+    
+    .cms-home .home-categories-section .product-item-details .product-item-name a {
+        color: black !important;
+        display: block;
+        display: -webkit-box;
+        max-width: 100%;
+        height: 64px;
+        margin: 0 auto;
+        font-size: 16px;
+        line-height: 1.3;
+        -webkit-line-clamp: 3;
+        -webkit-box-orient: vertical;
+        overflow: hidden;
+        text-overflow: ellipsis;
+    }
+    
+    .cms-home .home-categories-section .tabspro-block .owl-nav .owl-prev:before {
+        content: "\f060";
+        font-family: 'FontAwesome';
+        font-size: 15px;
+        color: #57c2b3 !important
+    }
+    
+    .cms-home .home-categories-section .tabspro-block .owl-nav .owl-next:before {
+        content: "\f061";
+        font-family: 'FontAwesome';
+        font-size: 15px;
+        color: #57c2b3 !important
+    }
+    
+    .cms-home .home-categories-section .tabspro-block .owl-nav .owl-prev {
+        width: 40px;
+        height: 40px;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        background: black !important;
+        border: 1px solid #000 !important;
+        border-radius: 0 !important;
+        position: absolute;
+        top: 40% !important;
+        left: 0 !important;
+    }
+    
+    .cms-home .home-categories-section .tabspro-block .owl-nav .owl-next {
+        width: 40px;
+        height: 40px;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        background: black !important;
+        border: 1px solid #000 !important;
+        border-radius: 0 !important;
+        position: absolute;
+        top: 40% !important;
+        right: 0 !important;
+    }
+    
+    .cms-home .home-categories-section .product-item .tocart:before {
+        display: none !important;
+    }
+    
+    .cms-home .home-categories-section .product-item .tocart {
+        width: 85%;
+        margin: 0 auto;
+        border-radius: 0 !important;
+        padding: 5px !important;
+        height: auto !important;
+        border: 1px solid #046256 !important;
+        background: none !important;
+        color: #000 !important;
+        display: block;
+        font-size: 16px;
+        font-weight: 600;
+        transition: all 0.3s ease-in-out;
+    }
+    
+    .cms-home .best-seller-home .product-item .tocart {
+        width: 100% !important
+    }
+    
+    .cms-home .best-seller-home .product-item .product-item-actions {
+        position: initial !important;
+        float: left !important
+    }
+    
+    .cms-home .home-categories-section .product-item .tocart:hover {
+        border-color: #046256 !important;
+        color: #046256 !important
+    }
+    
+    .cms-home .home-categories-section .product-item .tocart span {
+        color: #000 !important;
+        transition: all 0.3s ease-in-out
+    }
+    
+    .cms-home .home-categories-section .product-item .tocart:hover span {
+        color: #046256 !important
+    }
+    
+    .tabspro-block .item.title {
+        width: auto;
+        text-align: center;
+        display: inline-block;
+        padding-top: 7px;
+        font-size: 20px;
+        line-height: 29px;
+        font-weight: 400;
+        margin-right: 15px;
+        border: 1px solid black;
+        padding: 4px 12px !important;
+        border-radius: 30px;
+        transition: all 0.3s ease-in-out;
+    }
+    
+    .cms-home .column.main .tabspro-block .item.title.active,
+    .cms-home .column.main .tabspro-block .item.title:hover {
+        font-weight: 400 !important;
+        position: relative;
+        /* z-index: 999; */
+        background-color: white;
+        color: #046256 !important;
+        border-color: #046256 !important;
+    }
+    
+    .cms-home .column.main .tabspro-block .item.title.active a,
+    .cms-home .column.main .tabspro-block .item.title:hover a {
+        background: none !important;
+        font-size: 15px !important;
+        color: #046256 !important;
+        border-color: #046256 !important;
+    }
+    
+    .cms-home .column.main .tabspro-block .tabspro-tabs-nav:before {
+        display: none !important
+    }
+    
+    .new-releases-home .main-carousel .owl-nav {
+        display: none !important
+    }
+    
+    .new-releases-home .main-mobile-carousel {
+        display: none;
+    }
+    
+    .new-releases-home .main-carousel .item-link p {
+        color: black !important;
+        display: block;
+        display: -webkit-box;
+        max-width: 100%;
+        height: 66px;
+        margin: 0 auto;
+        font-size: 16px;
+        line-height: 1.4;
+        -webkit-line-clamp: 3;
+        -webkit-box-orient: vertical;
+        overflow: hidden;
+        text-overflow: ellipsis;
+        font-weight: 600;
+        transition: all 0.3s ease-in-out
+    }
+    
+    .new-releases-home .main-carousel .item-link:hover p {
+        color: #046256 !important;
+        text-decoration: underline
+    }
+    
+    .featured-section-home div.data.item.title {
+        display: none !important;
+    }
+    
+    .new-releases-home .btn-wrap button {
+        border-radius: 0;
+        font-size: 15px;
+        width: 40px;
+        height: 40px;
+        line-height: 0;
+        color: black;
+        border-color: #046256 !important;
+        background: none !important;
+        text-align: center;
+        margin-left: 5px;
+    }
+    
+    .cata-sub-nav {
+        padding: 40px 0 50px;
+        overflow-x: auto;
+        overflow-y: hidden;
+        -ms-overflow-style: -ms-autohiding-scrollbar;
+        -webkit-overflow-scrolling: touch;
+        white-space: nowrap;
+        border-bottom: 1px solid #DDD;
+    }
+    
+    .cata-sub-nav::-webkit-scrollbar {
+        display: none;
+    }
+    
+    .cata-sub-nav a.nav-item.active {
+        border: 1px solid #9a9a9a;
+        padding: 14px;
+        border-radius: 25px;
+        font-weight: 600;
+        transtion: all 0.3s ease-in-out
+    }
+    
+    .cata-sub-nav a.nav-item.active:hover {
+        border: 1px solid #046256 !important;
+        color: #046256 !important
+    }
+    
+    .cata-sub-nav ul {
+        margin: 0;
+        display: flex;
+        -webkit-padding-start: 0px;
+    }
+    
+    .cata-sub-nav li {
+        display: inline-table;
+        margin: 0 10px;
+        font-size: 16px;
+    }
+    
+    .cata-sub-nav .arrow {
+        border: 1px solid #DDD;
+        border-radius: 50%;
+        background: white;
+        cursor: pointer
+    }
+    
+    .cata-sub-nav .nav-prev {
+        width: 40px;
+        height: 40px;
+        position: absolute;
+        left: 7px;
+        margin-top: -10px;
+        text-align: center;
+        line-height: 42px;
+        font-size: 15px;
+    }
+    
+    .cata-sub-nav .nav-prev:after {
+        content: "\f060";
+        font-family: fontAwesome;
+    }
+    
+    .cata-sub-nav .nav-next {
+        width: 40px;
+        height: 40px;
+        position: absolute;
+        right: 7px;
+        margin-top: -32px;
+        text-align: center;
+        line-height: 40px;
+        font-size: 15px;
+    }
+    
+    .cata-sub-nav .nav-next:after {
+        content: "\f061";
+        font-family: fontAwesome;
+    }
+    
+    .cms-home .categories-carousel ul {
+        margin: 0;
+        display: flex;
+        -webkit-padding-start: 0px;
+    }
+    
+    .cms-home .categories-carousel li {
+        display: inline-table;
+        margin: 0 10px;
+        font-size: 16px;
+    }
+    
+    .cms-home .categories-carousel .arrow {
+        border: 1px solid #DDD;
+        border-radius: 0;
+        background: white;
+        cursor: pointer
+    }
+    
+    .categories-carousel.home-categories-section .nav-prev-b {
+        width: 43px;
+        height: 43px;
+        position: absolute;
+        left: 7px;
+        margin-top: 21px;
+        text-align: center;
+        line-height: 42px;
+        font-size: 18px;
+        z-index: 1;
+    }
+    
+    .categories-carousel.home-categories-section .nav-prev-b:after {
+        content: "\f060";
+        font-family: fontAwesome;
+    }
+    
+    .categories-carousel.home-categories-section .nav-next-b {
+        width: 43px;
+        height: 43px;
+        position: absolute;
+        top: 160px;
+        right: 7px;
+        margin-top: -68px;
+        text-align: center;
+        line-height: 42px;
+        font-size: 17px;
+        z-index: 1;
+    }
+    
+    .categories-carousel.home-categories-section .nav-next-b:after {
+        content: "\f061";
+        font-family: fontAwesome;
+    }
+    
+    .home-categories-section {
+        max-width: 1600px !important;
+        padding-top: 30px;
+        padding-bottom: 30px;
+        position: relative;
+        margin: 0 auto
+    }
+    
+    .home-categories-section.featured-section-home {
+        padding-bottom: 20px !important;
+    }
+    
+    .home-categories-section .tab-description {
+        display: none !important
+    }
+    
+    .best-seller-home {
+        max-width: 1600px !important;
+        padding-top: 30px;
+        padding-bottom: 30px;
+    }
+    
+    .best-seller-home .title {
+        margin-bottom: 20px !important;
+    }
+    
+    .best-seller-home .owl-nav.disabled,
+    .best-seller-home .owl-nav {
+        /* display: block !important;
+    position: absolute;
+    top: -70px;
+    right: 56px; */
+        display: none !important;
+    }
+    
+    .best-seller-home .owl-dots.disabled,
+    .best-seller-home .owl-dots {
+        display: block !important;
+        margin-top: 0;
+    }
+    
+    .best-seller-home .owl-nav .owl-next {
+        width: 40px;
+        height: 40px;
+        display: flex !important;
+        align-items: center;
+        justify-content: center;
+        background: black !important;
+        border: 1px solid #000 !important;
+        border-radius: 0 !important;
+        position: absolute;
+        top: 43% !important;
+        right: 0 !important;
+    }
+    
+    .best-seller-home .owl-nav .owl-prev {
+        width: 40px;
+        height: 40px;
+        display: flex !important;
+        align-items: center;
+        justify-content: center;
+        background: black !important;
+        border: 1px solid #000 !important;
+        border-radius: 0 !important;
+        position: absolute;
+        top: 43% !important;
+        left: 0 !important;
+    }
+    
+    .best-seller-home .owl-nav .owl-next i,
+    .best-seller-home .owl-nav .owl-prev i {
+        color: #046256 !important;
+        font-size: 15px
+    }
+    
+    .best-seller-home .price-box {
+        /* display: flex; */
+        align-items: center;
+    }
+    
+    .best-seller-home .price-box span.price-container.price-final_price.tax.weee {
+        margin-right: 10px;
+        line-height: 1;
+    }
+    
+    .best-seller-home .price-box .price-label {
+        color: #000 !important;
+        font-size: 15px !important;
+        font-weight: 500;
+        margin: 3px 0 5px;
+    }
+    
+    .best-seller-home .block.widget .product-item-info {
+        display: flex;
+        /* align-items: center; */
+        flex-direction: row-reverse;
+    }
+    
+    .mobile-seller {
+        display: none
+    }
+    
+    .best-seller-home div[class^="swatch-opt-"] {
+        display: none;
+    }
+    
+    .best-seller-home .product_image_widget {
+        float: right !important;
+        width: 50%
+    }
+    
+    .best-seller-home .product_description_widget {
+        /* min-height: 230px !important; */
+        padding-right: 20px;
+        width: 50%
+    }
+    /* .cms-home .home-categories-section.best-seller-home .product-item-details .product-item-name a
+  {
+  height: auto !important
+  } */
+    
+    .cms-home .best-seller-home .product.product-item {
+        background: #F7F7F7;
+        margin: 0 10px;
+        padding: 0px;
+        margin-bottom: 20px;
+    }
+    
+    .cms-home .best-seller-home .product-item .product-item-info {
+        padding: 20px !important;
+    }
+    
+    .best-seller-home .block-title {
+        display: none !important;
+    }
+    
+    .home-categories-section div#tab-label-1698940472 {
+        display: none
+    }
+    
+    .home-categories-section .title {
+        text-align: left;
+        color: black;
+        font-size: 30px;
+        display: flex;
+        align-items: center;
+        font-weight: bold;
+        margin-bottom: 10px;
+    }
+    
+    .featured-section-home .title {
+        margin-bottom: 20px !important
+    }
+    
+    .home-categories-section .title a {
+        padding-left: 15px;
+        font-weight: 300 !important;
+        font-size: 17px;
+        color: #000 !important;
+        margin: 0;
+        transition: all 0.3s ease-in-out;
+        position: relative;
+        top: 3px;
+    }
+    
+    .home-categories-section .title a:hover {
+        text-decoration: underline !important;
+        color: #046256 !important;
+    }
+    
+    .new-releases-home .container {
+        max-width: 1600px !important;
+        padding-top: 0;
+        padding-bottom: 30px;
+    }
+    /* .new-releases-home .owl-dots {
+        position: absolute;
+        bottom: 1vw;
+        width: 100%;
+    } */
+    
+    .new-releases-home .owl-dots .owl-dot span {
+        background: none;
+        display: block !important;
+        border: 1px solid black !important;
+    }
+    
+    .new-releases-home .owl-dots .owl-dot.active span {
+        background: #046256 !important
+    }
+    
+    .new-releases-home .item-link {
+        display: block;
+        margin-bottom: 26px
+    }
+    
+    .new-releases-home .item-link img {
+        width: 100%;
+        margin-bottom: 10px;
+    }
+    
+    .new-releases-home .first-row {
+        margin-bottom: 20px;
+    }
+    
+    .new-releases-home .title {
+        text-align: left;
+        color: black;
+        font-size: 30px;
+        display: flex;
+        align-items: center;
+        font-weight: bold;
+    }
+    
+    .new-releases-home .title a {
+        padding-left: 15px;
+        font-weight: 300 !important;
+        font-size: 17px;
+        transition: all 0.3s ease-in-out;
+        color: #000 !important;
+        position: relative;
+        top: 3px;
+    }
+    
+    .new-releases-home .title a:hover {
+        text-decoration: underline !important;
+        color: #046256 !important;
+    }
+    
+    .winter-hardware {
+        padding-top: 0;
+        padding-bottom: 10px
+    }
+    
+    .winter-hardware .col-lg {
+        margin-bottom: 25px;
+    }
+    
+    .winter-hardware img {
+        width: 100%
+    }
+    
+    .winter-hardware .h3 {
+        font-size: 26px;
+        font-weight: 600;
+        margin-bottom: 7px;
+        margin-top: 20px;
+        transition: all 0.3s ease-in-out
+    }
+    
+    .winter-hardware p {
+        font-size: 15px;
+        color: black;
+        line-height: 1.4;
+    }
+    
+    .winter-hardware .row a {
+        margin-bottom: 20px;
+    }
+    
+    .winter-hardware .row a:hover h3 {
+        color: #046256 !important;
+        text-decoration: underline
+    }
+    
+    .winter-hardware img {
+        margin-bottom: 10px;
+        display: block;
+    }
+    
+    .owl-dot.active span {
+        background: #046256 !important
+    }
+    
+    .recomended .product-item-photo {
+        border: none !important
+    }
+    
+    .head-carousel-wg .owl-nav {
+        display: block !important
+    }
+    
+    .head-carousel-wg img {
+        padding: 0;
+    }
+    
+    .head-carousel-wg .owl-prev,
+    .head-carousel-wg .owl-next {
+        display: block !important;
+        background: rgb(255 255 255 / 63%) !important;
+        color: black !important;
+        width: 40px !important;
+        height: 40px !important;
+        line-height: 40px !important;
+        border-radius: 0 !important;
+        padding: 0 !important;
+    }
+    
+    .head-carousel-wg .owl-prev,
+    .head-carousel-wg .owl-next {
+        font-size: 15px !important
+    }
+    
+    .head-carousel-wg .owl-prev {
+        position: absolute;
+        top: 44% !important;
+        left: 0px !important;
+    }
+    
+    .head-carousel-wg .owl-next {
+        position: absolute;
+        top: 44% !important;
+        right: 0px !important;
+    }
+    
+    .recomended .block-title {
+        display: none !important
+    }
+    
+    .categories-items-wg .owl-dots,
+    .all-home-brands .owl-dots {
+        display: none
+    }
+    
+    .all-home-brands .container {
+        max-width: 1600px !important
+    }
+    
+    .all-home-brands .title {
+        text-align: left;
+        color: black;
+        font-size: 30px;
+        display: flex;
+        align-items: center;
+        font-weight: bold;
+        margin-bottom: 20px;
+    }
+    
+    .mob-img {
+        display: none
+    }
+    
+    .middle-item {
+        height: 100%
+    }
+    
+    .coved-sec-wg {
+        padding: 30px 0;
+        font-size: 45px;
+        font-weight: 600;
+    }
+    
+    .categories-sec-wg {
+        padding: 30px 0;
+    }
+    
+    .brands-sec-wg {
+        padding: 30px 0;
+        font-size: 45px;
+        font-weight: 600;
+    }
+    
+    .owl_1 {
+        z-index: 0
+    }
+    
+    .owl_1 .owl-item,
+    .owl_2 .owl-item {
+        padding: 0 !important;
+    }
+    
+    .owl_1 .item,
+    .owl_2 .item {
+        background: white
+    }
+    
+    .owl_1 .owl-nav,
+    .owl_2 .owl-nav {
+        display: none !important
+    }
+    
+    .owl_1 .owl-item>.item,
+    .owl_2 .owl-item>.item {
+        margin: 0 !important;
+        padding: 0 !important
+    }
+    
+    .categories-items-wg .item h2 {
+        font-size: 18px;
+        padding: 5px
+    }
+    /*     
+            span.big-tit {
+                font-size: 48px;
+                padding: 0;
+                margin: 0;
+                color: black
+            } */
+    
+    .cms-home .top-category .owl-nav .owl-prev,
+    .cms-home .top-category .owl-nav .owl-next {
+        display: none !important
+    }
+    
+    .top-category .item .item-detaile span {
+        margin: 40px 0 0;
+        font-size: 1.4em !important;
+    }
+    
+    .new-head-sec .img-container {
+        position: relative;
+        /* min-height: 29vw; */
+    }
+    
+    .new-head-sec .container-fluid {
+        max-width: 1880px !important;
+    }
+    
+    .new-head-sec .item {
+        padding: 0px
+    }
+    /* .new-head-sec .overlay {
+        background: rgba(0, 0, 0, 0);
+        overflow: hidden;
+        width: 100%;
+        height: 99%;
+        position: absolute;
+        top: 0px;
+        transition: all 0.5s ease;
+    } */
+    
+    .new-head-sec img {
+        width: 100%;
+        transition: all 0.3s ease-in-out
+    }
+    
+    .new-head-sec .item-title {
+        position: absolute;
+        top: 45%;
+        transition: all .3s ease-in-out;
+        text-align: center;
+        width: 100%;
+    }
+    
+    .new-head-sec .img-container:hover .item-title {
+        transform: scale(1.1);
+    }
+    
+    .new-head-sec hr {
+        border: 1px solid #0AB59D;
+        width: 100px;
+        display: block;
+        text-align: center;
+        margin: 17px auto 0;
+        /* display: none; */
+        transition: all 0.3s ease-in-out
+    }
+    
+    .new-head-sec p {
+        text-align: center;
+        color: #FFF;
+        padding: 0 15px;
+        transition: all .3s ease-in-out;
+        font-weight: 600;
+        margin-top: 12px;
+        font-size: 18px;
+    }
+    
+    .new-head-sec .owl-dots {
+        display: none !important
+    }
+    
+    .new-head-sec a img {
+        transition: all 0.3s ease-in-out
+    }
+    /* .new-head-sec a:hover .item-title {
+        position: relative;
+        bottom: 120px;
+    } */
+    
+    .new-head-sec a:hover .overlay {
+        background: rgba(0, 0, 0, 0.5);
+    }
+    
+    .top-section {
+        z-index: 9999
+    }
+    /*
+            .top-section {
+                padding: 10px;
+                background: #a90000 !important;
+                color: #FFF !important;
+                font-size: 12px;
+                font-weight: 500;
+            }
+            */
+    
+    .img-desktop {
+        width: 100%
+    }
+    
+    .img-mob {
+        width: 100%;
+        display: none
+    }
+    
+    .newArrival {
+        background: url('pub/media/bulkbuyer/New-Arrivals-Hompage.jpg}}');
+        background-position: center;
+        background-repeat: no-repeat;
+        -webkit-background-size: contain;
+        -moz-background-size: contain;
+        -o-background-size: contain;
+        background-size: contain;
+    }
+    
+    .hardware-deals-wg {
+        padding: 40px 40px;
+        background: #fafafa;
+        margin-top: 60px
+    }
+    
+    .buy-bulk-wg-deals img,
+    .hardware-deals-wg img {
+        width: 100%
+    }
+    /*
+            .hardware-deals-wg h2
+            {
+                 margin-top:80px
+            }
+            */
+    
+    .hardware-deals-wg .col-md-4 {
+        margin-bottom: 25px
+    }
+    
+    .buy-bulk-desc-wg {
+        width: 80%;
+        margin: 40px auto;
+        font-size: 14px;
+        text-align: center;
+        color: black;
+        font-weight: bold
+    }
+    
+    .top-category .item {
+        margin-bottom: 20px !important;
+        background: none !important
+    }
+    
+    .top-category .item img {
+        max-width: 100%;
+        width: 100%
+    }
+    
+    .featured-items-wg h3 {
+        padding: 0 15px !important;
+        max-width: 285px;
+        margin: 0 auto;
+    }
+    
+    .featured-items-wg h3:after {
+        content: "..."
+    }
+    
+    .got-covered .main-div {
+        background: #F4F4F4;
+        padding: 20px 11px 15px;
+        min-height: 190px;
+        margin-bottom: 30px;
+        transition: all 0.3s ease-in-out
+    }
+    
+    .got-covered .main-div:hover {
+        background: none;
+        box-shadow: 0 0 714px 0 #DDD
+    }
+    /*
+        .got-covered .owl-carousel .owl-stage {
+    right: 7vw !important;
+  } */
+    
+    .warranty-home-wg .owl-carousel .owl-stage {
+        right: 18vw !important;
+    }
+    
+    @media(max-width:767px) {
+        .special-offers-home .products-grid .product-item-info {
+            display: block !important;
+        }
+        .special-offers-home div#yotpo-reviews-star-ratings-widget {
+            justify-content: center !important;
+        }
+        .video-header .content-links ul a {
+            font-size: 20px;
+        }
+        .video-header .content-links {
+            margin-top: -77px;
+        }
+        .video-header .content-links ul li {
+            margin-right: 50px;
+        }
+        .video-header .content-links ul {
+            justify-content: flex-start;
+            padding: 20px;
+        }
+        .video-desktop {
+            display: none !important
+        }
+        .video-mobile {
+            display: block !important
+        }
+        .special-offers-home .title {
+            margin-bottom: 15px !important
+        }
+        .home-categories-section.featured-section-home {
+            padding-top: 0;
+        }
+        .cms-home .home-categories-section .product-item-details .price-box {
+            float: none !important;
+            text-align: center;
+            display: block;
+        }
+        .cms-home .product-item .product-item-actions {
+            width: 100%;
+            float: none;
+            position: initial;
+        }
+        .cms-home div.yotpo.bottomLine.bottomline-position {
+            display: none !important;
+        }
+        .got-covered .owl-carousel img {
+            width: 48px !important;
+        }
+        .got-covered .content h2 {
+            margin-left: 5px !important;
+        }
+        .categories-carousel {
+            margin-bottom: 0 !important
+        }
+        .mob-mb {
+            padding-bottom: 0 !important;
+        }
+        .new-releases-home .title {
+            margin-bottom: 0 !important;
+        }
+        .cms-home .home-categories-section .arrow {
+            display: none !important
+        }
+        .cms-home .best-seller-home .product-item .product-item-actions {
+            position: initial !important;
+            float: none !important;
+            width: 100% !important;
+        }
+        .best-seller-home .product_description_widget {
+            padding-right: 0 !important;
+        }
+        .got-covered .owl-carousel {
+            margin-top: 20px;
+        }
+        .warranty-home-wg p {
+            max-width: 100%;
+        }
+        .warranty-home-wg .bulk-icon img {
+            width: 50px !important;
+        }
+        .got-covered .bulk-icon {
+            height: 35px;
+        }
+        .new-releases-home .btn-wrap {
+            display: none !important
+        }
+        .winter-hardware .title {
+            margin-bottom: 20px !important;
+            max-width: 300px;
+        }
+        .cms-home .home-categories-section .nav-next-a {
+            margin-top: -8px !important;
+        }
+        .categories-carousel .owl-stage {
+            /* padding-left: 0px !important; */
+        }
+        .categories-carousel.home-categories-section .nav-next-b {
+            margin-top: -60px;
+        }
+        .categories-carousel p {
+            bottom: 12.5vw;
+            font-size: 6.2vw;
+        }
+        .coved-sec-wg {
+            padding: 10px 0 5px !important;
+        }
+        .got-covered h2 span {
+            font-size: 20px !important;
+        }
+        .got-covered h2 {
+            font-size: 20px !important;
+        }
+        .got-covered img {
+            width: 70px !important;
+        }
+        .got-covered p {
+            margin: 10px auto 0;
+        }
+        .best-seller-home .price-box {
+            justify-content: center;
+        }
+        .best-seller-home .product_image_widget {
+            float: none !important;
+        }
+        .best-seller-home .block.widget .product-item-info {
+            display: block !important;
+        }
+        .best-seller-home .product_image_widget {
+            width: 100% !important;
+        }
+        .best-seller-home .product_description_widget {
+            width: 100% !important;
+        }
+        .categories-carousel .widget {
+            margin: 0 !important;
+            padding: 0 !important;
+        }
+        .categories-carousel .title {
+            font-size: 28px;
+            display: block;
+            text-align: left;
+            margin-bottom: 20px;
+            margin-top: 10px;
+        }
+        .categories-carousel .title .span-precentage {
+            margin-left: 0;
+            display: block;
+            margin-top: 6px;
+        }
+        .categories-carousel #tabs-nav li a {
+            text-decoration: none;
+            font-weight: 300;
+            font-size: 14px;
+        }
+        .categories-carousel ul#tabs-nav {
+            display: inline-flex;
+            width: 100%;
+            padding: 20px 0 5px;
+            overflow-x: auto;
+            overflow-y: hidden;
+            -ms-overflow-style: -ms-autohiding-scrollbar;
+            -webkit-overflow-scrolling: touch;
+            white-space: nowrap;
+        }
+        .categories-carousel .title a {
+            margin-left: 0;
+        }
+        .desktop-seller {
+            display: none
+        }
+        .mobile-seller {
+            display: block
+        }
+        .best-seller-home .mobile-seller .product_image_widget {
+            float: none !important
+        }
+        .coved-sec-wg,
+        .warranty-home-wg .title,
+        .warranty-home-wg .title {
+            font-size: 24px !important;
+            line-height: 1;
+        }
+        .home-categories-section .title,
+        .new-releases-home .title,
+        .home-categories-section .title,
+        .all-home-brands .title {
+            font-size: 24px;
+            margin-bottom: 15px;
+        }
+        .got-covered p {
+            margin: 10px auto 0;
+        }
+        .warranty-home-wg h2 {
+            font-size: 20px;
+        }
+        .head-carousel-wg .owl-next {
+            right: 0px !important;
+        }
+        .head-carousel-wg .owl-prev {
+            left: 0px !important;
+        }
+        .home-categories-section .title a,
+        .new-releases-home .title a {
+            padding-left: 15px;
+            font-size: 16px;
+            position: initial;
+        }
+        .got-covered h2 {
+            font-size: 21px;
+        }
+        .winter-hardware .h3 {
+            font-size: 20px;
+        }
+        /*
+            .owl_2 .owl-stage .owl-item:first-of-type,
+            .owl_2 .owl-stage .owl-item:nth-of-type(2),
+            .owl_2 .owl-stage .owl-item:nth-last-of-type(2),
+            .owl_2 .owl-stage .owl-item:last-of-type
+            {
+               display: none !important
+            }*/
+        .desktop-img {
+            display: none
+        }
+        .mob-img {
+            display: block
+        }
+        .categories-items-wg .owl-dots,
+        .all-home-brands .owl-dots {
+            display: block
+        }
+        .categories-items-wg .owl-nav,
+        .all-home-brands .owl-nav {
+            display: none !important
+        }
+        .featured-items-wg .tabs-nav li {
+            margin: 0 11px !important;
+        }
+        .featured-items-wg .tabs-nav li a {
+            font-size: 15px !important;
+        }
+        .newArrival {
+            background: url('pub/media/bulkbuyer/New-Arrivals-hp-Mob.jpg}}');
+            background-position: center;
+            background-repeat: no-repeat;
+            -webkit-background-size: cover;
+            -moz-background-size: cover;
+            -o-background-size: cover;
+            background-size: cover;
+        }
+    }
+    
+    @media(max-width:767px) {
+        .trending-categories {
+            padding-top: 0 !important
+        }
+        .cms-home .special-offers-home {
+            text-align: left;
+            margin-bottom: 15px !important;
+        }
+        .cms-home .special-offers-home .product-item .product-item-actions {
+            margin-top: 5px !important;
+            width: 100%;
+            float: right;
+            position: inherit;
+            right: 0;
+        }
+        .best-seller-home .price-box span.price-container.price-final_price.tax.weee {
+            margin-right: 10px;
+            display: flex;
+            align-items: center;
+        }
+        .cms-home .product-item .minimal-price-link {
+            margin-top: 0 !Important
+        }
+        .best-seller-home .price-box .price-label {
+            margin: 3px 5px 5px;
+        }
+        .warranty-home-wg .img-block img {
+            width: 66px !important;
+        }
+        .best-seller-home .price-box span.price-container.price-final_price.tax.weee {
+            margin-right: 0;
+        }
+        .cms-home .home-categories-section .price-container {
+            float: none;
+            margin-right: 5px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+        .product-item .price-box .price-label {
+            margin: 0 5px;
+        }
+        .best-seller-home .item .product-item:nth-of-type(2) {
+            display: none !important
+        }
+        .newArrival .content .title {
+            display: none;
+        }
+        .new-head-sec p {
+            text-align: center;
+            color: #FFF;
+            font-size: 18px;
+            padding: 0 15px;
+        }
+    }
+    
+    @media (min-width:768px) {
+        .cms-home .home-categories-section .product-item-details .price-box {
+            margin: 0 0 50px;
+        }
+        .special-offers-home .bzo-product-tabs .list-product-tabs {
+            list-style: none;
+            margin: 0;
+            padding: 0;
+            list-style: none;
+            margin: 0;
+            padding: 20px 0 20px;
+            overflow-x: hidden;
+            overflow-y: hidden;
+            -ms-overflow-style: -ms-autohiding-scrollbar;
+            -webkit-overflow-scrolling: touch;
+            white-space: nowrap;
+            display: flex;
+        }
+        .special-offers-home .list-product-tabs li:hover,
+        .list-product-tabs li {
+            float: left;
+            font-weight: bold;
+            height: 48px !important;
+            margin-right: 2px;
+            padding: 8px 16px;
+            border-radius: 25px;
+            cursor: pointer;
+            border: 1px solid black;
+            margin: 0 15px 0 0;
+        }
+        .special-offers-home .list-product-tabs li:hover,
+        .list-product-tabs li.tab-sel {
+            background-color: none !important;
+            color: #046256 !important;
+            border-color: #046256 !important;
+            background: none !important
+        }
+        .cms-home .best-seller-home .product-item-details .price-box .price {
+            font-size: 22px !important;
+        }
+        .got-covered .main-div {
+            padding: 20px 35px 15px;
+        }
+    }
+    
+    @media (min-width: 768px) and (max-width: 1024px) {
+        .newArrival .content .title {
+            font-size: 32px!important;
+        }
+        .newArrival .content {
+            padding: 101px 40px 0 69px!important;
+        }
+        .newArrival .content .text-content {
+            margin-top: 100px;
+        }
+        .top-category {
+            padding: 0 0 80px 0;
+        }
+        .newArrival {
+            margin: -97px 0 -73px 0;
+        }
+    }
+    
+    @media (min-width: 1024px) and (max-width: 1280px) {
+        .newArrival .content .title {
+            font-size: 5rem;
+        }
+    }
+    
+    @media (min-width: 768px) and (max-width: 1300px) {
+        .new-head-sec p {
+            font-size: 18px;
+            padding: 0 15px;
+        }
+        .video-header .content-links {
+            margin-top: -5.5vw;
+        }
+    }
+    
+    @media (min-width: 601px) and (max-width:767px) {
+        .new-head-sec p {
+            font-size: 18px;
+        }
+    }
+    
+    @media (min-width: 1300px) and (max-width:1366px) {
+        .newArrival .content .title {
+            font-size: 5.9rem;
+        }
+    }
+    
+    @media (min-width: 992px) and (max-width:1200px) {
+        .cms-home .home-categories-section .product-item .tocart {
+            width: 100%;
+        }
+        .cms-home .product-item .product-item-actions {
+            width: 100%;
+            position: initial;
+        }
+    }
+    
+    @media (min-width: 992px) and (max-width:1599px) {
+        .new-releases-home .item-link {
+            display: block;
+            margin-bottom: 1.2vw;
+        }
+        .new-releases-home .item-link img {
+            width: 15vw;
+            margin: 0 auto 0.6vw;
+        }
+        .new-releases-home .main-carousel .item-link p {
+            height: 5.5vw;
+            font-size: 1.1vw;
+            line-height: 1.4;
+        }
+    }
+    
+    @media (min-width:992px) {
+        .categories-h-mob {
+            display: none !important;
+        }
+        .new-releases-home .main-carousel .col-lg-8 {
+            -webkit-flex: 0 0 63.666667%;
+            -moz-flex: 0 0 63.666667%;
+            -ms-flex: 0 0 63.666667%;
+            flex: 0 0 63.666667%;
+            max-width: 63.666667%;
+        }
+        .new-releases-home .main-carousel .col-lg-4 {
+            -webkit-flex: 0 0 36.333333%;
+            -moz-flex: 0 0 36.333333%;
+            -ms-flex: 0 0 36.333333%;
+            flex: 0 0 36.333333%;
+            max-width: 36.333333%;
+        }
+    }
+    
+    @media(max-width:992px) {
+        .featured-items-wg .item {
+            padding: 8px 5px;
+            margin: 0px 0;
+        }
+        .featured-items-wg .col-lg-3,
+        .featured-items-wg .col-lg-6 {
+            display: flex;
+            padding: 0 !important;
+            margin: 0;
+            align-items: center;
+            justify-content: center;
+        }
+    }
+    
+    @media (max-width:991px) {
+        .new-releases-home .main-desktop-carousel {
+            display: none;
+        }
+        .new-releases-home .main-mobile-carousel {
+            display: block;
+        }
+        .warranty-home-wg .title span {
+            display: block
+        }
+        /*
+  .categories-h-mob .owl-dots
+  {
+   display: none !important
+  }
+  */
+        .got-covered p {
+            font-size: 14px !important;
+            /* min-height: 100px; */
+        }
+        .warranty-home-wg p {
+            display: none !important;
+        }
+        .categories-h-desktop {
+            display: none
+        }
+        .categories-h-mob {
+            display: block
+        }
+        .got-covered h2 span {
+            font-size: 17px !important;
+        }
+        .got-covered .content h2 {
+            font-size: 17px !important;
+        }
+    }
+    
+    @media(max-width: 600px) {
+        .desktop-carousel {
+            display: none !important
+        }
+        .mob-carousel {
+            display: block !important
+        }
+        .new-head-sec .overlay {
+            height: 100%;
+            position: absolute;
+            top: 0;
+        }
+        .cms-home .products-grid .product-item {
+            height: 436px;
+        }
+        .newArrival .content,
+        .newArrival .content .text-content {
+            margin-top: 86px;
+        }
+        .newArrival .content .title {
+            font-size: 50px;
+            display: none;
+        }
+        .img-mob {
+            width: 100%;
+            display: block !important
+        }
+        .img-desktop {
+            display: none
+        }
+        .featured-items-wg .tabs-nav li a {
+            font-size: 15px !important;
+        }
+        .featured-items-wg .tabs-nav li {
+            padding: 0 0px 5px !important
+        }
+    }
+    
+    @media(min-width:767px) {
+        .featured-items-wg .tabs-nav li {
+            padding: 0 54px 5px !important;
+        }
+    }
+    
+    @media(min-width:1300px) {
+        .featured-items-wg .tabs-nav li a {
+            font-size: 30px !important;
+            color: black;
+        }
+    }
+    
+    @media(min-width:1550px) {
+        .cms-home .home-categories-section .nav-next-a {
+            display: none
+        }
+    }
+</style>
+
+<style>
+    .got-covered .container {
+        max-width: 1600px !important;
+    }
+    
+    .got-covered .col-lg-3,
+    .got-covered .col-xl {
+        margin-bottom: 25px;
+    }
+    
+    .got-covered .row {
+        margin-top: 30px;
+        /* justify-content: center; */
+    }
+    /* .warranty-home-wg {
+        background: #F7F7F7;
+        padding: 60px 0 40px
+    }
+   */
+    
+    .warranty-home-wg .title {
+        text-align: left;
+        color: black;
+        font-size: 30px;
+        /* display: flex;
+    align-items: center;
+    justify-content: center; */
+        font-weight: 700;
+        padding-bottom: 0;
+    }
+    
+    .warranty-home-wg .img-block img {
+        width: 26%;
+        position: relative;
+        top: 5px;
+    }
+    
+    .got-covered h1 {
+        text-align: left;
+        margin-top: 7px;
+        font-size: 30px;
+        color: #000000;
+        font-weight: bold;
+        padding-bottom: 0;
+    }
+    
+    .got-covered .content {
+        display: flex;
+        align-items: center;
+    }
+    
+    .got-covered h2 {
+        font-weight: 600 !important;
+        /* font-size: 25px; */
+        text-align: left;
+        margin-bottom: 10px;
+        margin-top: 10px;
+    }
+    
+    .got-covered .content h2 {
+        margin-left: 15px;
+    }
+    
+    .got-covered .img-block {
+        display: contents;
+    }
+    
+    .got-covered .main-div .img-block {
+        width: 62px;
+        height: 62px;
+        /* border: 2px solid #57c2b3; */
+        /* padding: 8px; */
+        display: flex !important;
+        align-items: center;
+        justify-content: center;
+        /* border-radius: 50%; */
+    }
+    
+    .got-covered h2 span {
+        /* font-size: 40px;
+        color: #57c2b3; */
+        font-weight: bold;
+        display: block
+    }
+    
+    .warranty-home-wg h2 {
+        text-align: left !important;
+        margin-bottom: 2px !important;
+        margin-top: 5px !important;
+        font-size: 30px;
+        font-weight: bold !important;
+    }
+    
+    .warranty-home-wg h2 span {
+        font-weight: bold;
+        display: block;
+        font-size: 31px !important;
+        color: #046256 !important;
+    }
+    
+    .got-covered p {
+        text-align: left;
+        margin: 10px auto 0;
+        line-height: 1.3;
+        font-size: 16px;
+        font-weight: 400;
+        color: black;
+    }
+    
+    .warranty-home-wg p {
+        text-align: left !important;
+        max-width: 289px;
+        margin: 20px 0 0;
+    }
+    
+    .got-covered .col-md-4 {
+        margin-bottom: 30px
+    }
+    
+    @media (max-width:767px) {
+        .special-offers-home .product-discount-label {
+            text-align: center !important;
+        }
+    }
+    
+    .featured-items-wg {
+        padding: 75px 0;
+        background: #fafafa
+    }
+    
+    .featured-items-wg .col-lg-3,
+    .featured-items-wg .col-lg-6 {
+        padding: 0
+    }
+    
+    .featured-items-wg .item {
+        padding: 8px 5px;
+        margin: 0px 0;
+        border: 10px solid #fafafa;
+        min-height: 270px;
+        transition: all 0.3s ease-in-out
+    }
+    
+    .featured-items-wg .item img {
+        width: 83%;
+        transition: all 0.3s ease-in-out;
+        margin: 0 auto 10px;
+        display: block;
+    }
+    
+    .featured-items-wg .item:hover img {
+        transform: scale(0.9);
+    }
+    
+    .featured-items-wg .tabs-nav {
+        width: 100%;
+        display: flex;
+        list-style: none;
+        justify-content: center
+    }
+    
+    .featured-items-wg .tabs-nav li {
+        padding: 0 15px 5px;
+        border-bottom: 2px solid #EEE;
+    }
+    
+    .featured-items-wg .tabs-nav li.tab-active {
+        border-color: #046256 !important;
+    }
+    
+    .featured-items-wg .tabs-nav li a {
+        font-size: 20px;
+        color: black;
+        transition: all 0.1s ease-in-out
+    }
+    
+    .featured-items-wg .tabs-nav .tab-active a {
+        color: #046256;
+        font-weight: 600
+    }
+    
+    .featured-items-wg .tabs-nav a:hover {
+        color: #046256;
+    }
+    
+    .featured-items-wg .tabs-stage {
+        margin-top: 30px
+    }
+    
+    .featured-items-wg .tabs-stage .content {
+        background: white;
+    }
+    /* Categories sec */
+    
+    .categories-items-wg {
+        padding: 40px 0;
+    }
+    
+    .categories-items-wg .col-lg-3,
+    .categories-items-wg .col-lg-6 {
+        padding: 15px 5px
+    }
+    
+    .categories-items-wg .item {
+        padding: 8px 5px;
+    }
+    
+    .categories-items-wg .item img {
+        width: 50%;
+        margin: 0 auto;
+    }
+    
+    .categories-items-wg .tabs-nav {
+        width: 100%;
+        display: flex;
+        list-style: none;
+        justify-content: center
+    }
+    
+    .categories-items-wg .tabs-nav li {
+        margin: 0 15px
+    }
+    
+    .categories-items-wg .tabs-nav a {
+        font-size: 20px;
+        color: black
+    }
+    
+    .categories-items-wg .tabs-nav .tab-active a {
+        color: #046256
+    }
+    
+    .categories-items-wg .tabs-nav .tab-active a h2 {
+        font-weight: bold
+    }
+    
+    .categories-items-wg .tabs-stage {
+        margin-top: 30px
+    }
+    
+    .categories-items-wg .tabs-stage img {
+        width: 100%
+    }
+    
+    .categories-items-wg .tabs-stage .content {}
+    
+    @media (min-width:992px) and (max-width:1460px) {
+        .got-covered h2 span {
+            font-size: 23px;
+        }
+        .got-covered h2 {
+            font-size: 16px;
+        }
+        .winter-hardware h3 {
+            font-size: 22px;
+        }
+    }
+    
+    @media (max-width:991px) {
+        .best-seller-home {
+            padding-top: 20px !important;
+        }
+        .best-seller-home {
+            padding-bottom: 0;
+        }
+        .warranty-home-wg h2 span {
+            font-size: 18px !important;
+            color: #046256 !important;
+            margin-right: 5px;
+            text-transform: uppercase;
+        }
+    }
+    
+    @media (min-width:1215px) {
+        .home-categories-section .nav-next-b {
+            display: none !important;
+        }
+    }
+</style>
+
+
+
+<style>
+    .bbh-hwader {
+        max-width: 1880px;
+        margin: 0 auto 5px;
+    }
+    
+    .bbh-hwader img {
+        width: 100%;
+    }
+    
+    .bbh-hwader .mobile-ver {
+        display: none;
+    }
+    
+    @media (max-width:767px) {
+        .bbh-hwader .mobile-ver {
+            display: block;
+        }
+        .bbh-hwader .desktop-ver {
+            display: none;
+        }
+    }
+</style>
+
+
+
+<div class="bbh-hwader">
+    <div class="container-fluid">
+        <div class="row">
+            <div class="col-md-6">
+                <a aria-label="Discover Electrical" href="/electrical">
+                    <img width="934" height="188" class="desktop-ver" src="/pub/media/wysiwyg/electrical-desktop.jpg" alt="Electrical Sale">
+                    <img width="380" height="170" class="mobile-ver" src="/pub/media/wysiwyg/electrical-mob.jpg" alt="Electrical Discount">
+                </a>
+            </div>
+            <div class="col-md-6">
+                <a aria-label="Discover Fans Sale" href="/heating-cooling/fans">
+                    <img width="934" height="188" class="desktop-ver" src="/pub/media/wysiwyg/fans-desktop.jpg" alt="Fans Sale">
+                    <img width="380" height="170" class="mobile-ver" src="/pub/media/wysiwyg/fans-mob.jpg" alt="Fans Discount">
+                </a>
+            </div>
+        </div>
+
+    </div>
+</div>
+
+
+<section class="new-head-sec">
+    <div class="container-fluid">
+        <div class="head-carousel-wg owl-carousel owl-theme">
+
+            <div class="item">
+                <a href="{{config path=" web/unsecure/base_url "}}door-hardware" aria-label="door-hardware">
+                    <div class="img-container">
+                        <div class="overlay"></div>
+                        <img width="360" height="479" class="img-thumbnail" src="{{media url=wysiwyg/Door-Hardware_7.jpg}}" alt="Explore Door Hardware" />
+                        <div class="item-title">
+                            <p>Door Hardware</p>
+                            <hr>
+                        </div>
+                    </div>
+                </a>
+            </div>
+
+            <div class="item">
+                <a href="{{config path=" web/unsecure/base_url "}}safty-security" aria-label="Safety_Security">
+                    <div class="img-container">
+                        <div class="overlay"></div>
+                        <img width="360" height="479" class="img-thumbnail" src="{{media url=wysiwyg/Safety_Security_2.jpg}}" alt="Explore Safety Security" />
+                        <div class="item-title">
+                            <p style="color: black !important">Safety Security</p>
+                            <hr>
+                        </div>
+                    </div>
+                </a>
+            </div>
+
+            <div class="item">
+                <a href="{{config path=" web/unsecure/base_url "}}plumbing-supplies" aria-label="plumbing-supplies">
+                    <div class="img-container">
+                        <div class="overlay"></div>
+                        <img width="360" height="479" class="img-thumbnail" src="{{media url=wysiwyg/Plumbing-Supplies_6.jpg}}" alt="Explore Plumbing Supplies" />
+                        <div class="item-title">
+                            <p>Plumbing Supplies</p>
+                            <hr>
+                        </div>
+                    </div>
+                </a>
+            </div>
+
+
+
+
+
+            <div class="item">
+                <a href="{{config path=" web/unsecure/base_url "}}heating-cooling/fans" aria-label="Fans">
+                    <div class="img-container">
+                        <div class="overlay"></div>
+                        <img width="360" height="479" class="img-thumbnail" src="{{media url=wysiwyg/Fans-V1.jpeg}}" alt="Explore Fans" />
+                        <div class="item-title">
+                            <p>Fans</p>
+                            <hr>
+                        </div>
+                    </div>
+                </a>
+            </div>
+
+
+            <div class="item">
+                <a href="{{config path=" web/unsecure/base_url "}}paint-tools" aria-label="Paint Tools">
+                    <div class="img-container">
+                        <div class="overlay"></div>
+                        <img width="360" height="479" class="img-thumbnail" src="{{media url=wysiwyg/Paint-Supplies_2.jpg}}" alt="Explore Paint Tools" />
+                        <div class="item-title">
+                            <p>Paint Tools</p>
+                            <hr>
+                        </div>
+                    </div>
+                </a>
+            </div>
+
+
+            <div class="item">
+                <a href="{{config path=" web/unsecure/base_url "}}hand-tools" aria-label="Hand Tools">
+                    <div class="img-container">
+                        <div class="overlay"></div>
+                        <img width="360" height="479" class="img-thumbnail" src="{{media url=wysiwyg/Hand-Tools_4.jpg}}" alt="Explore Hand Tools" />
+                        <div class="item-title">
+                            <p>Hand Tools</p>
+                            <hr>
+                        </div>
+                    </div>
+                </a>
+            </div>
+
+
+            <div class="item">
+                <a href="{{config path=" web/unsecure/base_url "}}safety-equipment" aria-label="Safety Equipment">
+                    <div class="img-container">
+                        <div class="overlay"></div>
+                        <img width="360" height="479" class="img-thumbnail" src="{{media url=wysiwyg/Safety-Equipment_1.jpg}}" alt="Explore Safety Equipment" />
+                        <div class="item-title">
+                            <p>Safety Equipment</p>
+                            <hr>
+                        </div>
+                    </div>
+                </a>
+            </div>
+
+
+            <div class="item">
+                <a href="{{config path=" web/unsecure/base_url "}}cleaning-tools" aria-label="Cleaning Supplies">
+                    <div class="img-container">
+                        <div class="overlay"></div>
+                        <img width="360" height="479" class="img-thumbnail" src="{{media url=wysiwyg/Cleaning-Supplies_1.jpg}}" alt="Explore Cleaning Supplies" />
+                        <div class="item-title">
+                            <p>Cleaning Supplies</p>
+                            <hr>
+                        </div>
+                    </div>
+                </a>
+            </div>
+
+            <div class="item">
+                <a href="{{config path=" web/unsecure/base_url "}}builder-hardware" aria-label="Builder Tools">
+                    <div class="img-container">
+                        <div class="overlay"></div>
+                        <img width="360" height="479" class="img-thumbnail" src="{{media url=wysiwyg/Builder-Tools.jpg}}" alt="Explore Builder Tools" />
+                        <div class="item-title">
+                            <p>Builder Tools</p>
+                            <hr>
+                        </div>
+                    </div>
+                </a>
+            </div>
+
+
+            <div class="item">
+                <a href="{{config path=" web/unsecure/base_url "}}fasteners" aria-label="Fasteners">
+                    <div class="img-container">
+                        <div class="overlay"></div>
+                        <img width="360" height="479" class="img-thumbnail" src="{{media url=wysiwyg/Fasteners.jpeg}}" alt="Explore Fasteners" />
+                        <div class="item-title">
+                            <p>Fasteners</p>
+                            <hr>
+                        </div>
+                    </div>
+
+                </a>
+            </div>
+
+
+        </div>
+    </div>
+</section>
+
+<!--
+  <div class="container" style="max-width: 1880px;">
+        <picture>
+            <source media="(min-width:768px)" srcset="{{media url=wysiwyg/extendedBLack-Fri-Nov-25-2023-S.jpg}}">
+            <img src="{{media url=wysiwyg/extendedBLack-Fri-Nov-25-2023-mob-S.jpg}}" alt="Side Wide" style="display: block;margin: 0 auto 20px; width: 100%">
+        </picture> 
+  </div>
+  -->
+
+<section class="got-covered covered-slider" style="margin:20px 0 0">
+    <div class="container">
+        <h1 class="coved-sec-wg">We've Got You Covered</h1>
+        <div class="row categories-h-desktop">
+            <div class="col-lg-4 col-md-6">
+                <div class="main-div">
+                    <div class="content">
+                        <div class="img-block">
+                            <img width="124" height="125" style="display: block;" src="{{media url=wysiwyg/Tools-Plumbing_Paint_2.png}}" alt="Explore Tools, Plumbing & Paint" />
+                        </div>
+                        <h2><span>Tools, Plumbing</span> & Paint</h2>
+                    </div>
+                    <p>Industry-proven tools, plumbing supplies and paint sundries sourced from top-rated international suppliers delivered directly to your door.</p>
+
+                </div>
+            </div>
+
+            <div class="col-lg-4 col-md-6">
+                <div class="main-div">
+
+                    <div class="content">
+                        <div class="img-block">
+                            <img width="124" height="125" style="display: block;" src="{{media url=wysiwyg/Door-Hardware_Security_3.png}}" alt="Explore Door Hardware & Security" />
+                        </div>
+                        <h2><span>Door Hardware</span>& Security</h2>
+                    </div>
+                    <p>Secure your home and business today with a full product line and residential and commercial locks and accessories.</p>
+                </div>
+            </div>
+
+            <div class="col-lg-4 col-md-6">
+                <div class="main-div">
+                    <div class="content">
+                        <div class="img-block">
+                            <img width="124" height="125" style="display: block;" src="{{media url=wysiwyg/Cleaning_Packing-Materials_2.png}}" alt="Explore Cleaning Tools & Packing Materials" />
+                        </div>
+                        <h2><span>Cleaning Tools</span>& Packing Materials</h2>
+                    </div>
+                    <p>From mops and brooms to packing tape and shrink wrap, we have everyday essentials fully stocked at all times.</p>
+                </div>
+            </div>
+
+
+        </div>
+
+        <div class="owl-carousel owl-theme categories-h-mob">
+            <div class="item">
+                <div class="main-div">
+                    <div class="content">
+                        <div class="img-block">
+                            <img width="124" height="125" style="display: block;" src="{{media url=wysiwyg/Tools-Plumbing_Paint_2.png}}" alt="Explore Plumbing Tools & paint" />
+                        </div>
+                        <h2><span>Plumbing Tools</span> & Paint</h2>
+                    </div>
+                    <p>Industry-proven tools, plumbing supplies and paint sundries sourced from top-rated international suppliers delivered directly to your door.</p>
+
+                </div>
+            </div>
+
+            <div class="item">
+                <div class="main-div">
+
+                    <div class="content">
+                        <div class="img-block">
+                            <img width="124" height="125" style="display: block;" src="{{media url=wysiwyg/Door-Hardware_Security_3.png}}" alt="Door Hardware & Security" />
+                        </div>
+                        <h2><span>Door Hardware</span>& Security</h2>
+                    </div>
+                    <p>Secure your home and business today with a full product line and residential and commercial locks and accessories.</p>
+                </div>
+            </div>
+
+            <div class="item">
+                <div class="main-div">
+                    <div class="content">
+                        <div class="img-block">
+                            <img width="124" height="125" style="display: block;" src="{{media url=wysiwyg/Cleaning_Packing-Materials_2.png}}" alt="Explore Cleaning Tools & Packing Materials" />
+                        </div>
+                        <h2><span>Cleaning Tools</span>& Packing Materials</h2>
+                    </div>
+                    <p>From mops and brooms to packing tape and shrink wrap, we have everyday essentials fully stocked at all times.</p>
+                </div>
+            </div>
+        </div>
+
+    </div>
+</section>
+
+
+
+<div class="container home-categories-section special-offers-home featured-section-home">
+
+    <h1 class="title">Featured Products</h1>
+
+    {{block class="BzoTech\ProductTabs\Block\ProductTabs" template="BzoTech_ProductTabs::default.phtml" title="Special Offers" type_show="slider" type_listing="maxspecialoffer" display_countdown="0" type_filter="categories" category_tabs="632" order_by="entity_id"
+    order_dir="DESC" limitation="18" margin="15" autoplay="0" loop="0" nav="1" dots="1" mousedrag="1" touchdrag="1" screen_0="1" screen_1="2" screen_2="3" screen_3="3" screen_4="4" screen_5="5" screen_6="6" screen_7="6"}}
+
+</div>
+
+<div class="new-releases-home">
+    <div class="container">
+        <div class="row first-row">
+            <div class="col-md-6">
+                <h1 class="title">New Releases <a href="{{config path=" web/unsecure/base_url "}}new-releases" aria-label="New Releases">View all</a></h1>
+            </div>
+            <div class="col-md-6">
+                <div class="btn-wrap" style="text-align:right">
+                    <button class="prev-btn"><i class="fa fa-arrow-left"></i></button>
+                    <button class="next-btn"><i class="fa fa-arrow-right"></i></button>
+                </div>
+            </div>
+        </div>
+
+
+        <div class="owl-carousel owl-theme main-carousel main-desktop-carousel">
+
+
+
+            <div class="item">
+                <div class="row">
+                    <div class="col-lg-8 col-md-12">
+                        <a href="/paint-tools/tarps" aria-label="Explore Tarps">
+                            <img width="977" height="542" src="{{media url=wysiwyg/main-tarp.jpg}}" alt="" style="width: 100%;">
+                        </a>
+                    </div>
+                    <div class="col-lg-4 categories-h-desktop">
+                        <div class="row">
+                            <div class="col-md-6">
+                                <a class="item-link" href="/12-x-20-blue-tarp-standard-plus-with-swatch-in-display-box" aria-label="12' x 20' Blue Polyethylene Tarp">
+                                    <img class="lazyOwl" width="266" height="193" src="{{media url=wysiwyg/tarp-1.jpg}}" alt="12' x 20' Blue Polyethylene Tarp" />
+                                    <p>12' x 20' Blue Polyethylene Tarp</p>
+                                </a>
+                            </div>
+                            <div class="col-md-6">
+                                <a class="item-link" href="/20-x-20-blue-tarp-standard-plus-with-swatch-in-display-box" aria-label="20' x 20' Blue Polyethylene Tarp">
+                                    <img class="lazyOwl" width="267" height="193" src="{{media url=wysiwyg/tarp-2.jpg}}" alt="20' x 20' Blue Polyethylene Tarp" />
+                                    <p>20' x 20' Blue Polyethylene Tarp</p>
+                                </a>
+                            </div>
+                            <div class="col-md-6">
+                                <a class="item-link" href="/12-x-16-blue-tarp-standard-plus-with-swatch-in-display-box" aria-label="12' x 16' Blue Polyethylene Tarp">
+                                    <img class="lazyOwl" width="266" height="193" src="{{media url=wysiwyg/tarp-3.jpg}}" alt="12' x 16' Blue Polyethylene Tarp" />
+                                    <p>12' x 16' Blue Polyethylene Tarp</p>
+                                </a>
+                            </div>
+                            <div class="col-md-6">
+                                <a class="item-link" href="/6-x-8-blue-tarp-standard-plus-with-swatch-in-display-box" aria-label="6' x 8' Blue Polyethylene Tarp">
+                                    <img class="lazyOwl" width="268" height="193" src="{{media url=wysiwyg/tarp-4.jpg}}" alt="6' x 8' Blue Polyethylene Tarp" />
+                                    <p>6' x 8' Blue Polyethylene Tarp</p>
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+
+
+            <div class="item">
+                <div class="row">
+                    <div class="col-lg-8 col-md-12">
+                        <a href="/door-hardware/door-knobs-locks" aria-label="Explore Knobs Locks">
+                            <img width="977" height="542" src="{{media url=wysiwyg/main-knob.jpg}}" alt="" style="width: 100%;">
+                        </a>
+                    </div>
+                    <div class="col-lg-4 categories-h-desktop">
+                        <div class="row">
+                            <div class="col-md-6">
+                                <a class="item-link" href="/dummy-tulip-knobs-matte-black" aria-label="Dummy Knobs, Ball Style - 2-Pack">
+                                    <img class="lazyOwl" width="306" height="193" src="{{media url=wysiwyg/knob-1.jpg}}" alt="Dummy Knobs, Ball Style - 2-Pack" />
+                                    <p>Dummy Knobs, Ball Style - 2-Pack</p>
+                                </a>
+                            </div>
+                            <div class="col-md-6">
+                                <a class="item-link" href="/matte-black-tulip-privacy-door-knob" aria-label="Tulip Privacy Door Knob">
+                                    <img class="lazyOwl" width="299" height="193" src="{{media url=wysiwyg/knob-2.jpg}}" alt="Tulip Privacy Door Knob" />
+                                    <p>Tulip Privacy Door Knob</p>
+                                </a>
+                            </div>
+                            <div class="col-md-6">
+                                <a class="item-link" href="/matte-black-ball-passage-knob" aria-label="Ball Passage Knob">
+                                    <img class="lazyOwl" width="306" height="193" src="{{media url=wysiwyg/knob-3.jpg}}" alt="Ball Passage Knob" />
+                                    <p>Ball Passage Knob</p>
+                                </a>
+                            </div>
+                            <div class="col-md-6">
+                                <a class="item-link" href="/matte-black-tulip-privacy-door-knob" aria-label="Tulip Privacy Door Knob">
+                                    <img class="lazyOwl" width="306" height="193" src="{{media url=wysiwyg/knob-4.jpg}}" alt="Tulip Privacy Door Knob" />
+                                    <p>Tulip Privacy Door Knob</p>
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+
+
+
+
+            <div class="item">
+                <div class="row">
+                    <div class="col-lg-8 col-md-12">
+                        <a href="{{config path=" web/unsecure/base_url "}}heating-cooling/fans">
+                            <img src="{{media url=wysiwyg/New-Release-Fans.jpg}}" alt="Explore Fans" style="width: 100%;">
+                        </a>
+                    </div>
+                    <div class="col-lg-4 categories-h-desktop">
+                        <div class="row">
+                            <div class="col-md-6">
+                                <a class="item-link" href="{{config path=" web/unsecure/base_url "}}32-oscillating-tower-fan-3-speed-control-with-remote-and-timer-black" aria-label="Explore 32 Tower Fan">
+                                    <img class="lazyOwl" src="{{media url=wysiwyg/1_5.jpg}}" alt="32' Tower Fan" />
+                                    <p>32" Oscillating Tower Fan with Remote and Timer, by Proaira</p>
+                                </a>
+                            </div>
+                            <div class="col-md-6">
+                                <a class="item-link" href="{{config path=" web/unsecure/base_url "}}9-reversible-twin-window-fan-3-speed-control-extendable-23-1-2-to-37-with-remote" aria-label="Explore 9' Reversible Twin Window Fan">
+                                    <img class="lazyOwl" src="{{media url=wysiwyg/2_5.jpg}}" alt="9' Reversible Twin Window Fan" />
+                                    <p>9" Reversible Twin Window Fan with Remote, by Proaira</p>
+                                </a>
+                            </div>
+                            <div class="col-md-6">
+                                <a class="item-link" href="{{config path=" web/unsecure/base_url "}}12-high-velocity-cradle-floor-fan-3-speed-control-black" aria-label="Explore 12' High Velocity Cradle">
+                                    <img class="lazyOwl" src="{{media url=wysiwyg/3_4.jpg}}" alt="12' High Velocity Cradle" />
+                                    <p>12" High Velocity Cradle Floor Fan, by Proaira</p>
+                                </a>
+                            </div>
+                            <div class="col-md-6">
+                                <a class="item-link" href="{{config path=" web/unsecure/base_url "}}12-oscillating-table-fan-with-adjustable-tilt-3-speed-control-white" aria-label="Explore 12' Oscillating Table Fan">
+                                    <img class="lazyOwl" src="{{media url=wysiwyg/4_4.jpg}}" alt="12' Oscillating Table Fan" />
+                                    <p>12" Oscillating Table Fan with Adjustable Tilt, by Proaira</p>
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="item">
+                <div class="row">
+                    <div class="col-lg-8 col-md-12">
+                        <a aria-label="Explore Plumbing Supplies" href="{{config path=" web/unsecure/base_url "}}plumbing-supplies">
+                            <img src="{{media url=wysiwyg/Faucet-1.jpg}}" alt="Plumbing Supplies" style="width: 100%;">
+                        </a>
+                    </div>
+                    <div class="col-lg-4 categories-h-desktop">
+                        <div class="row">
+                            <div class="col-md-6">
+                                <a aria-label="Explore Single-Handle Pull-Down Kitchen Faucet in Matte Black" class="item-link" href="{{config path=" web/unsecure/base_url "}}single-handle-pulldown-sprayer-kitchen-faucet-1-8-gpm-by-plumb-techr">
+                                    <img class="lazyOwl" src="{{media url=wysiwyg/PDFMB01-Single_Handle_Pulldown_Sprayer_Kitchen_Faucet_Matte_Black.jpeg}}" alt="Single-Handle Pull-Down Kitchen Faucet in Matte Black, By Plumb Tech®" />
+                                    <p>Single-Handle Pull-Down Kitchen Faucet in Matte Black, By Plumb Tech®</p>
+                                </a>
+                            </div>
+                            <div class="col-md-6">
+                                <a aria-label="Explore Single Handle Basin Bathroom Faucet" class="item-link" href="{{config path=" web/unsecure/base_url "}}single-handle-basin-bathroom-faucet-stainless-steel-1-2-gpm">
+                                    <img class="lazyOwl" src="{{media url=wysiwyg/BFSS01.jpg}}" alt="Single Handle Basin Bathroom Faucet" />
+                                    <p>Single Handle Basin Bathroom Faucet, Stainless Steel, 1.2 Gpm, By Plumb Tech®</p>
+                                </a>
+                            </div>
+                            <div class="col-md-6">
+                                <a aria-label="Explore 5 Function Massage Handheld Showerhead" class="item-link" href="{{config path=" web/unsecure/base_url
+                                    "}}5-function-massage-handheld-showerhead-in-matte-black-includes-accessories-matte-black-grab-bar-1-x-28-holder-adapter-60-black-steel-hose">
+                                    <img class="lazyOwl" src="{{media url=wysiwyg/sh505gr-b-handheld-showerhead-in-matte-black-1.jpeg}}" alt="5 Function Massage Handheld Showerhead" />
+                                    <p>5 Function Massage Handheld Showerhead in Matte Black, By Plumb Tech®</p>
+                                </a>
+                            </div>
+                            <div class="col-md-6">
+                                <a aria-label="Explore White Premium Plastic Round Bowls" class="item-link" href="{{config path=" web/unsecure/base_url "}}premium-plastic-toilet-seat-for-round-bowls-16-1-2-white">
+                                    <img class="lazyOwl" src="{{media url=wysiwyg/TSPR01W-Premium-Plastic-Toilet-Seat-1.jpeg}}" alt="White Premium Plastic Round Bowls" />
+                                    <p>White Premium Plastic Round Bowls Toilet Seat, 16-1/2", by Power Clean</p>
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+
+        </div>
+
+
+
+
+        <div class="owl-carousel owl-theme main-carousel main-mobile-carousel">
+
+            <div class="item">
+                <a href="/paint-tools/tarps" aria-label="Explore Tarps">
+                    <img class="lazyOwl" width="766" height="1112" src="{{media url=wysiwyg/New-Release-Tarps-Mob-Jul-14.jpg}}" alt="Tarps" style="width: 100%;">
+                </a>
+            </div>
+
+            <div class="item">
+                <a href="/door-hardware/door-knobs-locks" aria-label="Explore Knobs Locks">
+                    <img class="lazyOwl" width="766" height="1112" src="{{media url=wysiwyg/New-Release-Black-Matte-Mob-Jul-14.jpg}}" alt="Knobs Locks" style="width: 100%;">
+                </a>
+            </div>
+
+
+            <div class="item">
+                <a href="{{config path=" web/unsecure/base_url "}}heating-cooling/fans" aria-label="Explore Fans">
+                    <img class="lazyOwl" width="400" height="692" src="{{media url=wysiwyg/HomeP-Ad-Fans-Apr-2-24-Mob.jpg}}" alt="Fans" style="width: 100%;">
+                </a>
+            </div>
+
+            <div class="item">
+                <a href="{{config path=" web/unsecure/base_url "}}plumbing-supplies" aria-label="Explore Plumbing Supplies">
+                    <img class="lazyOwl" width="400" height="692" src="{{media url=wysiwyg/Ad-Faucet-Nov-13-23-Mob.jpg}}" alt="Plumbing Supplies" style="width: 100%;">
+                </a>
+            </div>
+
+
+        </div>
+
+
+    </div>
+</div>
+
+<!-- End Categories section -->
+
+
+
+
+<section class="got-covered warranty-home-wg" style="margin:20px 0 0">
+    <div class="container">
+        <div class="bulk-icon">
+            <hr>
+            <img src="{{media url=wysiwyg/B-Separator.jpg}}" alt="Separator" />
+        </div>
+
+        <h1 class="title"><span>Your Vision,</span> Our Hardware Solutions</h1>
+        <div class="categories-h-desktop">
+            <div class="row">
+
+                <div class="col-lg-3 col-md-6">
+                    <div class="content">
+                        <div class="img-block">
+                            <img width="75" height="62" style="display: block;" src="{{media url=wysiwyg/Lowest-Prices.jpg}}" alt="Tools Plumbing & Paint" />
+                        </div>
+                        <h2><span>Lowest</span>PRICES</h2>
+                    </div>
+                    <p>We provide competitive prices for all hardware tools and supplies, ensuring affordability.</p>
+                </div>
+
+                <div class="col-lg-3 col-md-6">
+                    <div class="content">
+                        <div class="img-block">
+                            <img width="75" height="62" style="display: block;" src="{{media url=wysiwyg/Bulky-Prices.jpg}}" alt="Bulk Prcing" />
+                        </div>
+                        <h2><span>Bulk</span>PRICING</h2>
+                    </div>
+                    <p>Our customers can access cost-effective bulk pricing options for their larger quantity purchases.</p>
+                </div>
+
+                <div class="col-lg-3 col-md-6">
+                    <div class="content">
+                        <div class="img-block">
+                            <img width="75" height="62" style="display: block;" src="{{media url=wysiwyg/Free-Shipping_1.jpg}}" alt="Free Shipping" />
+                        </div>
+                        <h2><span>Free</span>SHIPPING</h2>
+                    </div>
+                    <p>Delivery within 2-5 working days.<br> Free Shipping On Orders $35+ (Excludes Bulky Items)</p>
+                </div>
+
+                <div class="col-lg-3 col-md-6">
+                    <div class="content">
+                        <div class="img-block">
+                            <img width="75" height="62" style="display: block;" src="{{media url=wysiwyg/Top-Brands.jpg}}" alt="Top Brands" />
+                        </div>
+                        <h2><span>Top</span>BRANDS</h2>
+                    </div>
+                    <p>Explore a curated selection of renowned brands, ensuring high quality and trust for our customers.</p>
+                </div>
+
+
+
+            </div>
+        </div>
+
+        <div class="categories-h-mob">
+            <div class="owl-carousel owl-theme ">
+                <div class="item">
+                    <div class="content">
+                        <div class="img-block">
+                            <img width="75" height="62" style="display: block;" src="{{media url=wysiwyg/Lowest-Prices.jpg}}" alt="Lowest Prices" />
+                        </div>
+                        <h2><span>Lowest</span>PRICES</h2>
+                    </div>
+                    <p>We provide competitive prices for all hardware tools and supplies, ensuring affordability.</p>
+                </div>
+
+                <div class="item">
+                    <div class="content">
+                        <div class="img-block">
+                            <img width="75" height="62" style="display: block;" src="{{media url=wysiwyg/Bulky-Prices.jpg}}" alt="Bulk Pricing" />
+                        </div>
+                        <h2><span>Bulk</span>PRICING</h2>
+                    </div>
+                    <p>Our customers can access cost-effective bulk pricing options for their larger quantity purchases.</p>
+                </div>
+
+                <div class="item">
+                    <div class="content">
+                        <div class="img-block">
+                            <img width="75" height="62" style="display: block;" src="{{media url=wysiwyg/Free-Shipping_1.jpg}}" alt="Free Shipping" />
+                        </div>
+                        <h2><span>Free</span>SHIPPING</h2>
+                    </div>
+                    <p>Delivery within 1-4 working days.<br> Free Shipping On Orders $35+ (Excludes Bulky Items)</p>
+                </div>
+
+                <div class="item">
+                    <div class="content">
+                        <div class="img-block">
+                            <img width="75" height="62" style="display: block;" src="{{media url=wysiwyg/Top-Brands.jpg}}" alt="Top Brands" />
+                        </div>
+                        <h2><span>Top</span>BRANDS</h2>
+                    </div>
+                    <p>Explore a curated selection of renowned brands, ensuring high quality and trust for our customers.</p>
+                </div>
+            </div>
+        </div>
+        <hr>
+
+    </div>
+</section>
+
+
+
+<!-- 
+  <section class="got-covered warranty-home-wg">
+    <div class="container">
+        <h1 class="title">Your Vision, Our Hardware Solutions</h1>
+        <div class="row">
+            <div class="col-xl col-lg-4 col-md-4 col-6">
+                <img width="75" height="62" style="display: block;" src="pub/media/wysiwyg/Lowest-Prices.png" alt="Lowest Prices" />
+                <h2 style="font-weight: 500;">Lowest Prices</h2>
+                <p>We provide competitive prices for all hardware tools and supplies, ensuring affordability.</p>
+            </div>
+  
+            <div class="col-xl col-lg-4 col-md-4 col-6">
+                <img width="75" height="62" style="display: block;" src="pub/media/wysiwyg/Bulky-Prices.png" alt="Bulk Pricing" />
+                <h2 style="font-weight: 500">Bulk Pricing</h2>
+                <p>Our customers can access cost-effective bulk pricing options for their larger quantity purchases.</p>
+            </div>
+  
+            <div class="col-xl col-lg-4 col-md-4 col-6">
+                <img width="75" height="62" style="display: block;" src="pub/media/wysiwyg/Fast-Free-Delivery.png" alt="Fast Free Delivery" />
+                <h2 style="font-weight: 500">Fast Free Delivery</h2>
+                <p>Delivery within 1-4 working days.<br> Free Shipping On Orders $35+ (Excludes Bulky Items)</p>
+            </div>
+  
+            <div class="col-xl col-lg-4 col-md-4 col-6">
+                <img width="75" height="62" style="display: block;" src="pub/media/wysiwyg/Top-Brands.png" alt="Top Brands" />
+                <h2 style="font-weight: 500">Top Brands</h2>
+                <p>Explore a curated selection of renowned brands, ensuring high quality and trust for our customers.</p>
+            </div>
+  
+            <div class="col-xl col-lg-4 col-md-4 col-6">
+                <img width="75" height="62" style="display: block;" src="pub/media/wysiwyg/Wide-Selection.png" alt="Wide Selection" />
+                <h2 style="font-weight: 500">Wide Selections</h2>
+                <p>We offer diverse options, helping our customers find the ideal hardware and tools for their needs.</p>
+            </div>
+  
+        </div>
+    </div>
+  </section> -->
+
+<div class="winter-hardware">
+    <div class="container home-categories-section ">
+        <h1 class="title">Season Hardware Essentials</h1>
+        <div class="row categories-h-desktop">
+
+            <div class="col-lg col-md-4">
+                <a href="{{config path=" web/unsecure/base_url "}}heating-cooling/fans" aria-label="Explore Fans">
+                    <img width="301" height="301" src="{{media url=wysiwyg/Fans.jpeg}}" alt="Fans" />
+                    <div class="h3">Fans</div>
+                    <p>Elevate your space with our fan collection. From residential to high-velocity options, stay cool and comfortable wherever you are.</p>
+                </a>
+            </div>
+
+            <div class="col-lg col-md-4">
+                <a href="{{config path=" web/unsecure/base_url "}}paint-tools" aria-label="Explore Paint Supplies">
+                    <img width="301" height="301" src="pub/media/wysiwyg/Paint-Supplies.jpg" alt="Paint Supplies" />
+                    <div class="h3">Paint Supplies</div>
+                    <p>Whether you're a professional painter or a DIY enthusiast, we have the paint supplies you need to get the job done right. Find brushes, rollers, tape, covers, and more.</p>
+                </a>
+            </div>
+
+            <div class="col-lg col-md-4">
+                <a href="{{config path=" web/unsecure/base_url "}}window-hardware/window-guards" aria-label="Explore Window Guards">
+                    <img width="301" height="301" src="{{media url=wysiwyg/Window-Guards-V1.jpeg}}" alt="Window Guards" />
+                    <div class="h3">Window Guards</div>
+                    <p>Ensure home safety effortlessly with our adjustable window guards. Versatile designs cater to various window sizes for a perfect fit. </p>
+                </a>
+            </div>
+
+            <div class="col-lg col-md-4">
+                <a href="{{config path=" web/unsecure/base_url "}}garden-hoses-nozzles" aria-label="Explore Lawn & Garden">
+                    <img width="301" height="301" src="{{media url=wysiwyg/Lawn_Garden.jpeg}}" alt="Lawn & Garden" />
+                    <div class="h3">Lawn & Garden</div>
+                    <p>Revamp your outdoor haven with our Lawn & Garden range. From hoses to fittings and sprinklers, we've got all your needs covered.</p>
+                </a>
+            </div>
+
+            <div class="col-lg col-md-4">
+                <a href="{{config path=" web/unsecure/base_url "}}window-hardware/window-screens" aria-label="Explore Window Screens">
+                    <img width="301" height="301" src="{{media url=wysiwyg/Window-Screens.jpeg}}" alt="Window Screens" />
+                    <div class="h3">Window Screens</div>
+                    <p>Upgrade your windows with Adjustable Wood Frame Quick Slide Window Screens. Perfect fit for any dimension, effortless ventilation.</p>
+                </a>
+            </div>
+
+        </div>
+        <div class="categories-h-mob">
+            <div class="owl-carousel owl-theme ">
+
+                <div class="item">
+                    <a href="{{config path=" web/unsecure/base_url "}}heating-cooling/fans" aria-label="Explore Fans">
+                        <img width="301" height="301" src="{{media url=wysiwyg/Fans.jpeg}}" alt="Fans" />
+                        <div class="h3">Fans</div>
+                        <p>Elevate your space with our fan collection. From residential to high-velocity options, stay cool and comfortable wherever you are.</p>
+                    </a>
+                </div>
+
+                <div class="item">
+                    <a href="{{config path=" web/unsecure/base_url "}}paint-tools" aria-label="Explore Paint Supplies">
+                        <img width="301" height="301" src="pub/media/wysiwyg/Paint-Supplies.jpg" alt="Paint Supplies" />
+                        <div class="h3">Paint Supplies</div>
+                        <p>Whether you're a professional painter or a DIY enthusiast, we have the paint supplies you need to get the job done right. Find brushes, rollers, tape, covers, and more.</p>
+                    </a>
+                </div>
+
+                <div class="item">
+                    <a href="{{config path=" web/unsecure/base_url "}}window-hardware/window-guards" aria-label="Explore Window Guards">
+                        <img width="301" height="301" src="{{media url=wysiwyg/Window-Guards-V1.jpeg}}" alt="Window Guards" />
+                        <div class="h3">Window Guards</div>
+                        <p>Ensure home safety effortlessly with our adjustable window guards. Versatile designs cater to various window sizes for a perfect fit. </p>
+                    </a>
+                </div>
+
+                <div class="item">
+                    <a href="{{config path=" web/unsecure/base_url "}}garden-hoses-nozzles" aria-label="Explore Lawn & Garden">
+                        <img width="301" height="301" src="{{media url=wysiwyg/Lawn_Garden.jpeg}}" alt="Lawn & Garden" />
+                        <div class="h3">Lawn & Garden</div>
+                        <p>Revamp your outdoor haven with our Lawn & Garden range. From hoses to fittings and sprinklers, we've got all your needs covered.</p>
+                    </a>
+                </div>
+
+                <div class="item">
+                    <a href="{{config path=" web/unsecure/base_url "}}window-hardware/window-screens" aria-label="Explore Window Screens">
+                        <img width="301" height="301" src="{{media url=wysiwyg/Window-Screens.jpeg}}" alt="Window Screens" />
+                        <div class="h3">Window Screens</div>
+                        <p>Upgrade your windows with Adjustable Wood Frame Quick Slide Window Screens. Perfect fit for any dimension, effortless ventilation.</p>
+                    </a>
+                </div>
+
+            </div>
+        </div>
+    </div>
+</div>
+
+
+<div class="categories-carousel home-categories-section mob-mb">
+    <div class="container">
+        <h1 class="title">Shop By Categories <a aria-label="Explore All Categories" href="{{config path=" web/unsecure/base_url "}}shop-all-category">View all</a></h1>
+        <div class="tabs categories-h-desktop">
+            <div class="nav-prev-b arrow" style="display: none;"></div>
+            <ul id="tabs-nav">
+                <li><a href="#tab1">Door Hardware </a></li>
+                <li><a href="#tab2">Key Blanks</a></li>
+                <li><a href="#tab3">Plumbing</a></li>
+                <li><a href="#tab4">Heating & Cooling </a></li>
+                <li><a href="#tab5">Paint Supplies</a></li>
+                <li><a href="#tab6">Tools</a></li>
+                <li><a href="#tab7">Handtools Hardware</a></li>
+                <li><a href="#tab8">Cleaning Supplies</a></li>
+            </ul>
+            <div class="nav-next-b arrow" style=""></div>
+        </div>
+    </div>
+
+
+    <!-- END tabs -->
+</div>
+<!-- END tabs-nav -->
+<div class="categories-carousel categories-h-desktop" id="tabs-content">
+    <div id="tab1" class="tab-content">
+        <div class="row">
+            <div class="col-lg">
+                <a aria-label="Explore Door Hardware" href="{{config path=" web/unsecure/base_url "}}door-hardware">
+                    <img width="374" height="503" src="{{media url=wysiwyg/Door-Hardware_8.jpg}}" alt="DoorHardware" />
+                    <p>Shop All</p>
+                </a>
+            </div>
+            <div class="col-lg">
+                <a aria-label="Explore Door Knobs" href="{{config path=" web/unsecure/base_url "}}door-hardware/door-knobs-locks">
+                    <img width="374" height="503" src="{{media url=wysiwyg/Door-Knobs_1.jpg}}" alt="Door Knobs" />
+                    <p>Door Knobs</p>
+                </a>
+            </div>
+            <div class="col-lg">
+                <a aria-label="Explore Door Levers" href="{{config path=" web/unsecure/base_url "}}door-hardware/door-handles">
+                    <img width="374" height="503" src="{{media url=wysiwyg/Door-Levers_1.jpg}}" alt="Door Levers" />
+                    <p>Door Levers</p>
+                </a>
+            </div>
+            <div class="col-lg">
+                <a aria-label="Explore Mortise Locksets" href="{{config path=" web/unsecure/base_url "}}door-hardware/mortise-lock-sets">
+                    <img width="374" height="503" src="{{media url=wysiwyg/Mortise-Locksets_1.jpg}}" alt="Mortise Locksets" />
+                    <p>Mortise Locksets</p>
+                </a>
+            </div>
+            <div class="col-lg">
+                <a aria-label="Explore Deadbolts" href="{{config path=" web/unsecure/base_url "}}door-hardware/deadbolts">
+                    <img width="374" height="503" src="{{media url=wysiwyg/Deadbolts_1.jpg}}" alt="Deadbolts" />
+                    <p>Deadbolts</p>
+                </a>
+            </div>
+        </div>
+
+    </div>
+
+
+    <div id="tab2" class="tab-content">
+        <div class="row">
+            <div class="col-lg">
+                <a aria-label="Explore Key Blanks" href="{{config path=" web/unsecure/base_url "}}door-hardware/key-blanks-machines">
+                    <img width="374" height="503" src="{{media url=wysiwyg/Key-Blanks_2.jpg}}" alt="Key Blanks" />
+                    <p>Shop All</p>
+                </a>
+            </div>
+            <div class="col-lg">
+                <a aria-label="Explore Residential Key Blanks" href="{{config path=" web/unsecure/base_url "}}door-hardware/key-blanks-machines/brass-key-blanks">
+                    <img width="374" height="503" src="{{media url=wysiwyg/Brass-Key-Blanks.jpg}}" alt="Residential Key Blanks" />
+                    <p>Residential Key Blanks</p>
+                </a>
+            </div>
+            <div class="col-lg">
+                <a aria-label="Explore Designer Key Blanks" href="{{config path=" web/unsecure/base_url "}}door-hardware/key-blanks-machines/designer-key-blanks">
+                    <img width="374" height="503" src="{{media url=wysiwyg/Designer-Key-Blanks.jpg}}" alt="Designer Key Blanks" />
+                    <p>Designer Key Blanks</p>
+                </a>
+            </div>
+            <div class="col-lg">
+                <a aria-label="Explore High Security Key Blanks" href="{{config path=" web/unsecure/base_url "}}door-hardware/key-blanks-machines/high-security-key-blanks">
+                    <img width="374" height="503" src="{{media url=wysiwyg/High-Security-Key-Blanks_1.jpg}}" alt="High Security Key Blanks" />
+                    <p>High Security Key Blanks</p>
+                </a>
+            </div>
+            <div class="col-lg">
+                <a aria-label="Explore Automotive Key Blanks" href="{{config path=" web/unsecure/base_url "}}automotive">
+                    <img width="374" height="503" src="{{media url=wysiwyg/Automotive-Keys.jpg}}" alt="Automotive Key Blanks" />
+                    <p>Automotive Key Blanks</p>
+                </a>
+            </div>
+        </div>
+    </div>
+
+
+
+    <div id="tab3" class="tab-content">
+        <div class="row">
+            <div class="col-lg">
+                <a aria-label="Explore Plumbing Supplies" href="{{config path=" web/unsecure/base_url "}}plumbing-supplies">
+                    <img width="374" height="503" src="{{media url=wysiwyg/Plumbing_1.jpg}}" alt="Plumbing Supplies" />
+                    <p>Shop All</p>
+                </a>
+            </div>
+            <div class="col-lg">
+                <a aria-label="Explore Kitchen Faucets" href="{{config path=" web/unsecure/base_url "}}plumbing-supplies/kitchen-faucet">
+                    <img width="374" height="503" src="{{media url=wysiwyg/Kitchen-Faucets.jpg}}" alt="Kitchen Faucets" />
+                    <p>Kitchen Faucets</p>
+                </a>
+            </div>
+            <div class="col-lg">
+                <a aria-label="Explore Bathroom Faucets" href="{{config path=" web/unsecure/base_url "}}plumbing-supplies/bathroom-faucet">
+                    <img width="374" height="503" src="{{media url=wysiwyg/Bathroom-Faucets.jpg}}" alt="Bathroom Faucets" />
+                    <p>Bathroom Faucets</p>
+                </a>
+            </div>
+            <div class="col-lg">
+                <a aria-label="Explore Shower Heads & Parts" href="{{config path=" web/unsecure/base_url "}}plumbing-supplies/shower-heads-parts">
+                    <img width="374" height="503" src="{{media url=wysiwyg/Shower-Heads_Parts.jpg}}" alt="Shower Heads & Parts" />
+                    <p>Shower Heads & Parts</p>
+                </a>
+            </div>
+            <div class="col-lg">
+                <a aria-label="Explore Plungers" href="{{config path=" web/unsecure/base_url "}}plumbing-supplies/plungers">
+                    <img width="374" height="503" src="{{media url=wysiwyg/Plungers.jpg}}" alt="Plungers" />
+                    <p>Plungers</p>
+                </a>
+            </div>
+        </div>
+    </div>
+
+
+    <div id="tab4" class="tab-content">
+        <div class="row">
+            <div class="col-lg">
+                <a aria-label="Explore Heating Cooling" href="{{config path=" web/unsecure/base_url "}}heating-cooling">
+                    <img width="374" height="503" src="{{media url=wysiwyg/Heating.jpg}}" alt="Heating Cooling" />
+                    <p>Shop All</p>
+                </a>
+            </div>
+            <div class="col-lg">
+                <a aria-label="Explore Radiant Heaters" href="{{config path=" web/unsecure/base_url "}}space-heaters/radiant-heaters">
+                    <img width="374" height="503" src="{{media url=wysiwyg/Radiant-Heaters.jpg}}" alt="Radiant Heaters" />
+                    <p>Radiant Heaters</p>
+                </a>
+            </div>
+            <div class="col-lg">
+                <a aria-label="Explore Ceramic Heaters" href="{{config path=" web/unsecure/base_url "}}space-heaters/ceramic-heaters">
+                    <img width="374" height="503" src="{{media url=wysiwyg/Ceramic-Heaters.jpg}}" alt="Ceramic Heaters" />
+                    <p>Ceramic Heaters</p>
+                </a>
+            </div>
+            <div class="col-lg">
+                <a aria-label="Explore Residential Fans" href="{{config path=" web/unsecure/base_url "}}heating-cooling/fans/residential-fans">
+                    <img width="374" height="503" src="{{media url=wysiwyg/Residential-Fans.jpg}}" alt="Residential Fans" />
+                    <p>Residential Fans</p>
+                </a>
+            </div>
+            <div class="col-lg">
+                <a aria-label="Explore High-Velocity Fans" href="{{config path=" web/unsecure/base_url "}}heating-cooling/fans/high-velocity-fans">
+                    <img width="374" height="503" src="{{media url=wysiwyg/High-Velocity-Fans.jpg}}" alt="High-Velocity Fans" />
+                    <p>High-Velocity Fans</p>
+                </a>
+            </div>
+        </div>
+    </div>
+
+
+
+    <div id="tab5" class="tab-content">
+        <div class="row">
+            <div class="col-lg">
+                <a aria-label="Explore Paint Tools" href="{{config path=" web/unsecure/base_url "}}paint-tools">
+                    <img width="374" height="503" src="{{media url=wysiwyg/Paint-Supplies_3.jpg}}" alt="Paint Tools" />
+                    <p>Shop All</p>
+                </a>
+            </div>
+            <div class="col-lg">
+                <a aria-label="Explore Paint Brushes" href="{{config path=" web/unsecure/base_url "}}paint-tools/paint-brushes-rollers-trays/paint-brushes">
+                    <img width="374" height="503" src="{{media url=wysiwyg/Paint-Brushes.jpg}}" alt="Paint Brushes" />
+                    <p>Paint Brushes</p>
+                </a>
+            </div>
+            <div class="col-lg">
+                <a aria-label="Explore Paint Trays" href="{{config path=" web/unsecure/base_url "}}paint-tools/paint-brushes-rollers-trays/paint-trays-sets-liners">
+                    <img width="374" height="503" src="{{media url=wysiwyg/Paint-Trays.jpg}}" alt="Paint Trays" />
+                    <p>Paint Trays</p>
+                </a>
+            </div>
+            <div class="col-lg">
+                <a aria-label="Explore Paint Rollers" href="{{config path=" web/unsecure/base_url "}}paint-tools/paint-brushes-rollers-trays/paint-rollers">
+                    <img width="374" height="503" src="{{media url=wysiwyg/Paint-Rollers.jpg}}" alt="Paint Rollers" />
+                    <p>Paint Rollers</p>
+                </a>
+            </div>
+            <div class="col-lg">
+                <a aria-label="Explore Caulk Guns" href="{{config path=" web/unsecure/base_url "}}paint-tools/caulk-guns">
+                    <img width="374" height="503" src="{{media url=wysiwyg/Caulk_Guns.jpg}}" alt="Caulk Guns" />
+                    <p>Caulk Guns</p>
+                </a>
+            </div>
+        </div>
+    </div>
+
+
+
+    <div id="tab6" class="tab-content">
+        <div class="row">
+            <div class="col-lg">
+                <a aria-label="Explore Tools" href="{{config path=" web/unsecure/base_url "}}tools">
+                    <img width="374" height="503" src="{{media url=wysiwyg/Tools.jpg}}" alt="Tools" />
+                    <p>Shop All</p>
+                </a>
+            </div>
+            <div class="col-lg">
+                <a aria-label="Explore Power Drills" href="{{config path=" web/unsecure/base_url "}}power-drills">
+                    <img width="374" height="503" src="{{media url=wysiwyg/Power-Drills_4.jpg}}" alt="Power Drills" />
+                    <p>Power Drills</p>
+                </a>
+            </div>
+            <div class="col-lg">
+                <a aria-label="Explore Saw Blades" href="{{config path=" web/unsecure/base_url "}}saw-blades">
+                    <img width="374" height="503" src="{{media url=wysiwyg/Saw-Blades_3.jpg}}" alt="Saw Blades" />
+                    <p>Saw Blades</p>
+                </a>
+            </div>
+            <div class="col-lg">
+                <a aria-label="Explore Bi Metal Saws Blades" href="{{config path=" web/unsecure/base_url "}}saw-blades/bi-metal-saws-blades">
+                    <img width="374" height="503" src="{{media url=wysiwyg/Bi-Metal-Saws_Blades.jpg}}" alt="Bi Metal Saws Blades" />
+                    <p>Bi Metal Saws Blades</p>
+                </a>
+            </div>
+            <div class="col-lg">
+                <a aria-label="Explore Cutting Tools" href="{{config path=" web/unsecure/base_url "}}tools/cutting-tools">
+                    <img width="374" height="503" src="{{media url=wysiwyg/Cutting-Tools.jpg}}" alt="Cutting-Tools" />
+                    <p>Cutting Tools</p>
+                </a>
+            </div>
+        </div>
+    </div>
+
+
+
+    <div id="tab7" class="tab-content">
+        <div class="row">
+            <div class="col-lg">
+                <a aria-label="Explore Hand Tools" href="{{config path=" web/unsecure/base_url "}}tools">
+                    <img width="374" height="503" src="{{media url=wysiwyg/Hand-Tools_6.jpg}}" alt="Hand Tools" />
+                    <p>Shop All</p>
+                </a>
+            </div>
+            <div class="col-lg">
+                <a aria-label="Explore Wrenches" href="{{config path=" web/unsecure/base_url "}}hand-tools/wrenches">
+                    <img width="374" height="503" src="{{media url=wysiwyg/Wrenches.jpg}}" alt="Wrenches" />
+                    <p>Wrenches</p>
+                </a>
+            </div>
+            <div class="col-lg">
+                <a aria-label="Explore Screwdrivers" href="{{config path=" web/unsecure/base_url "}}hand-tools/screwdrivers">
+                    <img width="374" height="503" src="{{media url=wysiwyg/Screwdrivers.jpg}}" alt="Screwdrivers" />
+                    <p>Screwdrivers</p>
+                </a>
+            </div>
+            <div class="col-lg">
+                <a aria-label="Explore Knives & Replacement Blades" href="{{config path=" web/unsecure/base_url "}}knives-replacement-blades">
+                    <img width="374" height="503" src="{{media url=wysiwyg/Knives_Replacement-Blades.jpg}}" alt="Knives & Replacement Blades" />
+                    <p>Knives & Replacement Blades</p>
+                </a>
+            </div>
+            <div class="col-lg">
+                <a aria-label="Explore Hand Saws" href="{{config path=" web/unsecure/base_url "}}hand-tools/hand-saws">
+                    <img width="374" height="503" src="{{media url=wysiwyg/Hand-Saws.jpg}}" alt="Hand Saws" />
+                    <p>Hand Saws</p>
+                </a>
+            </div>
+        </div>
+    </div>
+
+
+
+    <div id="tab8" class="tab-content">
+        <div class="row">
+            <div class="col-lg">
+                <a aria-label="Explore Cleaning Supplies" href="{{config path=" web/unsecure/base_url "}}cleaning-tools">
+                    <img width="374" height="503" src="{{media url=wysiwyg/Cleaning-Supplies_2.jpg}}" alt="Cleaning Supplies" />
+                    <p>Shop All</p>
+                </a>
+            </div>
+            <div class="col-lg">
+                <a aria-label="Explore Mops Mop Handles" href="{{config path=" web/unsecure/base_url "}}cleaning-tools/mops-mop-handles">
+                    <img width="374" height="503" src="{{media url=wysiwyg/Mops_Mop-Handles.jpg}}" alt="Mops Mop Handles" />
+                    <p>Mops Mop Handles</p>
+                </a>
+            </div>
+            <div class="col-lg">
+                <a aria-label="Explore Brooms & Dust Pans" href="{{config path=" web/unsecure/base_url "}}cleaning-tools/brooms-dust-pans">
+                    <img width="374" height="503" src="{{media url=wysiwyg/Brooms_Dust-Pans.jpg}}" alt="Brooms & Dust Pans" />
+                    <p>Brooms & Dust Pans</p>
+                </a>
+            </div>
+            <div class="col-lg">
+                <a aria-label="Explore Contractor Bags" href="{{config path=" web/unsecure/base_url "}}cleaning-tools/contractor-bags">
+                    <img width="374" height="503" src="{{media url=wysiwyg/Contractor-Bags.jpg}}" alt="Contractor Bags" />
+                    <p>Contractor Bags</p>
+                </a>
+            </div>
+            <div class="col-lg">
+                <a aria-label="Explore Hydra Sponges" href="{{config path=" web/unsecure/base_url "}}cleaning-tools/hydra-sponges">
+                    <img width="374" height="503" src="{{media url=wysiwyg/Hydra-Sponges.jpg}}" alt="Hydra Sponges" />
+                    <p>Hydra Sponges</p>
+                </a>
+            </div>
+        </div>
+    </div>
+
+
+
+
+
+
+
+
+
+</div>
+
+<div class="categories-carousel categories-h-mob" id="tabs-content">
+    <div class="owl-carousel owl-theme">
+        <div class="item">
+            <a aria-label="Explore Door Hardware" href="{{config path=" web/unsecure/base_url "}}door-hardware">
+                <img width="374" height="503" src="{{media url=wysiwyg/557771458-ws-23-homep-door-hardware-mob.jpg}}" alt="Door Hardware" />
+            </a>
+        </div>
+        <div class="item">
+            <a aria-label="Explore Key Blanks Machines" href="{{config path=" web/unsecure/base_url "}}door-hardware/key-blanks-machines">
+                <img width="374" height="503" src="{{media url=wysiwyg/557771420-ws-23-homep-key-blanks-mob.jpg}}" alt="Key Blanks Machines" />
+            </a>
+        </div>
+        <div class="item">
+            <a aria-label="Explore Plumbing Supplies" href="{{config path=" web/unsecure/base_url "}}plumbing-supplies">
+                <img width="374" height="503" src="{{media url=wysiwyg/557771435-ws-23-homep-plumbing-mob.jpg}}" alt="Plumbing Supplies" />
+            </a>
+        </div>
+        <div class="item">
+            <a aria-label="Explore Space Heaters" href="{{config path=" web/unsecure/base_url "}}space-heaters">
+                <img width="374" height="503" src="{{media url=wysiwyg/557771474-ws-23-homep-heating-mob.jpg}}" alt="Space Heaters" />
+            </a>
+        </div>
+        <div class="item">
+            <a aria-label="Explore Paint Tools" href="{{config path=" web/unsecure/base_url "}}paint-tools">
+                <img width="374" height="503" src="{{media url=wysiwyg/557771430-ws-23-homep-paint-mob.jpg}}" alt="Paint Tools" />
+            </a>
+        </div>
+        <div class="item">
+            <a aria-label="Explore Tools" href="{{config path=" web/unsecure/base_url "}}tools">
+                <img width="374" height="503" src="{{media url=wysiwyg/tools-mobile.jpeg}}" alt="Tools" />
+            </a>
+        </div>
+        <div class="item">
+            <a aria-label="Explore Hand Tools" href="{{config path=" web/unsecure/base_url "}}hand-tools">
+                <img width="374" height="503" src="{{media url=wysiwyg/557771468-ws-23-homep-hand-tools-mob.jpg}}" alt="Hand Tools" />
+            </a>
+        </div>
+        <div class="item">
+            <a aria-label="Explore Cleaning Tools" href="{{config path=" web/unsecure/base_url "}}cleaning-tools">
+                <img width="374" height="503" src="{{media url=wysiwyg/557771449-ws-23-homep-cleaning-tools_supplies-mob.jpg}}" alt="Cleaning Tools" />
+            </a>
+        </div>
+    </div>
+</div>
+<!-- END tabs-content -->
+
+
+
+
+<div class="container home-categories-section best-seller-home">
+
+    <h1 class="title">Top Seller</h1>
+    {{block class="Smartwave\Filterproducts\Block\Home\SlaeattributeList" name="sale_product" product_count="32" product_type="1" aspect_ratio="0" image_width="400" image_height="400" template="owl_list_two.phtml"}}
+
+
+</div>
+
+<div class="container home-categories-section special-offers-home">
+    <h1 class="title">Special Offers</h1>
+
+    <div class="nav-prev-a arrow" style="display: none;"></div>
+    {{block class="BzoTech\ProductTabs\Block\ProductTabs" template="BzoTech_ProductTabs::default.phtml" title="Special Offers" type_show="slider" type_listing="all" display_countdown="0" type_filter="categories" category_tabs="307,386,380,320,395,315,325,416,341"
+    order_by="entity_id" order_dir="DESC" limitation="18" margin="15" autoplay="0" loop="0" nav="1" dots="1" mousedrag="1" touchdrag="1" screen_0="1" screen_1="2" screen_2="3" screen_3="3" screen_4="4" screen_5="5" screen_6="6" screen_7="6"}}
+    <div class="nav-next-a arrow" style=""></div>
+</div>
+
+<!-- <div class="special-offers-home">
+    <div class="container home-categories-section">
+        <div class="nav-prev-a arrow" style="display: none;"></div>
+        {{widget type="Magezon\TabsPro\Block\Widget\Tab" tab_id="2"}}
+        <div class="nav-next-a arrow" style=""></div>
+    </div>
+  </div> -->
+
+
+
+
+<div class="container home-categories-section trending-categories">
+    <h1 class="title">Trending Categories</h1>
+
+    <div class="cata-sub-nav">
+        <div class="nav-prev arrow" style="display: none;"></div>
+
+        <ul>
+            <li><a aria-label="Explore Door Knobs and Locks" href="{{config path=" web/unsecure/base_url "}}door-hardware/door-knobs-locks" class="nav-item active"><i class="fa fa-search"></i> Door Knobs and Locks</a></li>
+            <li><a aria-label="Explore Plumbing Supplies" href="{{config path=" web/unsecure/base_url "}}plumbing-supplies" class="nav-item active"><i class="fa fa-search"></i> Plumbing Supplies</a></li>
+            <li><a aria-label="Explore Door Hardware" href="{{config path=" web/unsecure/base_url "}}door-hardware" class="nav-item active"><i class="fa fa-search"></i> Door Hardware</a></li>
+            <li><a aria-label="Explore Paint Tools" href="{{config path=" web/unsecure/base_url "}}paint-tools" class="nav-item active"><i class="fa fa-search"></i> Paint Tools</a></li>
+            <li><a aria-label="Explore Mortise Locksets" href="{{config path=" web/unsecure/base_url "}}door-hardware/mortise-lock-sets" class="nav-item active"><i class="fa fa-search"></i> Mortise Locksets</a></li>
+            <li><a aria-label="Explore Key Blanks" href="{{config path=" web/unsecure/base_url "}}door-hardware/key-blanks-machines" class="nav-item active"><i class="fa fa-search"></i> Key Blanks</a></li>
+            <li><a aria-label="Explore Hand Tools" href="{{config path=" web/unsecure/base_url "}}hand-tools" class="nav-item active"><i class="fa fa-search"></i> Hand Tools</a></li>
+            <li><a aria-label="Explore Wrenches" href="{{config path=" web/unsecure/base_url "}}hand-tools/wrenches" class="nav-item active"><i class="fa fa-search"></i> Wrenches</a></li>
+            <li><a aria-label="Explore Paint Brushes" href="{{config path=" web/unsecure/base_url "}}paint-tools/paint-brushes" class="nav-item active"><i class="fa fa-search"></i> Paint Brushes</a></li>
+            <li><a aria-label="Explore Screwdrivers" href="{{config path=" web/unsecure/base_url "}}tools/hand-tools/screwdrivers" class="nav-item active"><i class="fa fa-search"></i> Screwdrivers</a></li>
+            <li><a aria-label="Explore Space Heaters" href="{{config path=" web/unsecure/base_url "}}space-heaters" class="nav-item active"><i class="fa fa-search"></i> Space Heaters</a></li>
+            <li><a aria-label="Explore Locks and Cylinders" href="{{config path=" web/unsecure/base_url "}}door-hardware/locks-cylinders" class="nav-item active"><i class="fa fa-search"></i> Locks and Cylinders</a></li>
+            <li><a aria-label="Explore Locksmith Tools" href="{{config path=" web/unsecure/base_url "}}locksmith-products" class="nav-item active"><i class="fa fa-search"></i> Locksmith Tools</a></li>
+            <li><a aria-label="Explore Cleaning Tools" href="{{config path=" web/unsecure/base_url "}}cleaning-tools" class="nav-item active"><i class="fa fa-search"></i> Cleaning Tools</a></li>
+        </ul>
+        <div class="nav-next arrow" style=""></div>
+
+    </div>
+
+</div>
+
+
+
+
+<section class="all-home-brands">
+    <div class="container">
+        <h1 class="title">Our Trusted Brands</h1>
+        <div>
+            <div class="owl_1 owl-carousel owl-theme">
+                <div class="item">
+                    <img width="251" height="131" src="pub/media/wysiwyg/Grip-Tight-Tools-Logo.jpg" alt="Grip Tight Tools" />
+                </div>
+
+                <div class="item">
+                    <img width="251" height="131" src="pub/media/wysiwyg/Premier-Logo.jpg" alt="premierlocks" />
+                </div>
+
+                <div class="item">
+                    <img width="251" height="131" src="pub/media/wysiwyg/Presto-Logo.jpg" alt="prestigeoutdoorstone" />
+                </div>
+
+                <div class="item">
+                    <img width="251" height="131" src="pub/media/wysiwyg/RemGrit-Logo.jpg" alt="RemGrit" />
+                </div>
+
+                <div class="item">
+                    <img width="251" height="131" src="pub/media/wysiwyg/Blu-Mol-X-Treme-Logo.jpg" alt="Treme" />
+                </div>
+
+                <div class="item">
+                    <img width="251" height="131" src="pub/media/wysiwyg/JMA-Logo.jpg" alt="JMA" />
+                </div>
+
+                <div class="item">
+                    <img width="251" height="131" src="pub/media/wysiwyg/PlumbTech-Logo.jpg" alt="PlumbTech" />
+                </div>
+
+                <div class="item">
+                    <img width="251" height="131" src="pub/media/wysiwyg/Accesstools-Logo.jpg" alt="Accesstools" />
+                </div>
+
+                <div class="item">
+                    <img width="251" height="131" src="pub/media/wysiwyg/Aqua-Plumb-Logo.jpg" alt="Aqua Plumb" />
+                </div>
+
+                <div class="item">
+                    <img width="251" height="131" src="pub/media/wysiwyg/Blu-Mol-Logo.jpg" alt="Blu Mol" />
+                </div>
+
+                <div class="item">
+                    <img width="251" height="131" src="pub/media/wysiwyg/PowerClean-Logo.jpg" alt="PowerClean" />
+                </div>
+
+                <div class="item">
+                    <img width="251" height="131" src="pub/media/wysiwyg/Hudson-Lock-Logo.jpg" alt="Hudson Lock" />
+                </div>
+
+                <div class="item">
+                    <img width="251" height="131" src="pub/media/wysiwyg/Hydra-Logo.jpg" alt="Hydra" />
+                </div>
+
+                <div class="item">
+                    <img width="251" height="131" src="pub/media/wysiwyg/JETech-Logo.jpg" alt="JETech" />
+                </div>
+
+                <div class="item">
+                    <img width="251" height="131" src="pub/media/wysiwyg/Lab-Logo.jpg" alt="Lab" />
+                </div>
+
+                <div class="item">
+                    <img width="251" height="131" src="pub/media/wysiwyg/Kwikset.jpg" alt="Kwikset" />
+                </div>
+
+                <div class="item">
+                    <img width="251" height="131" src="pub/media/wysiwyg/Sigma-Logo.jpg" alt="Sigma" />
+                </div>
+
+            </div>
+        </div>
+
+    </div>
+</section>
+
+
+
+
+
+
+
+
+<!-- END >> Test Blocks -->
+
+
+
+
+<script>
+    require([
+        'jquery',
+        'owl.carousel/owl.carousel.min'
+    ], function($) {
+
+
+        // if($(window).width()<=1024){
+        // jQuery('.hide-mob').remove();
+        // }
+
+
+
+
+
+        // $('.cms-home .home-categories-section .product-item-details .product-item-name a').each(function() {
+        //     var $this = $(this);
+        //     $this.text($this.text().slice(0, 35));
+        // });
+
+
+        /* Start Owl Carousel */
+
+        $('.owl_1').owlCarousel({
+            loop: true,
+            nav: false,
+            dots: false,
+            margin: 2,
+            responsiveClass: true,
+            autoplayHoverPause: true,
+            autoplay: true,
+            slideSpeed: 400,
+            paginationSpeed: 400,
+            autoplayTimeout: 3000,
+
+            responsive: {
+                0: {
+                    items: 2
+                },
+                600: {
+                    items: 3
+                },
+                1000: {
+                    items: 4
+                },
+                1300: {
+                    items: 6
+                }
+            }
+        })
+
+
+
+        $('.head-carousel-wg').owlCarousel({
+            loop: true,
+            dots: true,
+            nav: true,
+            margin: 5,
+            responsive: {
+                0: {
+                    items: 1
+                },
+                600: {
+                    items: 2
+                },
+                1000: {
+                    items: 3
+                },
+                1300: {
+                    items: 5
+                }
+            }
+        })
+        $(".head-carousel-wg .owl-prev").html('<i class="fa fa-arrow-left"></i>');
+        $(".head-carousel-wg .owl-next").html('<i class="fa fa-arrow-right"></i>');
+
+
+        /* End Owl Carousel */
+
+
+
+
+        $(".categories-carousel .owl-carousel").owlCarousel({
+            loop: true,
+            margin: 10,
+            dots: true,
+            nav: false,
+            mouseDrag: true,
+            touchDrag: true,
+            responsive: {
+                0: {
+                    items: 1,
+                },
+                767: {
+                    items: 2,
+                },
+                992: {
+                    items: 4,
+
+                },
+                1300: {
+                    items: 5,
+                }
+            }
+        });
+
+
+
+
+        $(".winter-hardware .owl-carousel").owlCarousel({
+            loop: true,
+            margin: 10,
+            dots: false,
+            nav: false,
+            mouseDrag: true,
+            touchDrag: true,
+            responsive: {
+                0: {
+                    items: 1,
+                    dots: true,
+                },
+                767: {
+                    items: 2,
+                    dots: true,
+                },
+                992: {
+                    items: 3,
+
+                },
+                1300: {
+                    items: 5,
+                }
+            }
+        });
+
+
+        $(".covered-slider .owl-carousel").owlCarousel({
+            loop: true,
+            autoplay: true,
+            autoplayTimeout: 6000,
+            autoplayHoverPause: true,
+            dots: false,
+            nav: false,
+            margin: 20,
+            autoHeight: false,
+            items: 1,
+        });
+
+        $(".warranty-home-wg .owl-carousel").owlCarousel({
+            loop: true,
+            autoplay: true,
+            autoplayTimeout: 6000,
+            autoplayHoverPause: true,
+            dots: false,
+            nav: false,
+            margin: 15,
+            autoHeight: false,
+            stagePadding: 70,
+            items: 1,
+        });
+
+
+
+
+        $(".new-releases-home .main-mobile-carousel").owlCarousel({
+            loop: true,
+            margin: 10,
+            nav: false,
+            mouseDrag: true,
+            touchDrag: true,
+            responsive: {
+                0: {
+                    items: 1,
+                    dots: true,
+                    mouseDrag: true,
+                    touchDrag: true,
+                },
+                767: {
+                    items: 2,
+                    dots: true,
+                    mouseDrag: true,
+                    touchDrag: true,
+                },
+                992: {
+                    items: 1,
+                    dots: false,
+                    mouseDrag: true,
+                    touchDrag: true,
+                },
+                1300: {
+                    items: 1,
+                    mouseDrag: false,
+                    touchDrag: false,
+                    dots: false,
+                }
+            }
+        });
+
+
+        $(document).ready(function($) {
+            $(".new-releases-home .main-desktop-carousel").owlCarousel({
+                loop: true,
+                margin: 10,
+                dots: false,
+                nav: false,
+                // mouseDrag: false,
+                // touchDrag: false,
+                items: 1,
+            });
+            var owl = $(".new-releases-home .main-desktop-carousel");
+            owl.owlCarousel();
+            $(".new-releases-home .next-btn").click(function() {
+                owl.trigger("next.owl.carousel");
+            });
+            $(".new-releases-home .prev-btn").click(function() {
+                owl.trigger("prev.owl.carousel");
+            });
+            $(".new-releases-home .prev-btn").addClass("disabled");
+            $(owl).on("translated.owl.carousel", function(event) {
+                if ($(".new-releases-home .owl-prev").hasClass("disabled")) {
+                    $(".new-releases-home .prev-btn").addClass("disabled");
+                } else {
+                    $(".new-releases-home .prev-btn").removeClass("disabled");
+                }
+                if ($(".new-releases-home .owl-next").hasClass("disabled")) {
+                    $(".new-releases-home .next-btn").addClass("disabled");
+                } else {
+                    $(".new-releases-home .next-btn").removeClass("disabled");
+                }
+            });
+        });
+
+
+
+
+
+        $('.nested-carousel').owlCarousel({
+            loop: true,
+            dots: true,
+            nav: false,
+            margin: 2,
+            items: 1,
+        })
+
+
+
+        $(".cata-sub-nav").on('scroll', function() {
+            $val = $(this).scrollLeft();
+
+            if ($(this).scrollLeft() + $(this).innerWidth() >= $(this)[0].scrollWidth) {
+                $(".nav-next").hide();
+            } else {
+                $(".nav-next").show();
+            }
+
+            if ($val == 0) {
+                $(".nav-prev").hide();
+            } else {
+                $(".nav-prev").show();
+            }
+        });
+        console.log('init-scroll: ' + $(".nav-next").scrollLeft());
+        $(".nav-next").on("click", function() {
+            $(".cata-sub-nav").animate({
+                scrollLeft: '+=460'
+            }, 200);
+
+        });
+        $(".nav-prev").on("click", function() {
+            $(".cata-sub-nav").animate({
+                scrollLeft: '-=460'
+            }, 200);
+        });
+
+
+
+
+
+        $(".special-offers-home .bzo-product-tabs .list-product-tabs").on('scroll', function() {
+            $val2 = $(this).scrollLeft();
+
+            if ($(this).scrollLeft() + $(this).innerWidth() >= $(this)[0].scrollWidth) {
+                $(".nav-next-a").hide();
+            } else {
+                $(".nav-next-a").show();
+            }
+
+            if ($val2 == 0) {
+                $(".nav-prev-a").hide();
+            } else {
+                $(".nav-prev-a").show();
+            }
+        });
+        console.log('init-scroll: ' + $(".nav-next-a").scrollLeft());
+        $(".nav-next-a").on("click", function() {
+            $(".special-offers-home .bzo-product-tabs .list-product-tabs").animate({
+                scrollLeft: '+=460'
+            }, 200);
+
+        });
+        $(".nav-prev-a").on("click", function() {
+            $(".special-offers-home .bzo-product-tabs .list-product-tabs").animate({
+                scrollLeft: '-=460'
+            }, 200);
+        });
+
+
+        // Shop By Categories
+
+        $(".home-categories-section #tabs-nav").on('scroll', function() {
+            $val3 = $(this).scrollLeft();
+
+            if ($(this).scrollLeft() + $(this).innerWidth() >= $(this)[0].scrollWidth) {
+                $(".nav-next-b").hide();
+            } else {
+                $(".nav-next-b").show();
+            }
+
+            if ($val3 == 0) {
+                $(".nav-prev-b").hide();
+            } else {
+                $(".nav-prev-b").show();
+            }
+        });
+        console.log('init-scroll: ' + $(".nav-next-b").scrollLeft());
+        $(".nav-next-b").on("click", function() {
+            $(".home-categories-section  #tabs-nav").animate({
+                scrollLeft: '+=460'
+            }, 200);
+
+        });
+        $(".nav-prev-b").on("click", function() {
+            $(".home-categories-section  #tabs-nav").animate({
+                scrollLeft: '-=460'
+            }, 200);
+        });
+
+
+
+
+
+        // Show the first tab and hide the rest
+        $('.categories-carousel #tabs-nav li:first-child').addClass('active');
+        $('.categories-carousel .tab-content').hide();
+        $('.categories-carousel .tab-content:first').show();
+
+        // Click function
+        $('.categories-carousel #tabs-nav li').click(function() {
+            $('.categories-carousel #tabs-nav li').removeClass('active');
+            $(this).addClass('active');
+            $('.categories-carousel .tab-content').hide();
+
+            var activeTab = $(this).find('a').attr('href');
+            $(activeTab).fadeIn();
+            return false;
+        });
+
+
+
+    });
+</script>

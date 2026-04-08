@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg">
+  <g id="C3">
+    <text>C3</text>
+    <path d="M0,0 L10,0 L10,10 L0,10 Z"></path>
+  </g>
+  <g data-name="D4">
+    <text>D4</text>
+    <path d="M10,10 L20,10 L20,20 L10,20 Z"></path>
+  </g>
+</svg>

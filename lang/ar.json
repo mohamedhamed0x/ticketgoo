@@ -1,0 +1,19 @@
+{
+    "Login success": "تم تسجيل الدخول بنجاح.",
+    "Invalid credentials.": "بيانات الدخول غير صحيحة.",
+    "Logout successful.": "تم تسجيل الخروج بنجاح.",
+    "Token refreshed successfully.": "تم تحديث التوكن بنجاح.",
+    "The given data was invalid.": "البيانات المدخلة غير صحيحة.",
+    "Unauthorized.": "غير مصرح لك.",
+    "Forbidden.": "ممنوع الوصول.",
+    "Not Found.": "غير موجود.",
+    "Method Not Allowed.": "الطريقة غير مسموحة.",
+    "Server Error.": "خطأ في الخادم.",
+    "Account created successfully.": "تم إنشاء الحساب بنجاح.",
+    "Login success.": "تم تسجيل الدخول بنجاح.",
+    "User profile retrieved successfully.": "تم استرجاع بيانات المستخدم بنجاح.",
+    "Available tickets": "التذاكر المتاحة",
+    "About Event": "عن الفعالية",
+    "About Event in Arabic": "عن الفعالية بالعربية",
+    "About Event in English": "عن الفعالية بالإنجليزية"
+}

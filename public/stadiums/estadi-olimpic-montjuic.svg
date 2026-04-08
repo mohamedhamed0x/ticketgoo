@@ -1,0 +1,393 @@
+<svg xmlns="http://www.w3.org/2000/svg" id="stadium" width="1040" height="738" fill="none" class="injected-svg" data-src="https://ltg.blob.core.windows.net/venue-maps/L_127.svg" xmlns:xlink="http://www.w3.org/1999/xlink" role="img" xmlns:ev="http://www.w3.org/2001/xml-events" style="overflow: hidden; "><g id="viewport-20251008163514398" class="svg-pan-zoom_viewport" transform="matrix(1.0562217322057532,0,0,1.0562217322057532,-27.771958348107177,-17.84120942035708)" style="transform: matrix(1.05622, 0, 0, 1.05622, -27.772, -17.8412);">
+    <g class="extras">
+        <g class="extra">
+            <path class="extra" d="M709 256H328V482H709V256Z" fill="#999997" stroke="white" stroke-width="1.72727"></path>
+            <path class="extra" d="M701.546 262.366H335.454V475.634H701.546V262.366Z" stroke="white" stroke-width="2"></path>
+            <path class="extra" d="M518.5 263.003V474.997" stroke="white" stroke-width="1.72727" stroke-linecap="square"></path>
+            <path class="extra" d="M518.228 405.931C538.11 405.931 554.228 389.813 554.228 369.931C554.228 350.049 538.11 333.931 518.228 333.931C498.346 333.931 482.228 350.049 482.228 369.931C482.228 389.813 498.346 405.931 518.228 405.931Z" stroke="white" stroke-width="1.72727"></path>
+            <path class="extra" d="M396.25 307.566H335.5V428.524H396.25V307.566Z" stroke="white" stroke-width="1.72727"></path>
+            <path class="extra" d="M361 338.124H335.5V398.603H361V338.124Z" stroke="white" stroke-width="1.72727"></path>
+            <path class="extra" d="M640.796 307.566H701.546V428.524H640.796V307.566Z" stroke="white" stroke-width="2"></path>
+            <path class="extra" d="M676.046 338.124H701.546V398.603H676.046V338.124Z" stroke="white" stroke-width="1.72727"></path>
+        </g>
+        <text class="stand-name" fill="black" xml:space="preserve" style="white-space: pre" font-family="Arial" font-size="24" font-weight="bold" letter-spacing="0em"><tspan x="467.465" y="712">TRIBUNA</tspan></text>
+        <text class="stand-name" transform="rotate(90 980 360)" fill="black" xml:space="preserve" style="white-space: pre" font-family="Arial" font-size="24" font-weight="bold" letter-spacing="0em"><tspan x="980" y="360">GOL SUD</tspan></text>
+        <text class="stand-name" transform="rotate(-90 60 360)" fill="black" xml:space="preserve" style="white-space: pre" font-family="Arial" font-size="24" font-weight="bold" letter-spacing="0em"><tspan x="60" y="360">GOL NORD</tspan></text>
+        <text class="stand-name" fill="black" xml:space="preserve" style="white-space: pre" font-family="Arial" font-size="24" font-weight="bold" letter-spacing="0em"><tspan x="465.363" y="30.8203">LATERAL</tspan></text>
+        <path class="extra" d="M603 582H646V509H603V582Z" fill="#999997"></path>
+        <path class="extra" d="M503 539V582H534V539H503Z" fill="#999997"></path>
+        <path class="extra" d="M496 652V686.401C503.577 686.467 511.248 686.5 519 686.5C527.434 686.5 535.774 686.461 544 686.383V652H496Z" fill="#999997"></path>
+    </g>
+    <g data-id="C_1612" class="color-c" data-original-color="color-c" data-original-id="C_1612">
+        <g data-id="S_9565" class="section">
+            <path class="block" d="M544 610V648H496V610H544Z" fill="#52C3FF"></path>
+        </g>
+        <g data-id="S_9562" class="section tickets">
+            <path class="block" d="M496 586V607H544V586H496Z" fill="#52C3FF"></path>
+        </g>
+        <g data-id="S_9424" class="section">
+            <path class="block" d="M548 640V610H601V640H548Z" fill="#52C3FF"></path>
+            <path class="block" d="M605 640V610H654.567L656.457 640H605Z" fill="#52C3FF"></path>
+            <path class="block" d="M441 640V610H492V640H441Z" fill="#52C3FF"></path>
+            <path class="block" d="M437 610V640H388V610H437Z" fill="#52C3FF"></path>
+        </g>
+        <g data-id="S_9422" class="section">
+            <path class="block" d="M601 607H548V586H601V607Z" fill="#52C3FF"></path>
+            <path class="block" d="M654.378 607H605V586H653.055L654.378 607Z" fill="#52C3FF"></path>
+            <path class="block" d="M492 607V586H441V607H492Z" fill="#52C3FF"></path>
+            <path class="block" d="M437 586V607H388V586H437Z" fill="#52C3FF"></path>
+        </g>
+        <g data-id="S_9564" class="section">
+            <path class="block" d="M492 663V686.364C474.412 686.185 457.351 685.834 441 685.328V663H492Z" fill="#52C3FF"></path>
+            <path class="block" d="M548 663V686.343C566.318 686.142 584.054 685.755 601 685.2V663H548Z" fill="#52C3FF"></path>
+        </g>
+        <g data-id="S_9563" class="section">
+            <path class="block" d="M601 660H548V643H601V660Z" fill="#52C3FF"></path>
+            <path class="block" d="M492 660H441V643H492V660Z" fill="#52C3FF"></path>
+        </g>
+        <g data-id="S_9425" class="section tickets">
+            <path class="block" d="M568 582V554H538V582H568Z" fill="#52C3FF"></path>
+            <path class="block" d="M499 582H469V554H499V582Z" fill="#52C3FF"></path>
+        </g>
+        <g data-id="S_9423" class="section">
+            <path class="block" d="M568 509V550H538V535H520.5V509H568Z" fill="#52C3FF"></path>
+            <path class="block" d="M499 550H469V509H516.5V535H499V550Z" fill="#52C3FF"></path>
+        </g>
+    </g>
+    <g data-id="C_1616" data-original-id="C_1616" class="">
+        <g data-id="C_1630" data-original-id="C_1630" class="">
+            <g data-id="C_1618 C_1632" class="color-f" data-original-color="color-f" data-original-id="C_1618 C_1632">
+                <g data-id="S_9526" class="section">
+                    <path class="block" d="M286.5 582C269.367 582 252.697 580.042 236.706 576.34L289.713 505.18C299.73 507.675 310.21 509 321 509H323.945L295.868 582H286.5Z" fill="#52C3FF"></path>
+                    <text fill="white" xml:space="preserve" style="white-space: pre" font-family="Arial" font-size="16" letter-spacing="0em"><tspan x="272.141" y="551.547">105</tspan></text>
+                </g>
+                <g data-id="S_9527" class="section">
+                    <path class="block" d="M232.48 575.317C221.615 572.572 211.077 569.018 200.936 564.724L192.154 580.335C183.954 573.952 176.187 567.04 168.904 559.649L247.825 486.252C259.211 494.108 271.921 500.182 285.553 504.069L232.48 575.317Z" fill="#52C3FF"></path>
+                    <text fill="white" xml:space="preserve" style="white-space: pre" font-family="Arial" font-size="16" letter-spacing="0em"><tspan x="219.141" y="538.547">106</tspan></text>
+                </g>
+                <g data-id="S_9528" class="section">
+                    <path class="block" d="M216.127 455.134L129.11 505.21C129.456 506.049 129.805 506.887 130.157 507.723C140.018 525.618 152.133 542.097 166.12 556.776L244.502 483.881C233.608 475.845 224.023 466.137 216.127 455.134Z" fill="#52C3FF"></path>
+                    <text fill="white" xml:space="preserve" style="white-space: pre" font-family="Arial" font-size="16" letter-spacing="0em"><tspan x="173.141" y="506.547">107</tspan></text>
+                </g>
+                <g data-id="S_9529" class="section">
+                    <path class="block" d="M126.653 234.885C128.188 231.875 129.787 228.903 131.446 225.969L220.094 276.625C213.238 285.22 207.458 294.712 202.956 304.894L113.547 274.327C117.199 260.904 121.593 247.743 126.653 234.885Z" fill="#52C3FF"></path>
+                    <text fill="white" xml:space="preserve" style="white-space: pre" font-family="Arial" font-size="16" letter-spacing="0em"><tspan x="149.234" y="274.547">112</tspan></text>
+                </g>
+                <g data-id="S_9530" class="section">
+                    <path class="block" d="M246.866 251.416L162.91 182.659C151.759 194.836 141.868 208.187 133.445 222.504L222.674 273.492C229.763 265.153 237.894 257.727 246.866 251.416Z" fill="#52C3FF"></path>
+                    <text fill="white" xml:space="preserve" style="white-space: pre" font-family="Arial" font-size="16" letter-spacing="0em"><tspan x="175.234" y="236.547">113</tspan></text>
+                </g>
+                <g data-id="S_9531" class="section">
+                    <path class="block" d="M232.561 158.663L280.288 234.556C269.609 238.105 259.55 243.012 250.316 249.071L165.642 179.726C174.086 170.813 183.218 162.557 192.954 155.045L201.044 169.23C211.177 164.946 221.706 161.401 232.561 158.663Z" fill="#52C3FF"></path>
+                    <text fill="white" xml:space="preserve" style="white-space: pre" font-family="Arial" font-size="16" letter-spacing="0em"><tspan x="217.234" y="207.547">114</tspan></text>
+                </g>
+                <g data-id="S_9532" class="section">
+                    <path class="block" d="M236.662 157.671L284.233 233.315C295.803 229.881 308.053 228.026 320.732 228L295.66 152H286.5C282.557 152 278.731 152.099 275.019 152.294C261.892 152.969 249.072 154.795 236.662 157.671Z" fill="#52C3FF"></path>
+                    <text fill="white" xml:space="preserve" style="white-space: pre" font-family="Arial" font-size="16" letter-spacing="0em"><tspan x="271.234" y="195.547">115</tspan></text>
+                </g>
+            </g>
+            <g data-id="C_1616 C_1617 C_1630 C_1631" data-hover="C_1618" data-include="C_1618" data-exclude="C_1627 C_1628 C_1629" class="color-g" data-original-color="color-g" data-original-id="C_1616 C_1617 C_1630 C_1631">
+                <g data-id="S_9522" class="section">
+                    <path class="block" d="M207.718 586L199.962 641H273.16L278.875 586H207.718Z" fill="#52C3FF"></path>
+                    <text fill="white" xml:space="preserve" style="white-space: pre" font-family="Arial" font-size="16" letter-spacing="0em"><tspan x="225.141" y="619.547">205</tspan></text>
+                </g>
+                <g data-id="S_9523" class="section">
+                    <path class="block" d="M195.922 641H129.132L174 586H203.678L195.922 641Z" fill="#52C3FF"></path>
+                    <text fill="white" xml:space="preserve" style="white-space: pre" font-family="Arial" font-size="16" letter-spacing="0em"><tspan x="158.305" y="619.547">206P</tspan></text>
+                </g>
+                <g data-id="S_9524" class="section">
+                    <path class="block" d="M91.2858 577.571C101.192 599.108 112.553 619.779 125.237 639.447L168.838 586H168.729C161.753 575.901 155.169 565.484 149.03 554.778L91.2858 577.571Z" fill="#52C3FF"></path>
+                    <text fill="white" xml:space="preserve" style="white-space: pre" font-family="Arial" font-size="16" letter-spacing="0em"><tspan x="112.305" y="596.547">206S</tspan></text>
+                </g>
+                <g data-id="S_9525" class="section">
+                    <path class="block" d="M124.005 503.533L124.087 503.486C122.447 499.413 120.874 495.31 119.368 491.177L64.8761 506.435C71.5681 529.7 79.8629 552.244 89.6267 573.926L147.037 551.264C138.527 536.094 130.912 520.354 124.345 504.124L124.005 503.533Z" fill="#52C3FF"></path>
+                    <text fill="white" xml:space="preserve" style="white-space: pre" font-family="Arial" font-size="16" letter-spacing="0em"><tspan x="91.1406" y="535.547">207</tspan></text>
+                </g>
+                <g data-id="S_9518" class="section">
+                    <path class="block" d="M64.1656 225.06C70.8745 201.276 79.2559 178.239 89.1679 156.096L144.338 187.622C134.358 205.971 125.69 225.129 118.597 244.959L64.1656 225.06Z" fill="#52C3FF"></path>
+                    <text fill="white" xml:space="preserve" style="white-space: pre" font-family="Arial" font-size="16" letter-spacing="0em"><tspan x="90.1406" y="210.547">212</tspan></text>
+                </g>
+                <g data-id="S_9519" class="section">
+                    <path class="block" d="M125.531 89.097C112.531 109.207 100.915 130.369 90.8241 152.435L146.266 184.116C153.179 171.685 160.695 159.632 168.729 148H168.796L125.531 89.097Z" fill="#52C3FF"></path>
+                    <text fill="white" xml:space="preserve" style="white-space: pre" font-family="Arial" font-size="16" letter-spacing="0em"><tspan x="111.305" y="148.547">213P</tspan></text>
+                </g>
+                <g data-id="S_9520" class="section">
+                    <path class="block" d="M173.76 148H202.597L194.269 86H128.22L173.76 148Z" fill="#52C3FF"></path>
+                    <text fill="white" xml:space="preserve" style="white-space: pre" font-family="Arial" font-size="16" letter-spacing="0em"><tspan x="157.305" y="122.547">213S</tspan></text>
+                </g>
+                <g data-id="S_9521" class="section">
+                    <path class="block" d="M206.633 148H265.731L260.179 86H198.305L206.633 148Z" fill="#52C3FF"></path>
+                    <text fill="white" xml:space="preserve" style="white-space: pre" font-family="Arial" font-size="16" letter-spacing="0em"><tspan x="218.141" y="122.547">214</tspan></text>
+                </g>
+            </g>
+        </g>
+        <g data-id="C_1627" data-original-id="C_1627" class="">
+            <g data-id="C_1618 C_1629" class="color-f" data-original-color="color-f" data-original-id="C_1618 C_1629">
+                <g data-id="S_9512" class="section">
+                    <path class="block" d="M802.45 158.171L751.633 232.984C742.526 230.373 733.007 228.737 723.195 228.197L742.618 152H750.5C754.443 152 758.269 152.099 761.98 152.294C775.854 153.008 789.384 155.006 802.45 158.171Z" fill="#52C3FF"></path>
+                    <text fill="white" xml:space="preserve" style="white-space: pre" font-family="Arial" font-size="16" letter-spacing="0em"><tspan x="742.141" y="195.547">124</tspan></text>
+                </g>
+                <g data-id="S_9513" class="section">
+                    <path class="block" d="M806.577 159.214C816.678 161.871 826.49 165.228 835.956 169.23L844.046 155.045C852.794 161.795 861.055 169.145 868.767 177.034L791.373 252.298C780.591 244.523 768.561 238.373 755.64 234.205L806.577 159.214Z" fill="#52C3FF"></path>
+                    <text fill="white" xml:space="preserve" style="white-space: pre" font-family="Arial" font-size="16" letter-spacing="0em"><tspan x="793.141" y="209.547">125</tspan></text>
+                </g>
+                <g data-id="S_9514" class="section">
+                    <path class="block" d="M908.303 230.97C898.34 212.316 885.944 195.158 871.539 179.918L794.621 254.719C804.424 262.266 813.112 271.19 820.394 281.203L908.303 230.97Z" fill="#52C3FF"></path>
+                    <text fill="white" xml:space="preserve" style="white-space: pre" font-family="Arial" font-size="16" letter-spacing="0em"><tspan x="838.141" y="240.547">126</tspan></text>
+                </g>
+                <g data-id="S_9515" class="section">
+                    <path class="block" d="M906.843 507.723C897.641 524.423 886.476 539.889 873.659 553.81L797.932 479.645C807.489 471.778 815.894 462.562 822.857 452.29L909.246 501.883C908.46 503.837 907.659 505.783 906.843 507.723Z" fill="#52C3FF"></path>
+                    <text fill="white" xml:space="preserve" style="white-space: pre" font-family="Arial" font-size="16" letter-spacing="0em"><tspan x="840.141" y="503.547">132</tspan></text>
+                </g>
+                <g data-id="S_9516" class="section">
+                    <path class="block" d="M844.846 580.335C854.116 573.118 862.833 565.226 870.924 556.731L794.781 482.158C785.211 489.548 774.575 495.624 763.141 500.115L807.08 574.653C817.042 572.007 826.721 568.68 836.064 564.724L844.846 580.335Z" fill="#52C3FF"></path>
+                    <text fill="white" xml:space="preserve" style="white-space: pre" font-family="Arial" font-size="16" letter-spacing="0em"><tspan x="796.141" y="536.547">133</tspan></text>
+                </g>
+                <g data-id="S_9517" class="section">
+                    <path class="block" d="M742 582L723.486 508.786C735.998 508.07 748.032 505.572 759.338 501.54L803.044 575.684C786.218 579.81 768.617 582 750.5 582H742Z" fill="#52C3FF"></path>
+                    <text fill="white" xml:space="preserve" style="white-space: pre" font-family="Arial" font-size="16" letter-spacing="0em"><tspan x="744.141" y="551.547">134</tspan></text>
+                </g>
+            </g>
+            <g data-id="C_1616 C_1617 C_1627 C_1628" data-hover="C_1618" data-include="C_1618" data-exclude="C_1630 C_1631 C_1632" class="color-g" data-original-color="color-g" data-original-id="C_1616 C_1617 C_1627 C_1628">
+                <g data-id="S_9506" class="section">
+                    <path class="block" d="M850.699 86H773.322L766.028 148H838L850.699 86Z" fill="#52C3FF"></path>
+                    <text fill="white" xml:space="preserve" style="white-space: pre" font-family="Arial" font-size="16" letter-spacing="0em"><tspan x="793.141" y="122.547">224</tspan></text>
+                </g>
+                <g data-id="S_9507" class="section">
+                    <path class="block" d="M909.45 86C924.173 108.406 937.168 132.143 948.236 157L891.606 185.693C884.454 172.703 876.644 160.123 868.271 148H842.083L854.782 86H909.45Z" fill="#52C3FF"></path>
+                    <text fill="white" xml:space="preserve" style="white-space: pre" font-family="Arial" font-size="16" letter-spacing="0em"><tspan x="877.141" y="131.547">225</tspan></text>
+                </g>
+                <g data-id="S_9508" class="section">
+                    <path class="block" d="M974.293 230.339C967.798 206.322 959.602 183.048 949.851 160.666L893.52 189.207C903.77 208.244 912.605 228.142 919.737 248.751L974.293 230.339Z" fill="#52C3FF"></path>
+                    <text fill="white" xml:space="preserve" style="white-space: pre" font-family="Arial" font-size="16" letter-spacing="0em"><tspan x="922.141" y="212.547">226</tspan></text>
+                </g>
+                <g data-id="S_9509" class="section">
+                    <path class="block" d="M947.711 573.175C957.292 551.804 965.448 529.599 972.049 506.694L918.411 489.018C911.422 508.562 902.904 527.452 893.106 545.559L947.711 573.175Z" fill="#52C3FF"></path>
+                    <text fill="white" xml:space="preserve" style="white-space: pre" font-family="Arial" font-size="16" letter-spacing="0em"><tspan x="921.141" y="533.547">232</tspan></text>
+                </g>
+                <g data-id="S_9510" class="section">
+                    <path class="block" d="M910.757 641H853.021L845.415 586H868.271C876.48 574.115 884.148 561.79 891.185 549.07L946.058 576.822C935.811 599.197 923.995 620.641 910.757 641Z" fill="#52C3FF"></path>
+                    <text fill="white" xml:space="preserve" style="white-space: pre" font-family="Arial" font-size="16" letter-spacing="0em"><tspan x="879.141" y="613.547">233</tspan></text>
+                </g>
+                <g data-id="S_9511" class="section">
+                    <path class="block" d="M755.667 641H848.983L841.377 586H746.5L755.667 641Z" fill="#52C3FF"></path>
+                    <text fill="white" xml:space="preserve" style="white-space: pre" font-family="Arial" font-size="16" letter-spacing="0em"><tspan x="784.141" y="619.547">234</tspan></text>
+                </g>
+            </g>
+        </g>
+    </g>
+    <g data-id="C_1613" data-original-id="C_1613" class="">
+        <g data-id="C_1624" data-original-id="C_1624" class="">
+            <g data-id="C_1609 C_1626" class="color-e" data-original-color="color-e" data-original-id="C_1609 C_1626">
+                <g data-id="S_9501" class="section">
+                    <path class="block" d="M836.562 311.014C832.967 301.593 828.298 292.701 822.707 284.489L910.159 234.516C910.222 234.639 910.285 234.762 910.348 234.885C916.461 250.422 921.603 266.4 925.639 282.749L836.562 311.014Z" fill="#52C3FF"></path>
+                    <text fill="white" xml:space="preserve" style="white-space: pre" font-family="Arial" font-size="16" letter-spacing="0em"><tspan x="863.141" y="282.547">127</tspan></text>
+                </g>
+                <g data-id="S_9502" class="section">
+                    <path class="block" d="M837.931 314.776C841.026 323.713 843.165 333.096 844.228 342.803L934.527 335.208C933 318.72 930.311 302.513 926.578 286.648L837.931 314.776Z" fill="#52C3FF"></path>
+                    <text fill="white" xml:space="preserve" style="white-space: pre" font-family="Arial" font-size="16" letter-spacing="0em"><tspan x="874.141" y="325.547">128</tspan></text>
+                </g>
+                <g data-id="S_9503" class="section">
+                    <path class="block" d="M844.917 384.673C844.972 383.122 845 381.564 845 380V357C845 353.562 844.866 350.156 844.602 346.786L934.873 339.193C935.618 348.381 936 357.653 936 367C936 376.332 935.619 385.589 934.877 394.762L844.917 384.673Z" fill="#52C3FF"></path>
+                    <text fill="white" xml:space="preserve" style="white-space: pre" font-family="Arial" font-size="16" letter-spacing="0em"><tspan x="877.141" y="372.547">129</tspan></text>
+                </g>
+                <g data-id="S_9504" class="section">
+                    <path class="block" d="M844.713 388.675C844.06 398.503 842.307 408.031 839.575 417.135L926.899 445.976C930.468 430.536 933.049 414.775 934.531 398.748L844.713 388.675Z" fill="#52C3FF"></path>
+                    <text fill="white" xml:space="preserve" style="white-space: pre" font-family="Arial" font-size="16" letter-spacing="0em"><tspan x="874.141" y="417.547">130</tspan></text>
+                </g>
+                <g data-id="S_9505" class="section">
+                    <path class="block" d="M825.054 448.938C830.555 440.255 835.047 430.87 838.365 420.948L925.974 449.883C921.973 466.362 916.848 482.466 910.735 498.126L825.054 448.938Z" fill="#52C3FF"></path>
+                    <text fill="white" xml:space="preserve" style="white-space: pre" font-family="Arial" font-size="16" letter-spacing="0em"><tspan x="863.141" y="460.547">131</tspan></text>
+                </g>
+            </g>
+            <g data-id="C_1613 C_1608 C_1624 C_1625" data-hover="C_1609" data-include="C_1609" data-exclude="C_1621 C_1622 C_1623" class="color-b" data-original-color="color-b" data-original-id="C_1613 C_1608 C_1624 C_1625">
+                <g data-id="S_9496" class="section">
+                    <path class="block" d="M975.324 234.212C979.943 251.845 983.647 269.87 986.38 288.23L933.997 302.458C930.825 285.433 926.455 268.77 921.026 252.538L975.324 234.212Z" fill="#52C3FF"></path>
+                    <text fill="white" xml:space="preserve" style="white-space: pre" font-family="Arial" font-size="16" letter-spacing="0em"><tspan x="940.141" y="273.547">227</tspan></text>
+                </g>
+                <g data-id="S_9497" class="section">
+                    <path class="block" d="M991.708 347C991.088 328.461 989.487 310.182 986.957 292.218L934.711 306.409C937.04 319.734 938.633 333.276 939.424 347H991.708Z" fill="#52C3FF"></path>
+                    <text fill="white" xml:space="preserve" style="white-space: pre" font-family="Arial" font-size="16" letter-spacing="0em"><tspan x="952.141" y="328.547">228</tspan></text>
+                </g>
+                <g data-id="S_9498" class="section">
+                    <path class="block" d="M992 364.5C992 372.041 991.838 379.542 991.517 387H939.424C939.805 380.374 940 373.706 940 367C940 361.641 939.876 356.307 939.631 351H991.826C991.942 355.485 992 359.986 992 364.5Z" fill="#52C3FF"></path>
+                    <text fill="white" xml:space="preserve" style="white-space: pre" font-family="Arial" font-size="16" letter-spacing="0em"><tspan x="952.141" y="374.547">229</tspan></text>
+                </g>
+                <g data-id="S_9499" class="section">
+                    <path class="block" d="M986.093 442.67C988.681 425.719 990.442 408.48 991.329 391H939.17C938.252 404.282 936.584 417.391 934.228 430.293L986.093 442.67Z" fill="#52C3FF"></path>
+                    <text fill="white" xml:space="preserve" style="white-space: pre" font-family="Arial" font-size="16" letter-spacing="0em"><tspan x="949.141" y="417.547">230</tspan></text>
+                </g>
+                <g data-id="S_9500" class="section">
+                    <path class="block" d="M985.472 446.634C982.397 465.766 978.266 484.524 973.143 502.843L919.739 485.244C925.473 468.673 930.106 451.642 933.486 434.228L985.472 446.634Z" fill="#52C3FF"></path>
+                    <text fill="white" xml:space="preserve" style="white-space: pre" font-family="Arial" font-size="16" letter-spacing="0em"><tspan x="940.141" y="473.547">231</tspan></text>
+                </g>
+            </g>
+        </g>
+        <g data-id="C_1621" data-original-id="C_1621" class="">
+            <g data-id="C_1609 C_1623" class="color-e" data-original-color="color-e" data-original-id="C_1609 C_1623">
+                <g data-id="S_9492" class="section">
+                    <path class="block" d="M110.356 447.071C114.725 465.71 120.534 483.877 127.588 501.471L213.837 451.837C207.767 442.8 202.81 432.952 199.162 422.491L110.356 447.071Z" fill="#52C3FF"></path>
+                    <text fill="white" xml:space="preserve" style="white-space: pre" font-family="Arial" font-size="16" letter-spacing="0em"><tspan x="146.141" y="462.547">108</tspan></text>
+                </g>
+                <g data-id="S_9493" class="section">
+                    <path class="block" d="M109.463 443.168C105.87 427.043 103.357 410.572 102.048 393.82L192.133 385.918C192.647 397.287 194.632 408.273 197.902 418.689L109.463 443.168Z" fill="#52C3FF"></path>
+                    <text fill="white" xml:space="preserve" style="white-space: pre" font-family="Arial" font-size="16" letter-spacing="0em"><tspan x="135.141" y="417.547">109</tspan></text>
+                </g>
+                <g data-id="S_9494" class="section">
+                    <path class="block" d="M103.301 327.26C101.787 340.333 101 353.59 101 367C101 374.662 101.257 382.274 101.76 389.83L192.014 381.913C192.005 381.277 192 380.639 192 380V357C192 352.991 192.183 349.024 192.541 345.108L103.301 327.26Z" fill="#52C3FF"></path>
+                    <text fill="white" xml:space="preserve" style="white-space: pre" font-family="Arial" font-size="16" letter-spacing="0em"><tspan x="129.234" y="366.547">110</tspan></text>
+                </g>
+                <g data-id="S_9495" class="section">
+                    <path class="block" d="M103.785 323.278C105.735 307.977 108.678 292.934 112.515 278.202L201.392 308.587C197.238 318.84 194.364 329.749 192.968 341.114L103.785 323.278Z" fill="#52C3FF"></path>
+                    <text fill="white" xml:space="preserve" style="white-space: pre" font-family="Arial" font-size="16" letter-spacing="0em"><tspan x="138.328" y="318.547">111</tspan></text>
+                </g>
+            </g>
+            <g data-id="C_1613 C_1608 C_1621 C_1622" data-hover="C_1609" data-include="C_1609" data-exclude="C_1624 C_1625 C_1626" class="color-b" data-original-color="color-b" data-original-id="C_1613 C_1608 C_1621 C_1622">
+                <g data-id="S_9488" class="section">
+                    <path class="block" d="M51.3519 445.53C54.4306 464.955 58.5976 483.997 63.7856 502.586L118.015 487.402C112.025 470.417 107.192 452.944 103.677 435.065L51.3519 445.53Z" fill="#52C3FF"></path>
+                    <text fill="white" xml:space="preserve" style="white-space: pre" font-family="Arial" font-size="16" letter-spacing="0em"><tspan x="71.1406" y="474.547">208</tspan></text>
+                </g>
+                <g data-id="S_9489" class="section">
+                    <path class="block" d="M45.2922 382C45.9673 402.189 47.806 422.07 50.7406 441.573L102.927 431.135C99.951 415.057 98.044 398.659 97.3242 382H45.2922Z" fill="#52C3FF"></path>
+                    <text fill="white" xml:space="preserve" style="white-space: pre" font-family="Arial" font-size="16" letter-spacing="0em"><tspan x="60.1406" y="414.547">209</tspan></text>
+                </g>
+                <g data-id="S_9490" class="section">
+                    <path class="block" d="M45.2291 349C45.8193 329.064 47.544 309.425 50.3382 290.152L102.777 303.684C100.063 318.533 98.2624 333.654 97.4668 349H45.2291Z" fill="#52C3FF"></path>
+                    <text fill="white" xml:space="preserve" style="white-space: pre" font-family="Arial" font-size="16" letter-spacing="0em"><tspan x="60.1406" y="330.547">210</tspan></text>
+                </g>
+                <g data-id="S_9491" class="section">
+                    <path class="block" d="M63.0915 228.926C57.9886 247.581 53.9125 266.687 50.9308 286.174L103.519 299.745C106.901 282.332 111.534 265.302 117.269 248.733L63.0915 228.926Z" fill="#52C3FF"></path>
+                    <text fill="white" xml:space="preserve" style="white-space: pre" font-family="Arial" font-size="16" letter-spacing="0em"><tspan x="70.2344" y="271.547">211</tspan></text>
+                </g>
+            </g>
+        </g>
+    </g>
+    <g data-id="C_1615" data-original-id="C_1615" class="">
+        <g data-id="C_1620" class="color-d" data-original-color="color-d" data-original-id="C_1620">
+            <g data-id="S_9556" class="section">
+                <path class="block" d="M413.277 582H465V509H423.372L413.277 582Z" fill="#52C3FF"></path>
+                <text fill="white" xml:space="preserve" style="white-space: pre" font-family="Arial" font-size="16" letter-spacing="0em"><tspan x="427.141" y="551.547">102</tspan></text>
+            </g>
+            <g data-id="S_9557" class="section">
+                <path class="block" d="M409.239 582H359.511L371.936 509H419.334L409.239 582Z" fill="#52C3FF"></path>
+                <text fill="white" xml:space="preserve" style="white-space: pre" font-family="Arial" font-size="16" letter-spacing="0em"><tspan x="377.141" y="551.547">103</tspan></text>
+            </g>
+            <g data-id="S_9558" class="section">
+                <path class="block" d="M300.154 582H355.453L367.879 509H328.231L300.154 582Z" fill="#52C3FF"></path>
+                <text fill="white" xml:space="preserve" style="white-space: pre" font-family="Arial" font-size="16" letter-spacing="0em"><tspan x="324.141" y="551.547">104</tspan></text>
+            </g>
+            <g data-id="S_9559" class="section">
+                <path class="block" d="M682.977 582H737.874L719.403 508.956C718.272 508.985 717.138 509 716 509H681.318L682.977 582Z" fill="#52C3FF"></path>
+                <text fill="white" xml:space="preserve" style="white-space: pre" font-family="Arial" font-size="16" letter-spacing="0em"><tspan x="691.141" y="551.547">135</tspan></text>
+            </g>
+            <g data-id="S_9560" class="section">
+                <path class="block" d="M678.976 582H650V509H677.317L678.976 582Z" fill="#52C3FF"></path>
+                <text fill="white" xml:space="preserve" style="white-space: pre" font-family="Arial" font-size="16" letter-spacing="0em"><tspan x="650.141" y="551.547">136</tspan></text>
+            </g>
+            <g data-id="S_9561" class="section">
+                <path class="block" d="M599 582H572V509H599V582Z" fill="#52C3FF"></path>
+                <text fill="white" xml:space="preserve" style="white-space: pre" font-family="Arial" font-size="16" letter-spacing="0em"><tspan x="572.141" y="551.547">137</tspan></text>
+            </g>
+        </g>
+        <g data-id="C_1615 C_1619" class="color-a" data-original-color="color-a" data-original-id="C_1615 C_1619">
+            <g data-id="S_9551" class="section">
+                <path class="block" d="M326.889 678.107C343.457 679.919 362.694 681.495 384 682.777V586H336.785L326.889 678.107Z" fill="#52C3FF"></path>
+                <text fill="white" xml:space="preserve" style="white-space: pre" font-family="Arial" font-size="16" letter-spacing="0em"><tspan x="344.141" y="639.547">203</tspan></text>
+            </g>
+            <g data-id="S_9550" class="section">
+                <path class="block" d="M388 683.013V643H437V685.201C419.779 684.637 403.373 683.901 388 683.013Z" fill="#52C3FF"></path>
+                <text fill="white" xml:space="preserve" style="white-space: pre" font-family="Arial" font-size="16" letter-spacing="0em"><tspan x="399.141" y="669.547">202</tspan></text>
+            </g>
+            <g data-id="S_9555" class="section">
+                <path class="block" d="M605 643V685.066C624.196 684.403 642.343 683.524 659.131 682.46L656.646 643H605Z" fill="#52C3FF"></path>
+                <text fill="white" xml:space="preserve" style="white-space: pre" font-family="Arial" font-size="16" letter-spacing="0em"><tspan x="618.141" y="669.547">237</tspan></text>
+            </g>
+            <g data-id="S_9552" class="section">
+                <path class="block" d="M332.762 586L326.853 641H277.182L282.896 586H332.762Z" fill="#52C3FF"></path>
+                <text fill="white" xml:space="preserve" style="white-space: pre" font-family="Arial" font-size="16" letter-spacing="0em"><tspan x="291.141" y="619.547">204</tspan></text>
+            </g>
+            <g data-id="S_9553" class="section">
+                <path class="block" d="M716.74 641L709.138 586H742.445L751.612 641H716.74Z" fill="#52C3FF"></path>
+                <text fill="white" xml:space="preserve" style="white-space: pre" font-family="Arial" font-size="16" letter-spacing="0em"><tspan x="717.141" y="619.547">235</tspan></text>
+            </g>
+            <g data-id="S_9554" class="section">
+                <path class="block" d="M717.726 677.354C702.034 679.213 683.638 680.848 663.123 682.202L657.063 586H705.1L717.726 677.354Z" fill="#52C3FF"></path>
+                <text fill="white" xml:space="preserve" style="white-space: pre" font-family="Arial" font-size="16" letter-spacing="0em"><tspan x="673.141" y="639.547">236</tspan></text>
+            </g>
+        </g>
+    </g>
+    <g data-id="C_1614" data-original-id="C_1614" class="">
+        <g data-id="C_1611" class="color-d" data-original-color="color-d" data-original-id="C_1611">
+            <g data-id="S_9542" class="section">
+                <path class="block" d="M299.872 152H361.186L368.237 228H324.944L299.872 152Z" fill="#52C3FF"></path>
+                <text fill="white" xml:space="preserve" style="white-space: pre" font-family="Arial" font-size="16" letter-spacing="0em"><tspan x="324.234" y="195.547">116</tspan></text>
+            </g>
+            <g data-id="S_9543" class="section">
+                <path class="block" d="M414 152H365.203L372.254 228H414V152Z" fill="#52C3FF"></path>
+                <text fill="white" xml:space="preserve" style="white-space: pre" font-family="Arial" font-size="16" letter-spacing="0em"><tspan x="377.234" y="195.547">117</tspan></text>
+            </g>
+            <g data-id="S_9544" class="section">
+                <path class="block" d="M418 152V228H463V152H418Z" fill="#52C3FF"></path>
+                <text fill="white" xml:space="preserve" style="white-space: pre" font-family="Arial" font-size="16" letter-spacing="0em"><tspan x="428.234" y="195.547">118</tspan></text>
+            </g>
+            <g data-id="S_9545" class="section">
+                <path class="block" d="M467 152H516V228H467V152Z" fill="#52C3FF"></path>
+                <text fill="white" xml:space="preserve" style="white-space: pre" font-family="Arial" font-size="16" letter-spacing="0em"><tspan x="479.234" y="195.547">119</tspan></text>
+            </g>
+            <g data-id="S_9546" class="section">
+                <path class="block" d="M573 228H520V152H573V228Z" fill="#52C3FF"></path>
+                <text fill="white" xml:space="preserve" style="white-space: pre" font-family="Arial" font-size="16" letter-spacing="0em"><tspan x="534.141" y="195.547">120</tspan></text>
+            </g>
+            <g data-id="S_9547" class="section">
+                <path class="block" d="M577 228V152H626V228H577Z" fill="#52C3FF"></path>
+                <text fill="white" xml:space="preserve" style="white-space: pre" font-family="Arial" font-size="16" letter-spacing="0em"><tspan x="588.141" y="195.547">121</tspan></text>
+            </g>
+            <g data-id="S_9548" class="section">
+                <path class="block" d="M676 228H630V152H676V228Z" fill="#52C3FF"></path>
+                <text fill="white" xml:space="preserve" style="white-space: pre" font-family="Arial" font-size="16" letter-spacing="0em"><tspan x="639.141" y="195.547">122</tspan></text>
+            </g>
+            <g data-id="S_9549" class="section">
+                <path class="block" d="M716 228C717.039 228 718.075 228.012 719.108 228.037L738.49 152H680V228H716Z" fill="#52C3FF"></path>
+                <text fill="white" xml:space="preserve" style="white-space: pre" font-family="Arial" font-size="16" letter-spacing="0em"><tspan x="690.141" y="195.547">123</tspan></text>
+            </g>
+        </g>
+        <g data-id="C_1614 C_1610" class="color-a" data-original-color="color-a" data-original-id="C_1614 C_1610">
+            <g data-id="S_9533" class="section">
+                <path class="block" d="M328.619 148H269.747L264.195 86H308.102L304.437 57.2339C308.354 56.6574 312.51 56.0976 316.891 55.5558L328.619 148Z" fill="#52C3FF"></path>
+                <text fill="white" xml:space="preserve" style="white-space: pre" font-family="Arial" font-size="16" letter-spacing="0em"><tspan x="283.141" y="122.547">215</tspan></text>
+            </g>
+            <g data-id="S_9534" class="section">
+                <path class="block" d="M377.964 50.0974C356.464 51.473 337.212 53.154 320.863 55.0769L332.651 148H386.731L377.964 50.0974Z" fill="#52C3FF"></path>
+                <text fill="white" xml:space="preserve" style="white-space: pre" font-family="Arial" font-size="16" letter-spacing="0em"><tspan x="341.141" y="107.547">216</tspan></text>
+            </g>
+            <g data-id="S_9535" class="section">
+                <path class="block" d="M433.162 47.4284C415.078 48.0516 397.924 48.8662 381.958 49.847L390.747 148H435.918L433.162 47.4284Z" fill="#52C3FF"></path>
+                <text fill="white" xml:space="preserve" style="white-space: pre" font-family="Arial" font-size="16" letter-spacing="0em"><tspan x="398.141" y="107.547">217</tspan></text>
+            </g>
+            <g data-id="S_9536" class="section">
+                <path class="block" d="M487.282 46.1885C469.984 46.3956 453.218 46.7699 437.16 47.2943L439.919 148H487.979L487.282 46.1885Z" fill="#52C3FF"></path>
+                <text fill="white" xml:space="preserve" style="white-space: pre" font-family="Arial" font-size="16" letter-spacing="0em"><tspan x="449.141" y="107.547">218</tspan></text>
+            </g>
+            <g data-id="S_9537" class="section">
+                <path class="block" d="M545 46.1264C536.45 46.0428 527.776 46 519 46C509.635 46 500.387 46.0487 491.282 46.1437L491.98 148H545V46.1264Z" fill="#52C3FF"></path>
+                <text fill="white" xml:space="preserve" style="white-space: pre" font-family="Arial" font-size="16" letter-spacing="0em"><tspan x="506.141" y="107.547">219</tspan></text>
+            </g>
+            <g data-id="S_9538" class="section">
+                <path class="block" d="M601.625 47.3201C584.798 46.7647 567.189 46.3742 549 46.1685V148H599.076L601.625 47.3201Z" fill="#52C3FF"></path>
+                <text fill="white" xml:space="preserve" style="white-space: pre" font-family="Arial" font-size="16" letter-spacing="0em"><tspan x="561.141" y="107.547">220</tspan></text>
+            </g>
+            <g data-id="S_9539" class="section">
+                <path class="block" d="M648.351 148H603.077L605.623 47.4556C624.842 48.1248 643.003 49.0103 659.796 50.0821L648.351 148Z" fill="#52C3FF"></path>
+                <text fill="white" xml:space="preserve" style="white-space: pre" font-family="Arial" font-size="16" letter-spacing="0em"><tspan x="615.141" y="107.547">221</tspan></text>
+            </g>
+            <g data-id="S_9540" class="section">
+                <path class="block" d="M652.378 148H703L717.154 55.0788C701.758 53.2677 683.79 51.6712 663.792 50.3424L652.378 148Z" fill="#52C3FF"></path>
+                <text fill="white" xml:space="preserve" style="white-space: pre" font-family="Arial" font-size="16" letter-spacing="0em"><tspan x="671.141" y="107.547">222</tspan></text>
+            </g>
+            <g data-id="S_9541" class="section">
+                <path class="block" d="M707.046 148L721.127 55.558C725.501 56.0991 729.651 56.6582 733.563 57.2339L729.898 86H769.294L762 148H707.046Z" fill="#52C3FF"></path>
+                <text fill="white" xml:space="preserve" style="white-space: pre" font-family="Arial" font-size="16" letter-spacing="0em"><tspan x="724.141" y="122.547">223</tspan></text>
+            </g>
+        </g>
+    </g>
+</g></svg>

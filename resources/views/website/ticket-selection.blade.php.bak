@@ -1,0 +1,751 @@
+﻿<x-layouts.app>
+<div class="ticket-selection">
+    <div class="header-section">
+        <div class="container">
+            <div class="text-center">
+                <div class="d-flex align-items-center justify-content-center mb-3 gap">
+                    <img src="{{ optional($event->league)->image ? url(optional($event->league)->image) : asset('website-assets/assets/images/ball.png') }}" style="width: 20px;" alt="{{ $event->league?->name }}" class="js-skeleton-image">
+                    <span class="font-weight-bold">{{ $event->league?->name }}</span>
+                </div>
+
+                <div class="d-flex align-items-center justify-content-center mb-2">
+                    <img src="{{ optional($event->team1)->image ? url(optional($event->team1)->image) : asset('website-assets/assets/images/logo.png') }}" alt="{{ optional($event->team1)->name }}" class="team-logo js-skeleton-image">
+                    <span class="font-weight-bold mx-3">{{ optional($event->team1)->name }}</span>
+                    <span class="vs-text">VS</span>
+                    <span class="font-weight-bold mx-3">{{ optional($event->team2)->name }}</span>
+                    <img src="{{ optional($event->team2)->image ? url(optional($event->team2)->image) : asset('website-assets/assets/images/logo.png') }}" alt="{{ optional($event->team2)->name }}" class="team-logo js-skeleton-image">
+                </div>
+
+                <div class="match-info">
+                    <div class="d-flex align-items-center justify-content-center">
+                        <i class="far fa-calendar-alt mr-2"></i>
+                        <span class="mr-4">
+                            {{ $event->full_date ? \Carbon\Carbon::parse($event->full_date)->format('l, d F Y, h:i A') : 'TBA' }}
+                        </span>
+                        <i class="fas fa-map-marker-alt mr-2"></i>
+                        <span>{{ $event->stadium?->name }}</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    @php
+        $hasSvgMap = !empty($event->stadium?->map?->svg_url);
+        $hasMapImage = !empty($event->stadium?->map_image);
+        $showMap = $hasSvgMap || $hasMapImage;
+    @endphp
+    <div class="container mt-4">
+        <div class="row">
+            @if($showMap)
+                <div class="col-lg-6">
+                    <div class="stadium-container ticket-map-wrapper">
+                        @if($hasSvgMap)
+                            <object id="stadiumMap" type="image/svg+xml" data="{{ asset($event->stadium->map->svg_url) }}" class="w-100 h-auto"></object>
+                        @else
+                            <img src="{{ url($event->stadium->map_image) }}" alt="{{ $event->stadium?->name }}" class="w-100 h-auto">
+                        @endif
+                        <div class="ticket-map-hint" id="ticketMapHint">
+                            <i class="fas fa-expand-arrows-alt"></i>
+                            <span>{{ __('Pinch or drag to inspect seats') }}</span>
+                        </div>
+                        <button type="button" class="ticket-map-reset d-none" id="ticketMapResetBtn">{{ __('Reset view') }}</button>
+                    </div>
+                </div>
+            @endif
+
+            <div class="{{ $showMap ? 'col-lg-6' : 'col-12' }}">
+                <div class="seating-section">
+                    <div class="seating-section-title">
+                        <span>{{ __('Available tickets') }}</span>
+                    </div>
+                    @php
+                        $groupedTickets = $event->tickets->groupBy(fn($t) => $t->stadiumSection?->name ?? 'Tickets');
+
+                    @endphp
+                    @forelse ($groupedTickets as $groupName => $tickets)
+                        @php
+                            $sectionIds = $tickets->pluck('stadiumSection.map_section_ids')->flatten()->unique()->toArray();
+                            $groupColor = $tickets->first()->color ?? '#000';
+                        @endphp
+                        <div class="category-header {{ !$loop->first ? 'mt-4' : '' }}" data-section-ids='@json($sectionIds)' data-color="{{ $groupColor }}">
+                            {{ $groupName }} <i class="fas fa-plus toggle-icon"></i>
+                        </div>
+                        <div class="box-content">
+                            @foreach ($tickets as $ticket)
+                                @php $selected = $cart[$ticket->id] ?? 0; @endphp
+                                @php
+                                    $maxTickets = $ticket->available_tickets ?? 4;
+                                    $startQuantity = $ticket->is_singles ? 1 : 2;
+                                    $step = $ticket->is_singles ? 1 : 2;
+                                @endphp
+                                <div
+                                    class="ticket-row"
+                                    data-ticket-id="{{ $ticket->id }}"
+                                    data-ticket-name="{{ $ticket->display_name }}"
+                                    data-ticket-price="{{ $ticket->final_price }}"
+                                    data-ticket-currency="{{ currency_symbol($ticket->currency_code) }}"
+                                    data-ticket-quantity="{{ (int) $selected }}"
+                                    data-min="{{ $startQuantity }}"
+                                    data-step="{{ $step }}"
+                                    data-max="{{ (int) $maxTickets }}"
+                                    data-section-ids='@json($ticket->stadiumSection->map_section_ids ?? [])'
+                                    data-color="{{ $ticket->color ?? '#000' }}"
+                                >
+                                    <div class="category-indicator" style="background-color: {{ $ticket->color ?? '#000' }}"></div>
+                                    <div class="ticket-info">
+                                        <div class="ticket-name">
+                                            {{ $ticket->display_name }}
+                                            @if ($ticket->available_tickets !== null)
+                                                @if ($ticket->available_tickets < 10)
+                                                    <span class="availability availability--limited">({{ __('Limited') }})</span>
+                                                @else
+                                                    <span class="availability availability--available">({{ __('Available') }})</span>
+                                                @endif
+                                            @endif
+                                        </div>
+                                        @if ($ticket->split_type)
+                                            <div class="split-type">{{ $ticket->split_type }}</div>
+                                        @endif
+                                        @if($ticket->description)
+                                            <div class="ticket-description">{{ $ticket->description }}</div>
+                                        @endif
+                                    </div>
+                                    <div class="price">{{ currency_symbol($ticket->currency_code) }}{{ number_format($ticket->final_price, 2) }}</div>
+                                    <div class="quantity-stepper" aria-label="{{ __('Ticket quantity controls') }}">
+                                        <button type="button" class="qty-btn qty-decrease" aria-label="{{ __('Decrease quantity') }}">-</button>
+                                        <span class="qty-value">{{ (int) $selected }}</span>
+                                        <button type="button" class="qty-btn qty-increase" aria-label="{{ __('Increase quantity') }}">+</button>
+                                    </div>
+                                </div>
+                            @endforeach
+                        </div>
+                    @empty
+                        <p class="p-3">No tickets available.</p>
+                    @endforelse
+                </div>
+
+                <div class="ticket-selection-summary" id="ticketSelectionSummary">
+                    <h5>{{ __('Your Selection') }}</h5>
+                    <div class="summary-items" id="selectionSummaryItems">
+                        <p class="empty">{{ __('No tickets selected yet.') }}</p>
+                    </div>
+                    <div class="summary-total">
+                        <span>{{ __('Subtotal') }}</span>
+                        <strong id="selectionSummaryTotal">{{ currency_symbol($event->currency_code) }}0.00</strong>
+                    </div>
+                    <a href="{{ route('ticket.contact-info', $event) }}" class="btn proceed-btn disabled" id="continueCheckoutBtn" aria-disabled="true">{{ __('Continue to Checkout') }}</a>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div class="ticket-selection-mobile-bar" id="ticketSelectionMobileBar">
+        <div class="mobile-total-wrap">
+            <span>{{ __('Subtotal') }}</span>
+            <strong id="mobileSelectionTotal">{{ currency_symbol($event->currency_code) }}0.00</strong>
+        </div>
+        <a href="{{ route('ticket.contact-info', $event) }}" class="btn proceed-btn disabled" id="mobileCheckoutBtn" aria-disabled="true">{{ __('Checkout') }}</a>
+    </div>
+
+    @php
+        $aboutEventContent = $event->getTranslation('about_event', app()->getLocale(), false);
+    @endphp
+
+    @if(!empty($aboutEventContent))
+        <div class="container mt-5">
+            <div class="about-event-section">
+                <h5 class="about-event-title">{{ __('About Event') }}</h5>
+                <div class="about-event-content">{!! $aboutEventContent !!}</div>
+            </div>
+        </div>
+    @endif
+
+    @if($event->terms_and_conditions)
+        <div class="container mt-4">
+            <div class="terms-section">
+                <h5 class="terms-title">{{ __('Terms and Conditions') }}</h5>
+                <p class="terms-text">{{ $event->terms_and_conditions }}</p>
+            </div>
+        </div>
+    @endif
+</div>
+</x-layouts.app>
+
+@push('scripts')
+<script>
+function initTicketSelection() {
+    if (window.__ticketSelectionInit) {
+        return;
+    }
+    window.__ticketSelectionInit = true;
+
+    const svgObject = document.getElementById('stadiumMap');
+    const mapResetBtn = document.getElementById('ticketMapResetBtn');
+    const notify = (message, type = 'error') => {
+        if (window.appToast) {
+            window.appToast(message, type);
+            return;
+        }
+        alert(message);
+    };
+
+    let mobilePanzoom = null;
+
+    const loadPanzoomLibrary = () => new Promise((resolve) => {
+        if (window.Panzoom) {
+            resolve(window.Panzoom);
+            return;
+        }
+
+        const existing = document.querySelector('script[data-panzoom-lib]');
+        if (existing) {
+            existing.addEventListener('load', () => resolve(window.Panzoom), { once: true });
+            return;
+        }
+
+        const script = document.createElement('script');
+        script.src = 'https://unpkg.com/@panzoom/panzoom@4.6.0/dist/panzoom.min.js';
+        script.async = true;
+        script.setAttribute('data-panzoom-lib', '1');
+        script.onload = () => resolve(window.Panzoom);
+        script.onerror = () => resolve(null);
+        document.head.appendChild(script);
+    });
+
+    const enableMobilePanZoom = async (svgEl) => {
+        if (!svgEl || !window.matchMedia('(max-width: 768px)').matches || svgEl.dataset.mobilePanzoomReady === 'true') {
+            return;
+        }
+
+        const Panzoom = await loadPanzoomLibrary();
+        if (!Panzoom) {
+            return;
+        }
+
+        const panzoom = Panzoom(svgEl, {
+            maxScale: 5,
+            minScale: 1,
+            step: 0.2,
+            contain: 'outside',
+            startScale: 1,
+        });
+
+        mobilePanzoom = panzoom;
+        svgEl.style.touchAction = 'none';
+
+        const container = svgObject?.parentElement;
+        if (container) {
+            container.classList.add('is-panzoom-ready');
+            container.addEventListener('wheel', panzoom.zoomWithWheel, { passive: false });
+            container.addEventListener('dblclick', (event) => {
+                event.preventDefault();
+                panzoom.zoomIn();
+            });
+        }
+
+        if (mapResetBtn) {
+            mapResetBtn.classList.remove('d-none');
+            mapResetBtn.addEventListener('click', function () {
+                if (mobilePanzoom?.reset) {
+                    mobilePanzoom.reset({ animate: true });
+                }
+            });
+        }
+
+        svgEl.dataset.mobilePanzoomReady = 'true';
+    };
+
+    const parseViewBoxValues = viewBox => {
+        if (!viewBox) {
+            return null;
+        }
+
+        const values = viewBox
+            .trim()
+            .split(/[\s,]+/)
+            .map(Number)
+            .filter(value => !Number.isNaN(value));
+
+        return values.length === 4 ? values : null;
+    };
+
+    const ensureViewBox = (svgEl, target) => {
+        let values = parseViewBoxValues(svgEl.getAttribute('viewBox'));
+
+        if (!values || values[2] === 0 || values[3] === 0) {
+            const el = target || svgEl;
+            if (typeof el.getBBox === 'function') {
+                const bbox = el.getBBox();
+                values = [bbox.x, bbox.y, bbox.width, bbox.height];
+                svgEl.setAttribute('viewBox', values.join(' '));
+            }
+        }
+
+        return values || [0, 0, 0, 0];
+    };
+
+    const escapeForSelector = value => {
+        if (window.CSS?.escape) {
+            return window.CSS.escape(value);
+        }
+
+        return String(value).replace(/([^\\w-])/g, '\\\\$1');
+    };
+    const normalizeSectionIds = raw => {
+        const result = [];
+        const seen = new Set();
+
+        const pushValue = value => {
+            if (Array.isArray(value)) {
+                value.forEach(pushValue);
+                return;
+            }
+
+            if (value == null) {
+                return;
+            }
+
+            const normalized = typeof value === 'number' ? String(value) : String(value);
+
+            normalized
+                .split(/[;,]+/)
+                .map(part => part.trim())
+                .filter(Boolean)
+                .forEach(part => {
+                    if (/\s/.test(part)) {
+                        return;
+                    }
+
+                    if (!seen.has(part)) {
+                        seen.add(part);
+                        result.push(part);
+                    }
+                });
+        };
+
+        pushValue(raw);
+        return result;
+    };
+
+    const initialiseSvgInteractions = () => {
+        if (!svgObject) {
+            return;
+        }
+
+        const svgDoc = svgObject.contentDocument;
+        const rootTag = svgDoc?.documentElement?.tagName?.toLowerCase();
+        if (!svgDoc || rootTag !== 'svg') {
+            return;
+        }
+
+        if (svgDoc.documentElement.dataset.ticketSelectionReady === 'true') {
+            return;
+        }
+
+        const svgEl = svgDoc.documentElement;
+        const viewport = svgEl.querySelector('.svg-pan-zoom_viewport');
+        const target = viewport || svgEl;
+
+        if (viewport) {
+            viewport.removeAttribute('transform');
+        }
+
+        const viewBoxValues = ensureViewBox(svgEl, target);
+        svgEl.removeAttribute('width');
+        svgEl.removeAttribute('height');
+
+        const [, , viewBoxWidth, viewBoxHeight] = viewBoxValues;
+        if (viewBoxWidth && viewBoxHeight) {
+            const aspectRatio = viewBoxHeight / viewBoxWidth;
+            if (Number.isFinite(aspectRatio) && aspectRatio > 0) {
+                svgObject.style.height = `${svgObject.clientWidth * aspectRatio}px`;
+            }
+        }
+
+        let styleEl = svgDoc.querySelector('style[data-ticket-selection-style]');
+        if (!styleEl) {
+            styleEl = svgDoc.createElementNS('http://www.w3.org/2000/svg', 'style');
+            styleEl.setAttribute('data-ticket-selection-style', 'true');
+            svgEl.appendChild(styleEl);
+        }
+
+        const updateHighlightStyle = (color = '#4caf50') => {
+            styleEl.textContent = `.ticket-hover { fill: ${color} !important; stroke: ${color} !important; stroke-width: 2 !important; }`;
+        };
+
+        const shapeSelector = 'path, polygon, rect, circle, ellipse, polyline';
+        const usesDataId = !!svgDoc.querySelector('[data-id]');
+
+        const applyClassToFirstElement = (el, className) => {
+            const isGroup = node => node && node.tagName && node.tagName.toLowerCase() === 'g';
+
+            const findTarget = (group, prefix) => {
+                const selector = prefix ? `[id^="${prefix}-"]` : '[id]';
+                const nodes = group.querySelectorAll(selector);
+
+                for (const node of nodes) {
+                    if (isGroup(node)) {
+                        const found = findTarget(node, node.getAttribute('id'));
+                        if (found) {
+                            return found;
+                        }
+                    } else {
+                        return node;
+                    }
+                }
+
+                if (prefix) {
+                    return findTarget(group, null);
+                }
+
+                return null;
+            };
+
+            const targetEl = isGroup(el) ? findTarget(el, el.getAttribute('id')) : el;
+
+            if (targetEl) {
+                targetEl.classList.add(className);
+            }
+
+            return targetEl;
+        };
+
+        const applyHighlight = (el, className) => {
+            if (usesDataId) {
+                const shapes = el.matches(shapeSelector)
+                    ? [el]
+                    : el.querySelectorAll(shapeSelector);
+                shapes.forEach(shape => shape.classList.add(className));
+                return;
+            }
+
+            applyClassToFirstElement(el, className);
+        };
+
+        const clearHighlights = () => {
+            svgDoc
+                .querySelectorAll('.ticket-hover')
+                .forEach(el => el.classList.remove('ticket-hover'));
+        };
+
+        const hasMultipleTokens = value => /\s/.test((value || '').trim());
+
+        const findSections = id => {
+            if (!id) {
+                return [];
+            }
+
+            const escaped = escapeForSelector(String(id));
+            const selectors = [`[id="${escaped}"]`, `[data-id="${escaped}"]`];
+
+            return Array.from(svgDoc.querySelectorAll(selectors.join(', ')))
+                .filter(el => {
+                    const dataId = el.getAttribute('data-id');
+                    if (dataId && hasMultipleTokens(dataId)) {
+                        return false;
+                    }
+
+                    const elementId = el.getAttribute('id');
+                    if (elementId && hasMultipleTokens(elementId)) {
+                        return false;
+                    }
+
+                    return true;
+                });
+        };
+
+        const attachHover = el => {
+            let parsedIds = [];
+
+            try {
+                parsedIds = JSON.parse(el.getAttribute('data-section-ids') || '[]');
+            } catch (error) {
+                console.warn('Failed to parse section ids', error);
+            }
+
+            const sectionIds = normalizeSectionIds(parsedIds);
+
+            if (!sectionIds.length) {
+                return;
+            }
+
+            el.addEventListener('mouseenter', () => {
+                clearHighlights();
+                updateHighlightStyle(el.dataset.color || '#4caf50');
+
+                sectionIds.forEach(id => {
+                    findSections(id).forEach(section => {
+                        applyHighlight(section, 'ticket-hover');
+                    });
+                });
+            });
+
+            el.addEventListener('mouseleave', clearHighlights);
+        };
+
+        document
+            .querySelectorAll('.ticket-row[data-section-ids]')
+            .forEach(attachHover);
+
+        document
+            .querySelectorAll('.category-header[data-section-ids]')
+            .forEach(attachHover);
+
+        svgEl.dataset.ticketSelectionReady = 'true';
+        enableMobilePanZoom(svgEl);
+    };
+
+    if (svgObject) {
+        const handleLoad = () => {
+            initialiseSvgInteractions();
+        };
+
+        if (svgObject.contentDocument?.documentElement?.tagName?.toLowerCase() === 'svg') {
+            initialiseSvgInteractions();
+        } else {
+            svgObject.addEventListener('load', handleLoad, { once: true });
+            const data = svgObject.getAttribute('data');
+            if (data) {
+                svgObject.setAttribute('data', data);
+            }
+        }
+    }
+
+    const rowElements = Array.from(document.querySelectorAll('.ticket-row'));
+    const summaryItems = document.getElementById('selectionSummaryItems');
+    const summaryTotal = document.getElementById('selectionSummaryTotal');
+    const mobileSummaryTotal = document.getElementById('mobileSelectionTotal');
+    const continueCheckoutBtn = document.getElementById('continueCheckoutBtn');
+    const mobileCheckoutBtn = document.getElementById('mobileCheckoutBtn');
+    const currencyFallback = '{{ currency_symbol($event->currency_code) }}';
+
+    const formatMoney = (currency, amount) => `${currency}${amount.toFixed(2)}`;
+    const escapeHtml = (value) => String(value)
+        .replace(/&/g, '&amp;')
+        .replace(/</g, '&lt;')
+        .replace(/>/g, '&gt;')
+        .replace(/"/g, '&quot;')
+        .replace(/'/g, '&#039;');
+
+    const setCheckoutState = (enabled) => {
+        [continueCheckoutBtn, mobileCheckoutBtn].forEach(btn => {
+            if (!btn) {
+                return;
+            }
+
+            if (enabled) {
+                btn.classList.remove('disabled');
+                btn.setAttribute('aria-disabled', 'false');
+            } else {
+                btn.classList.add('disabled');
+                btn.setAttribute('aria-disabled', 'true');
+            }
+        });
+    };
+
+    const renderSummary = () => {
+        let subtotal = 0;
+        const lines = [];
+
+        rowElements.forEach(row => {
+            const quantity = parseInt(row.dataset.ticketQuantity || '0', 10) || 0;
+            const price = parseFloat(row.dataset.ticketPrice || '0');
+            const name = row.dataset.ticketName || '';
+            const currency = row.dataset.ticketCurrency || currencyFallback;
+
+            const qtyValue = row.querySelector('.qty-value');
+            if (qtyValue) {
+                qtyValue.textContent = String(quantity);
+            }
+
+            if (quantity > 0) {
+                const lineTotal = quantity * price;
+                subtotal += lineTotal;
+                lines.push(`<div class="summary-line"><span>x${quantity} ${escapeHtml(name)}</span><strong>${formatMoney(currency, lineTotal)}</strong></div>`);
+            }
+        });
+
+        if (summaryItems) {
+            summaryItems.innerHTML = lines.length
+                ? lines.join('')
+                : `<p class="empty">{{ __('No tickets selected yet.') }}</p>`;
+        }
+
+        const currency = rowElements.find(row => (parseInt(row.dataset.ticketQuantity || '0', 10) || 0) > 0)?.dataset.ticketCurrency || currencyFallback;
+        const totalFormatted = formatMoney(currency, subtotal);
+
+        if (summaryTotal) {
+            summaryTotal.textContent = totalFormatted;
+        }
+
+        if (mobileSummaryTotal) {
+            mobileSummaryTotal.textContent = totalFormatted;
+        }
+
+        setCheckoutState(subtotal > 0);
+    };
+
+    const syncCart = (row, nextQuantity, previousQuantity) => {
+        const ticketId = row.dataset.ticketId;
+
+        row.classList.add('is-loading');
+
+        fetch('{{ route('cart.add') }}', {
+            method: 'POST',
+            headers: {
+                'Content-Type': 'application/json',
+                'X-CSRF-TOKEN': '{{ csrf_token() }}',
+                'Accept': 'application/json',
+            },
+            body: JSON.stringify({ ticket_id: ticketId, quantity: nextQuantity })
+        })
+            .then(response => {
+                if (response.status === 401 || response.status === 419) {
+                    window.location.href = '{{ route('website.login') }}';
+                    return null;
+                }
+
+                const contentType = response.headers.get('content-type') || '';
+                const parse = contentType.includes('application/json') ? response.json() : Promise.resolve({});
+
+                return parse.then(data => ({ ok: response.ok, data, status: response.status }));
+            })
+            .then(result => {
+                if (!result) {
+                    return;
+                }
+
+                if (!result.ok) {
+                    throw new Error(result.data.message || `HTTP ${result.status}`);
+                }
+
+                const resolvedQuantity = result.data.quantity !== undefined
+                    ? parseInt(result.data.quantity, 10) || 0
+                    : nextQuantity;
+
+                row.dataset.ticketQuantity = String(resolvedQuantity);
+                renderSummary();
+            })
+            .catch(error => {
+                row.dataset.ticketQuantity = String(previousQuantity);
+                renderSummary();
+
+                notify(error.message || '{{ __('Unable to update cart') }}');
+            })
+            .finally(() => {
+                row.classList.remove('is-loading');
+            });
+    };
+
+    rowElements.forEach(row => {
+        const decreaseBtn = row.querySelector('.qty-decrease');
+        const increaseBtn = row.querySelector('.qty-increase');
+
+        const computeNextQuantity = (direction) => {
+            const current = parseInt(row.dataset.ticketQuantity || '0', 10) || 0;
+            const min = parseInt(row.dataset.min || '1', 10) || 1;
+            const step = parseInt(row.dataset.step || '1', 10) || 1;
+            const max = parseInt(row.dataset.max || '0', 10) || 0;
+
+            let next = current;
+
+            if (direction === 'increase') {
+                next = current === 0 ? min : current + step;
+                if (max > 0) {
+                    next = Math.min(next, max);
+                }
+            } else {
+                if (current <= min) {
+                    next = 0;
+                } else {
+                    next = Math.max(0, current - step);
+                }
+            }
+
+            return { current, next };
+        };
+
+        if (decreaseBtn) {
+            decreaseBtn.addEventListener('click', () => {
+                if (row.classList.contains('is-loading')) {
+                    return;
+                }
+
+                const { current, next } = computeNextQuantity('decrease');
+                if (next === current) {
+                    return;
+                }
+
+                row.dataset.ticketQuantity = String(next);
+                renderSummary();
+                syncCart(row, next, current);
+            });
+        }
+
+        if (increaseBtn) {
+            increaseBtn.addEventListener('click', () => {
+                if (row.classList.contains('is-loading')) {
+                    return;
+                }
+
+                const { current, next } = computeNextQuantity('increase');
+                if (next === current) {
+                    return;
+                }
+
+                row.dataset.ticketQuantity = String(next);
+                renderSummary();
+                syncCart(row, next, current);
+            });
+        }
+    });
+
+    [continueCheckoutBtn, mobileCheckoutBtn].forEach(btn => {
+        if (!btn) {
+            return;
+        }
+
+        btn.addEventListener('click', (event) => {
+            if (btn.classList.contains('disabled')) {
+                event.preventDefault();
+            }
+        });
+    });
+
+    document.querySelectorAll('.category-header').forEach((header, index) => {
+        const content = header.nextElementSibling;
+        const icon = header.querySelector('.toggle-icon');
+
+        if (!content) {
+            return;
+        }
+
+        if (index === 0) {
+            content.style.display = 'block';
+            if (icon) {
+                icon.style.transform = 'rotate(45deg)';
+            }
+        }
+
+        header.addEventListener('click', () => {
+            const isOpen = content.style.display === 'block';
+            content.style.display = isOpen ? 'none' : 'block';
+
+            if (icon) {
+                icon.style.transform = isOpen ? 'rotate(0deg)' : 'rotate(45deg)';
+            }
+        });
+    });
+
+    renderSummary();
+}
+
+if (document.readyState === 'loading') {
+    document.addEventListener('DOMContentLoaded', initTicketSelection);
+} else {
+    initTicketSelection();
+}
+</script>
+@endpush
+
